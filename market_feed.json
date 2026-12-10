@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "timezone": "Asia/Shanghai",
   "market_scope": "US-listed semiconductor and AI data center infrastructure stocks only",
   "china_a_shares": {
@@ -8,40 +8,40 @@
   },
   "safe_harbor": "Educational information only. Not financial advice. Prices can move materially around earnings.",
   "quote_source": {
-    "name": "December 8 completed regular-session closes and local index closes",
-    "as_of": "2026-12-08T16:00:00-05:00",
-    "note": "Pre-market research snapshot on December 9 in Asia/Shanghai. US stock prices are December 8 regular-session closes in USD.",
+    "name": "December 9 completed regular-session closes",
+    "as_of": "2026-12-09T16:00:00-05:00",
+    "note": "December 10 research update in Shanghai. U.S. stock prices are December 9 regular-session closes in USD, before Broadcom’s results and NVIDIA’s 10-Q.",
     "index_context": {
       "start_date": "2026-11-25",
       "end_date": "2026-12-09",
-      "basis": "U.S. indexes through December 8 and CSI 300 through December 9. Price returns use local close levels.",
+      "basis": "December 9 verified local session closes. Price returns use local close levels.",
       "indices": [
         {
           "index": "S&P 500",
           "start_close": 7182.78,
-          "end_close": 7257.08,
-          "end_date": "2026-12-08",
-          "daily_change_percent": 0.48,
-          "change_percent": 1.03,
-          "source_url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e",
+          "end_close": 7258.07,
+          "end_date": "2026-12-09",
+          "daily_change_percent": 0.01,
+          "change_percent": 1.05,
+          "source_url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca",
           "start_source_url": "https://fred.stlouisfed.org/data/SP500"
         },
         {
           "index": "Nasdaq Composite",
           "start_close": 23585.8,
-          "end_close": 24026.1,
-          "end_date": "2026-12-08",
-          "daily_change_percent": 0.84,
-          "change_percent": 1.87,
+          "end_close": 24063.38,
+          "end_date": "2026-12-09",
+          "daily_change_percent": 0.16,
+          "change_percent": 2.02,
           "source_url": "https://fred.stlouisfed.org/data/NASDAQCOM"
         },
         {
           "index": "PHLX Semiconductor",
           "start_close": 8774.86,
-          "end_close": 8933.82,
-          "end_date": "2026-12-08",
-          "daily_change_percent": -0.65,
-          "change_percent": 1.81,
+          "end_close": 9228.14,
+          "end_date": "2026-12-09",
+          "daily_change_percent": 3.29,
+          "change_percent": 5.17,
           "source_url": "https://fred.stlouisfed.org/data/NASDAQSOX"
         },
         {
@@ -61,158 +61,159 @@
         "2026-12-03": 10002.29,
         "2026-12-04": 9362.48,
         "2026-12-07": 8991.85,
-        "2026-12-08": 8933.82
+        "2026-12-08": 8933.82,
+        "2026-12-09": 9228.14
       },
-      "sessions_without_new_closing_low": 0,
+      "sessions_without_new_closing_low": 1,
       "source_url": "https://fred.stlouisfed.org/data/NASDAQSOX"
     }
   },
   "quotes": {
     "SOXX": {
-      "date": "2026-12-08",
-      "last": 130.95,
-      "change_percent": -0.69,
+      "date": "2026-12-09",
+      "last": 135.55,
+      "change_percent": 3.51,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/etf/soxx/history/"
     },
     "LRCX": {
-      "date": "2026-12-08",
-      "last": 188.97,
-      "change_percent": -0.76,
+      "date": "2026-12-09",
+      "last": 191.72,
+      "change_percent": 1.46,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/lrcx/history/"
     },
     "TSM": {
-      "date": "2026-12-08",
-      "last": 337.64,
-      "change_percent": -0.93,
+      "date": "2026-12-09",
+      "last": 341.43,
+      "change_percent": 1.37,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/tsm/history/"
     },
     "KLAC": {
-      "date": "2026-12-08",
-      "last": 139.71,
-      "change_percent": -0.34,
+      "date": "2026-12-09",
+      "last": 143.6,
+      "change_percent": 2.78,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/klac/history/"
     },
     "ASML": {
-      "date": "2026-12-08",
-      "last": 1329.57,
-      "change_percent": -0.3,
+      "date": "2026-12-09",
+      "last": 1309.24,
+      "change_percent": -1.53,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/asml/history/"
     },
     "AMAT": {
-      "date": "2026-12-08",
-      "last": 316.38,
-      "change_percent": 1.38,
+      "date": "2026-12-09",
+      "last": 325.98,
+      "change_percent": 3.03,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/amat/history/"
     },
     "MU": {
-      "date": "2026-12-08",
-      "last": 665.15,
-      "change_percent": -1.91,
+      "date": "2026-12-09",
+      "last": 739.08,
+      "change_percent": 11.11,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/mu/history/"
     },
     "AVGO": {
-      "date": "2026-12-08",
-      "last": 312.04,
-      "change_percent": 0.59,
+      "date": "2026-12-09",
+      "last": 316.37,
+      "change_percent": 1.39,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/avgo/history/"
     },
     "NVDA": {
-      "date": "2026-12-08",
-      "last": 129.86,
-      "change_percent": -0.77,
+      "date": "2026-12-09",
+      "last": 132.82,
+      "change_percent": 2.28,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/nvda/history/"
     },
     "ADI": {
-      "date": "2026-12-08",
-      "last": 338.2,
-      "change_percent": -0.31,
+      "date": "2026-12-09",
+      "last": 345.51,
+      "change_percent": 2.16,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/adi/history/"
     },
     "AMD": {
-      "date": "2026-12-08",
-      "last": 418.96,
-      "change_percent": -2.27,
+      "date": "2026-12-09",
+      "last": 437.85,
+      "change_percent": 4.51,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/amd/history/"
     },
     "MRVL": {
-      "date": "2026-12-08",
-      "last": 146.79,
-      "change_percent": 0.05,
+      "date": "2026-12-09",
+      "last": 153.88,
+      "change_percent": 4.83,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/mrvl/history/"
     },
     "CRDO": {
-      "date": "2026-12-08",
-      "last": 90.85,
-      "change_percent": -4.36,
+      "date": "2026-12-09",
+      "last": 94.24,
+      "change_percent": 3.73,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/crdo/history/"
     },
     "FORM": {
-      "date": "2026-12-08",
-      "last": 76.56,
-      "change_percent": 0.12,
+      "date": "2026-12-09",
+      "last": 78.0,
+      "change_percent": 1.88,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/form/history/"
     },
     "PDFS": {
-      "date": "2026-12-08",
-      "last": 35.08,
-      "change_percent": 3.6,
+      "date": "2026-12-09",
+      "last": 34.48,
+      "change_percent": -1.71,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/pdfs/history/"
     },
     "AEHR": {
-      "date": "2026-12-08",
-      "last": 43.29,
-      "change_percent": -5.67,
+      "date": "2026-12-09",
+      "last": 46.63,
+      "change_percent": 7.72,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/aehr/history/"
     },
     "VICR": {
-      "date": "2026-12-08",
-      "last": 134.0,
-      "change_percent": 1.66,
+      "date": "2026-12-09",
+      "last": 132.81,
+      "change_percent": -0.89,
       "quote_status": "regular_close",
       "data_stale": false,
       "source_url": "https://stockanalysis.com/stocks/vicr/history/"
     }
   },
   "market_emotion": {
-    "score": 88,
-    "state": "sector_selloff_and_event_risk",
-    "basis": "The SOX fell in three consecutive sessions and closed 10.7% below December 3. The December 8 rebound in the Nasdaq did not extend to semiconductors.",
+    "score": 84,
+    "state": "first_rebound_with_policy_and_filing_risk",
+    "basis": "The SOX rebounded 3.29% to 9,228.14 after three declining sessions. December 9 was the first completed session without a new closing low since December 8.",
     "interpretation": "Subjective market risk score. The stock ranks use the six-factor score."
   },
   "strict_scoring": {
-    "methodology_version": "event_adjusted_conviction_v2_2026_12_09",
+    "methodology_version": "event_adjusted_conviction_v2_2026_12_10",
     "fresh_buy_threshold": 82,
     "allow_empty_best_buy_watchlist": true,
     "score_formula": "forward fundamental surprise + narrative and expectation shift + supply-chain moat and diffusion + valuation and reaction gap + financial quality and positioning risk + evidence integrity",
@@ -235,7 +236,7 @@
     "position_sizing_overlay": {
       "is_separate_score": false,
       "rule": "Use the conviction rank only for selection. Size is reduced independently for volatility, portfolio correlation, crowding, customer concentration, liquidity, and earnings risk.",
-      "initial_size": "Zero fresh entries at the December 9 cutoff.",
+      "initial_size": "Zero fresh entries at the December 10 cutoff.",
       "exit_rule": "Review or exit when the guidance, demand, margin, cash-flow, customer, or supply-chain thesis breaks; do not rely on price stops alone."
     },
     "candidate_scores": {
@@ -245,9 +246,9 @@
         "reason": "Etch and deposition benefit from more process steps in advanced logic and memory. Revenue rose 54% to $8.22B, and operating cash flow less capex and intangibles was $3.24B. China was 35% of quarterly revenue. NAND fab spending and delivery timing are the main earnings risks."
       },
       "TSM": {
-        "score": 86,
+        "score": 87,
         "decision": "priority",
-        "reason": "Advanced-node foundry and packaging exposure spans GPU and custom ASIC customers. Q3 revenue rose 41.2% in USD to $46.72B. N2 already represented 8% of wafer revenue. Taiwan concentration, export compliance and the cost of expanding capacity abroad."
+        "reason": "November sales reached NT$561.91B, up 63.5% year over year and down 4.3% from October. Q3 revenue rose 41.2% in USD, with N2 at 8% of wafer revenue."
       },
       "KLAC": {
         "score": 83,
@@ -270,14 +271,14 @@
         "reason": "Q4 sales rose 53% to $10.41B and reported free cash flow reached $2.6B. China licensing and fab timing add risk. The latest annual results came from an earnings release and 8-K. July 26 is the latest independently verified 10-Q."
       },
       "MU": {
-        "score": 78,
-        "decision": "watch_or_caution",
-        "reason": "The FY2026 10-K supports $74.33 of annual diluted EPS. HBM and server DRAM demand still support the business. The earnings base reflects unusually high margins. Falling commodity spot prices raise cycle risk, with FY2027 Q1 results due December 17."
-      },
-      "AVGO": {
         "score": 77,
         "decision": "watch_or_caution",
-        "reason": "Q3 AI semiconductor revenue reached $16.7B and company-defined free cash flow reached $13.7B. December 9 after-close earnings bring event risk. Customer concentration and residual-value support can affect cash conversion."
+        "reason": "Micron rallied 11.11%, but earnings remain exposed to peak margins and falling commodity spot prices. FY2027 Q1 results are due December 17."
+      },
+      "AVGO": {
+        "score": 82,
+        "decision": "watch_or_caution",
+        "reason": "Broadcom’s Q4 revenue rose 97% to $35.44B and AI semiconductor sales rose 245% to $22.3B. Q4 GAAP EPS was $3.22, adjusted EPS was $3.91 and free cash flow was $13.3B. Management guided to $38.7B in Q1 FY27 revenue and $26B in AI semiconductor sales, and raised its FY27 AI sales outlook to $125B from $115B on the call. Quarterly free cash flow slipped from $13.7B to $13.3B despite higher sales. The FY26 Form 10-K had yet to be verified. Watch customer funding, residual-value exposure and cash conversion."
       },
       "MRVL": {
         "score": 73,
@@ -290,9 +291,9 @@
         "reason": "Q2 revenue rose 102% to $540.2M as high-speed connectivity scaled. One end customer accounted for 51% of revenue in the latest 10-Q. Price momentum weakened after results."
       },
       "NVDA": {
-        "score": 68,
+        "score": 70,
         "decision": "watch_or_caution",
-        "reason": "Published Q3 results show $115.8B revenue and $2.70 GAAP EPS, with $130B ±3% Q4 sales guidance for a quarter with an extra week. The December 4 late-filing notice identifies material control weaknesses. The October 25 10-Q was unavailable at the cutoff."
+        "reason": "The December 9 Form 10-Q confirmed $115.8B in Q3 revenue and $2.70 GAAP EPS. Note 12 discloses $118B of maximum gross guarantee exposure, including $105B tied to SB Energy. NVIDIA reported ineffective disclosure controls and material weaknesses. It said the weaknesses caused no misstatement in the current quarter or previously issued financial statements. Prior conclusions on control effectiveness can no longer be relied on. Require evidence that the new controls work and track guarantee exposure."
       }
     },
     "focused_score_audit": {
@@ -307,12 +308,12 @@
       },
       "TSM": {
         "forward_fundamental_surprise": 23,
-        "narrative_and_expectation_shift": 14,
+        "narrative_and_expectation_shift": 15,
         "supply_chain_moat_and_diffusion": 18,
         "valuation_and_reaction_gap": 15,
         "financial_quality_and_positioning_risk": 8,
         "evidence_integrity_and_uncertainty": 8,
-        "total": 86
+        "total": 87
       },
       "KLAC": {
         "forward_fundamental_surprise": 22,
@@ -354,19 +355,19 @@
         "forward_fundamental_surprise": 21,
         "narrative_and_expectation_shift": 10,
         "supply_chain_moat_and_diffusion": 17,
-        "valuation_and_reaction_gap": 15,
+        "valuation_and_reaction_gap": 14,
         "financial_quality_and_positioning_risk": 7,
         "evidence_integrity_and_uncertainty": 8,
-        "total": 78
+        "total": 77
       },
       "AVGO": {
-        "forward_fundamental_surprise": 22,
-        "narrative_and_expectation_shift": 12,
+        "forward_fundamental_surprise": 24,
+        "narrative_and_expectation_shift": 15,
         "supply_chain_moat_and_diffusion": 17,
-        "valuation_and_reaction_gap": 12,
+        "valuation_and_reaction_gap": 13,
         "financial_quality_and_positioning_risk": 6,
-        "evidence_integrity_and_uncertainty": 8,
-        "total": 77
+        "evidence_integrity_and_uncertainty": 7,
+        "total": 82
       },
       "MRVL": {
         "forward_fundamental_surprise": 20,
@@ -392,36 +393,40 @@
         "supply_chain_moat_and_diffusion": 18,
         "valuation_and_reaction_gap": 13,
         "financial_quality_and_positioning_risk": 3,
-        "evidence_integrity_and_uncertainty": 3,
-        "total": 68
+        "evidence_integrity_and_uncertainty": 5,
+        "total": 70
       }
     },
     "evidence_limitations": "One ordinal score only; weights unchanged. No point-in-time consensus history or validated backtest is available. Forward surprise means qualitative earnings trajectory, not measured consensus surprise. Price improves valuation points, not evidence integrity. Undisclosed or unreviewed periodic filings and reported investigations receive explicit deductions.",
     "score_changes_since_prior_review": {
-      "prior_date": "2026-11-23",
-      "LRCX": 2,
+      "prior_date": "2026-12-09",
+      "LRCX": 0,
+      "TSM": 1,
       "KLAC": 0,
-      "ASML": -4,
-      "MU": -2,
-      "AVGO": -1,
-      "MRVL": 1,
-      "CRDO": -5,
-      "NVDA": -1
+      "ASML": 0,
+      "ADI": 0,
+      "AMAT": 0,
+      "MU": -1,
+      "AVGO": 5,
+      "MRVL": 0,
+      "CRDO": 0,
+      "NVDA": 2
     }
   },
   "rankings": {
     "highest_confidence_buys": [],
     "ranking_status": "empty_best_buy_watchlist",
     "actionable_buys": [],
-    "actionable_status": "Lam Research, TSMC and KLA lead the screen. No fresh entries qualified before the U.S. open.",
+    "actionable_status": "TSMC, Lam Research and KLA lead the December 10 screen. No fresh entries qualified.",
     "research_priority": [
-      "LRCX",
       "TSM",
+      "LRCX",
       "KLAC"
     ],
-    "positioning": "Lam, TSMC and KLA rank highest after review of technology exposure, filings and valuation. SOX made another closing low on December 8, resetting the three-session rule.",
+    "positioning": "TSMC moves ahead of Lam on November sales evidence. Broadcom rises to 82 but remains on watch. One of three SOX stabilization sessions is complete.",
     "quality_watch": [
       "ASML",
+      "AVGO",
       "ADI",
       "AMAT",
       "MU"
@@ -435,15 +440,15 @@
       "ASML: The proposed MATCH Act adds China sales and servicing risk. Tool shipments and customer fab readiness affect timing.",
       "ADI: A diversified analog franchise offers less direct leading-edge fab exposure. A high multiple requires sustained growth.",
       "AMAT: China licensing and fab timing add risk. The latest annual results came from an earnings release and 8-K. July 26 is the latest independently verified 10-Q.",
-      "MU: The earnings base reflects unusually high margins. Falling commodity spot prices raise cycle risk, with FY2027 Q1 results due December 17.",
-      "AVGO: December 9 after-close earnings bring event risk. Customer concentration and residual-value support can affect cash conversion.",
+      "MU: Micron rallied 11.11%, but earnings remain exposed to peak margins and falling commodity spot prices. FY2027 Q1 results are due December 17.",
+      "AVGO: Quarterly free cash flow slipped from $13.7B to $13.3B despite higher sales. The FY26 Form 10-K had yet to be verified. Watch customer funding, residual-value exposure and cash conversion.",
       "MRVL: The pending Lumentum deal brings dilution and execution risk. Customer spending is concentrated.",
       "CRDO: One end customer accounted for 51% of revenue in the latest 10-Q. Price momentum weakened after results.",
-      "NVDA: The December 4 late-filing notice identifies material control weaknesses. The October 25 10-Q was unavailable at the cutoff."
+      "NVDA: NVIDIA reported ineffective disclosure controls and material weaknesses. It said the weaknesses caused no misstatement in the current quarter or previously issued financial statements. Prior conclusions on control effectiveness can no longer be relied on. Require evidence that the new controls work and track guarantee exposure."
     ],
     "execution_conditions": {
       "LRCX": "Wait for a sector base and confirm that December-quarter shipments support management’s $8.60B revenue midpoint.",
-      "TSM": "Check December 10 November sales against the $52.3B–$54.3B Q4 revenue guide and wait for the sector to stabilize.",
+      "TSM": "Watch December sales and the $52.3B–$54.3B Q4 revenue guide. Require further SOX stabilization.",
       "KLAC": "Require a sector base and evidence that the $4.70B next-quarter revenue midpoint remains attainable."
     }
   },
@@ -513,7 +518,7 @@
       "Packaging capacity, optics qualification and access to power determine how quickly wafers become operating clusters.",
       "Customer financing, supplier guarantees and cash collection determine how much demand becomes per-share cash flow."
     ],
-    "trend": "SEMI raised its 2026 wafer-fab equipment forecast to $156.7B. Advanced logic, HBM-related DRAM and testing support demand. TrendForce reports weaker DDR4 and NAND spot prices, increasing the risk that commodity-memory profits and future spending normalize.",
+    "trend": "SEMI raised its 2026 wafer-fab equipment forecast to $156.7B. Advanced logic, HBM-related DRAM and testing support demand. TrendForce reports weaker DDR4 and NAND spot prices, increasing the risk that commodity-memory profits and future spending normalize. Broadcom raised its AI sales outlook. Higher financing costs and NVIDIA’s guarantee disclosures increase the importance of customer cash flow and funding terms.",
     "export_control_update": {
       "effective_date": "2026-11-19",
       "summary": "The November 19 BIS rule changes due diligence and licensing for certain advanced-chip transactions involving foundries and packaging providers. Shipment timing and customer eligibility are additional variables for foundry revenue.",
@@ -527,16 +532,16 @@
   },
   "filing_screen": {
     "AVGO": {
-      "period": "FY2026 Q3 ended August 2, 2026; 10-Q filed September 10",
-      "revenue": "$29.6B, +86% YoY",
-      "ai_semiconductor_revenue": "$16.7B, +221% YoY and +54% QoQ",
-      "gaap_net_income": "$13.1B, +216% YoY",
-      "free_cash_flow": "$13.7B, 46% of revenue",
-      "next_guide": "Q4 revenue about $34.8B; AI semiconductor revenue $21.7B; non-GAAP operating income about 66% of revenue",
-      "long_range_signal": "$179.2B remaining performance obligations, spanning software and semiconductors; not an AI-only backlog",
-      "balance_sheet_risk": "$59.419B debt carrying value; $61.079B principal",
-      "risk": "Q4 total revenue was slightly below consensus; gross-margin mix and customer site readiness can limit revenue conversion",
+      "period": "FY2026 Q4 and full year ended November 1. Unaudited results furnished December 9 on Form 8-K. August 2 Form 10-Q was the latest independently verified periodic filing.",
+      "revenue": "$35.442B, +97% YoY",
+      "ai_semiconductor_revenue": "$22.3B, +245% YoY",
+      "free_cash_flow": "$13.3B, 38% of revenue",
+      "next_guide": "Management guided to $38.7B in Q1 FY27 revenue and $26B in AI semiconductor sales, and raised its FY27 AI sales outlook to $125B from $115B on the call.",
+      "risk": "Quarterly free cash flow slipped from $13.7B to $13.3B despite higher sales. The FY26 Form 10-K had yet to be verified. Watch customer funding, residual-value exposure and cash conversion.",
       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+        "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
+        "https://uk.marketscreener.com/news/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand-ce7850dbdd89ff21",
         "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial",
         "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
         "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
@@ -544,16 +549,20 @@
         "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
         "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
       ],
-      "data_stale": false,
+      "data_stale": true,
       "new_financing_risk": "SPV buys XPU/networking and leases to Anthropic, with deliveries expected from 2027. Broadcom provides residual-value support equal to first-lien portion; tranche amount and loss mechanics not quantified in the short release. Not recognized revenue, not automatically all Broadcom debt, and not additional hyperscaler capex.",
-      "reviewed_on": "2026-12-09",
+      "reviewed_on": "2026-12-10",
       "freshness_note": "Review date does not change the reported period. New releases and 8-K exhibits are distinguished from independently reviewed periodic filings.",
-      "customer_concentration": "About 55% of Q3 net revenue came from the five largest end customers",
       "conditional_note_financing": "Anthropic disclosed up to $42B in conditional convertible notes from Broadcom or a designated financial partner. Zero notes issued as of the prospectus.",
-      "next_event": "FY2026 Q4 earnings after the December 9 U.S. close, December 10 in Shanghai."
+      "gaap_diluted_eps": "$3.22",
+      "adjusted_diluted_eps": "$3.91",
+      "filing_review_status": "Q4 results reviewed against the Form 8-K exhibit and earnings call. FY2026 Form 10-K unavailable at the research cutoff.",
+      "prior_q3_long_range_signal": "$179.2B remaining performance obligations, spanning software and semiconductors; not an AI-only backlog",
+      "prior_q3_balance_sheet_risk": "$59.419B debt carrying value; $61.079B principal",
+      "prior_q3_customer_concentration": "About 55% of Q3 net revenue came from the five largest end customers"
     },
     "NVDA": {
-      "period": "FY2027 Q3 ended October 25; November 17 release and 8-K unaudited supplement",
+      "period": "FY2027 Q3 ended October 25. November 17 earnings and December 9 Form 10-Q.",
       "revenue": "$115.8B, +103% YoY and +20% QoQ",
       "data_center_revenue": "$107.6B, +110% YoY",
       "gaap_net_income": "$65.3B, +105% YoY (rounded issuer table)",
@@ -563,6 +572,8 @@
       "commitment_risk": "Q3 CFO commentary reported $102B of combined cloud service agreements and data center lease commitments",
       "profit_quality": "Q3 operating income $77.5B, +115% YoY; operating cash flow $48.253B. Lower guided gross margin and extra-week comparison require normalization.",
       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
         "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm",
@@ -572,12 +583,14 @@
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
       ],
-      "data_stale": true,
-      "reviewed_on": "2026-12-09",
+      "data_stale": false,
+      "reviewed_on": "2026-12-10",
       "freshness_note": "Review date does not change the reported period. New releases and 8-K exhibits are distinguished from independently reviewed periodic filings.",
       "gaap_diluted_eps": "$2.70",
-      "governance": "December 4 Form NT 10-Q disclosed material weaknesses in internal control over financial reporting. NVIDIA stated that these weaknesses had not caused a misstatement in previously issued consolidated financial statements.",
-      "filing_review_status": "Reviewed Q3 earnings and 8-K materials, December 4 late-filing notice, prior Q2 10-Q and FY2026 10-K. October 25 Form 10-Q was unavailable at this cutoff."
+      "governance": "NVIDIA reported ineffective disclosure controls and material weaknesses. It said the weaknesses caused no misstatement in the current quarter or previously issued financial statements. Prior conclusions on control effectiveness can no longer be relied on. Require evidence that the new controls work and track guarantee exposure.",
+      "filing_review_status": "Current 10-Q reviewed. Material control weaknesses remain unresolved.",
+      "contingent_financing": "Maximum contingent exposure as of October 25; the filing reports no payments on those guarantees to date.",
+      "maximum_gross_guarantees_usd_b": 118
     },
     "CRDO": {
       "period": "FY2027 Q2 ended October 31. December 1 results and current Form 10-Q.",
@@ -748,7 +761,7 @@
       "next_guide": "Q4 revenue US$52.3B–US$54.3B",
       "october_revenue": "NT$586.89B, +59.7% YoY",
       "risk": "Production concentration in Taiwan and capital intensity",
-      "reviewed_on": "2026-12-09",
+      "reviewed_on": "2026-12-10",
       "data_stale": false,
       "sources": [
         "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
@@ -756,12 +769,13 @@
         "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
         "https://pr.tsmc.com/english/news/3349",
         "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
-        "https://investor.tsmc.com/english/financial-calendar"
+        "https://investor.tsmc.com/english/financial-calendar",
+        "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf"
       ],
       "export_control_update": "The November 19 BIS rule changes due diligence and licensing for certain advanced-chip transactions involving foundries and packaging providers. Shipment timing and customer eligibility are additional variables for foundry revenue.",
       "adr_eps": 4.6,
       "node_mix": "N2 at 8% and N3 at 33% of Q3 wafer revenue.",
-      "next_event": "November sales are scheduled for December 10 at 13:30 Taipei time."
+      "november_revenue": "NT$561.91B, +63.5% YoY and −4.3% MoM"
     },
     "AMD": {
       "period": "Q3 ended September 26, 2026; November 3 earnings and November 10-Q",
@@ -807,11 +821,11 @@
   "source_intelligence": [
     {
       "publisher": "Benzinga",
-      "date": "2026-12-06",
-      "url": "https://www.benzinga.com/markets/earnings/26/12/63901683/earnings-volatility-watch-broadcom-ai-test-sailpoint-ciena-lululemon",
-      "access": "Public options preview",
-      "signal": "Benzinga estimated a 9.6% implied move around Broadcom earnings at publication. That dated estimate highlights event risk. The issuer confirms the after-close report.",
-      "checked_on": "2026-12-09"
+      "date": "2026-12-09",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars",
+      "access": "Public earnings coverage",
+      "signal": "Broadcom beat sales and adjusted EPS estimates. The earnings call raised the FY27 AI revenue outlook from $115B to $125B.",
+      "checked_on": "2026-12-10"
     },
     {
       "publisher": "EE Times",
@@ -879,19 +893,19 @@
     },
     {
       "publisher": "Reuters",
-      "date": "2026-12-08",
-      "url": "https://new.streetinsider.com/Reuters/Trading%2BDay%3A%2BTech%2Brebound%2Bdoesn%27t%2Binclude%2BNvidia/27452330.html",
-      "access": "Reuters report via syndication",
-      "signal": "The broader tech rebound left NVIDIA behind ahead of the Federal Reserve decision. Separate Reuters reporting on Dutch lobbying over the proposed MATCH Act raises the range of outcomes for China tool sales and service.",
-      "checked_on": "2026-12-09"
+      "date": "2026-12-09",
+      "url": "https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1",
+      "access": "Reuters reporting via Fidelity",
+      "signal": "The Fed raised rates by 25 basis points. Futures repriced the chance of a January hike after the announcement.",
+      "checked_on": "2026-12-10"
     },
     {
       "publisher": "Yahoo Finance",
-      "date": "2026-12-08",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214925198.html",
-      "access": "Indexed AP syndication, cross-checked against AP",
-      "signal": "The S&P 500 and Nasdaq rose while several large AI names lagged. AP’s direct report supplied the close where Yahoo’s full page was unavailable.",
-      "checked_on": "2026-12-09"
+      "date": "2026-12-09",
+      "url": "https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html",
+      "access": "Public earnings coverage",
+      "signal": "Broadcom’s results and Q1 guidance cleared reported expectations. The report highlights investor scrutiny of AI financing.",
+      "checked_on": "2026-12-10"
     }
   ],
   "sources": [
@@ -1028,7 +1042,20 @@
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
     "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
     "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm",
-    "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-press-release.pdf"
+    "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-press-release.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+    "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
+    "https://uk.marketscreener.com/news/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand-ce7850dbdd89ff21",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1",
+    "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf",
+    "https://www.bls.gov/schedule/2026/",
+    "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca",
+    "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars",
+    "https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html"
   ],
   "profit_growth_screen": {
     "scope": "Historical research retained only. Not a current ranking; the user removed the visible section. Current reported figures live in filing_screen.",
@@ -1497,56 +1524,110 @@
   },
   "watchlist_history": {
     "local_file": "best_buy_watchlist_history.csv",
-    "snapshot_date": "2026-12-09",
-    "reference_quote_date": "2026-12-08",
+    "snapshot_date": "2026-12-10",
+    "reference_quote_date": "2026-12-09",
     "record_type": "No short-term entries. NONE records the decision without a price. Separate rows record research priorities at reference closes.",
     "tickers": [],
     "research_priorities": [
-      "LRCX",
       "TSM",
+      "LRCX",
       "KLAC"
     ]
   },
   "valuation_checks": {
-    "basis": "December 8 USD close divided by annual reported GAAP diluted EPS or four times the latest reported diluted EPS. TSM uses issuer-reported USD earnings per ADR. These are illustrations and do not estimate future earnings.",
+    "basis": "December 9 USD close divided by annual reported GAAP diluted EPS or four times the latest reported diluted EPS. TSM uses issuer-reported USD earnings per ADR. These are illustrations and do not estimate future earnings.",
     "LRCX": {
       "basis": "annualized_quarter",
       "reported_diluted_eps": 2.19,
-      "multiple": 21.57
+      "multiple": 21.89
     },
     "TSM": {
       "basis": "annualized_quarter_adr",
       "reported_diluted_eps": 4.6,
-      "multiple": 18.35
+      "multiple": 18.56
     },
     "KLAC": {
       "basis": "annualized_quarter",
       "reported_diluted_eps": 1.18,
-      "multiple": 29.6
+      "multiple": 30.42
     },
     "AMAT": {
       "basis": "annual",
       "reported_diluted_eps": 12.62,
-      "multiple": 25.07
+      "multiple": 25.83
     },
     "MU": {
       "basis": "annual",
       "reported_diluted_eps": 74.33,
-      "multiple": 8.95,
-      "half_annual_eps_pe": 17.9
+      "multiple": 9.94,
+      "half_annual_eps_pe": 19.89
     },
     "NVDA": {
       "basis": "annualized_quarter",
       "reported_diluted_eps": 2.7,
-      "multiple": 12.02
+      "multiple": 12.3
     },
     "AVGO": {
       "basis": "annualized_quarter",
-      "reported_diluted_eps": 2.68,
-      "multiple": 29.11
+      "reported_diluted_eps": 3.22,
+      "multiple": 24.56
     },
     "ASML": {
       "note": "Quoted in USD. Reported EPS is in euros and no mixed-currency multiple is displayed."
+    }
+  },
+  "research_cutoff": "2026-12-10T18:31:00+08:00",
+  "market_updates": {
+    "us_event_date": "2026-12-09",
+    "AVGO": {
+      "q4_revenue_usd_b": 35.442,
+      "q4_revenue_yoy_percent": 97,
+      "q4_ai_semiconductor_revenue_usd_b": 22.3,
+      "q4_ai_semiconductor_revenue_yoy_percent": 245,
+      "q4_gaap_eps": 3.22,
+      "q4_adjusted_eps": 3.91,
+      "q4_free_cash_flow_usd_b": 13.3,
+      "q1_revenue_guide_usd_b": 38.7,
+      "q1_ai_revenue_guide_usd_b": 26,
+      "fy27_ai_revenue_guide_usd_b": 125,
+      "prior_fy27_ai_revenue_guide_usd_b": 115,
+      "risk": "Quarterly free cash flow slipped from $13.7B to $13.3B despite higher sales. The FY26 Form 10-K had yet to be verified. Watch customer funding, residual-value exposure and cash conversion.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+        "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
+        "https://uk.marketscreener.com/news/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand-ce7850dbdd89ff21"
+      ]
+    },
+    "NVDA": {
+      "quarter_end": "2026-10-25",
+      "filed_at": "2026-12-09T16:41:29-05:00",
+      "filed_q3_revenue_usd_b_rounded": 115.8,
+      "filed_q3_gaap_eps": 2.7,
+      "material_weaknesses_unresolved": true,
+      "maximum_gross_guarantees_usd_b": 118,
+      "guarantee_basis": "Maximum contingent exposure as of October 25; the filing reports no payments on those guarantees to date.",
+      "risk": "NVIDIA reported ineffective disclosure controls and material weaknesses. It said the weaknesses caused no misstatement in the current quarter or previously issued financial statements. Prior conclusions on control effectiveness can no longer be relied on. Require evidence that the new controls work and track guarantee exposure.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+      ]
+    },
+    "federal_reserve": {
+      "hike_bps": 25,
+      "target_range_percent": [
+        4.0,
+        4.25
+      ],
+      "median_2027_year_end_projection_percent": 4.6,
+      "median_2027_implied_additional_hikes_bps": 50,
+      "market_reported_january_hike_probability_percent": 75.9,
+      "market_reported_january_probability_before_release_percent": 67,
+      "risk": "The 50-basis-point scenario reflects the Fed’s projections. The January odds are a separate futures reading. Higher rates raise the cost of financing AI infrastructure and pressure valuations that depend on distant cash flows.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+        "https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1"
+      ]
     }
   }
 }
