@@ -425,62 +425,62 @@
       "TSM": {
         "score": 88,
         "decision": "priority",
-        "reason": "Q3 revenue grew 41.2% to $46.72B. Gross margin reached 66.4% and EPS was $4.60 per ADR. November sales rose 63.5% year over year. Nine-month operating cash less purchases of plant and equipment rose 75% to NT$1.11T. The ten largest customers accounted for 78% of 2025 sales. Taiwan concentration, new export licenses and overseas fab costs could pressure margins."
+        "reason": "TSMC stays first. Processes at 7 nm and below accounted for 79% of wafer revenue, including 8% from N2. Competing accelerator designs can all generate foundry orders. Geographic concentration keeps the financial quality score at 8/16."
       },
       "AMAT": {
         "score": 87,
         "decision": "priority",
-        "reason": "Q4 sales grew 53% to $10.41B. GAAP EPS was $3.40. The new annual filing shows $25.76B in backlog. Applied expects to fill about 80% within a year. FY26 free cash flow rose 9% to $6.20B. Receivables rose 74% year over year, faster than quarterly revenue. China represented about 25.4% of Q4 sales, derived from annual and nine-month disclosures."
+        "reason": "The $25.76B backlog supports demand for deposition and materials tools. Applied expects to fill about 80% within a year. Q4 operating margin rose from 25.2% to 35.1%, but the order book still needs to convert to cash."
       },
       "LRCX": {
         "score": 86,
         "decision": "priority",
-        "reason": "Q1 FY27 sales grew 54% to $8.22B. GAAP EPS was $2.19. Operating cash of $3.50B exceeded net income of $2.75B. More complex chips require additional etch and deposition steps. China accounted for 35% of quarterly revenue versus 34% last fiscal year. Export licenses and memory spending create more uncertainty than the cash generation suggests."
+        "reason": "Etching and deposition become more important as chipmakers add layers. Memory rose from 34% to 46% of equipment and upgrade revenue in a year. Lam has more exposure to memory investment cycles than that growth rate alone suggests."
       },
       "KLAC": {
-        "score": 83,
+        "score": 84,
         "decision": "watch",
-        "reason": "Q1 FY27 sales rose 29% to $4.14B. EPS was $1.18 and free cash flow was $1.34B. Manufacturers need more inspection as chips become harder to produce. China supplied 34.5% of sales. KLA trades at a premium to both equipment leaders."
+        "reason": "Expectations gain one point. Subtracting reported China sales from total sales gives $2.71B elsewhere, up 39.5% versus 28.9% for the company. This broadens demand for inspection tools, though 21.77× forward earnings still prices in strong execution."
       },
       "ASML": {
         "score": 82,
         "decision": "watch",
-        "reason": "Q3 sales rose 55% to €11.66B at a 57.5% gross margin. Earnings included a €510M pretax gain on investments. China restrictions could affect tool sales and service. The share of sales to China is not an estimate of losses."
+        "reason": "ASML retains full competitive advantage points for extreme ultraviolet lithography. Service and upgrade revenue reached €3.29B. A €510M investment gain lifted pretax income without raising operating profit."
       },
       "AVGO": {
         "score": 81,
         "decision": "watch",
-        "reason": "Q4 sales rose 97% to $35.44B. AI chips contributed $22.3B. GAAP EPS was $3.22. Management projects $26B of AI sales next quarter. Receivables rose 179% year over year. A rack lease carries up to $43B in contingent support on full deployment."
+        "reason": "AI chip revenue rose 245% to $22.3B. Management expects $26B next quarter and $125B for FY27. Broadcom stays one point below the cutoff. The FY26 figures come from the unaudited earnings exhibit. We could not verify the FY26 10-K by the review time."
       },
       "ADI": {
-        "score": 80,
+        "score": 79,
         "decision": "watch",
-        "reason": "Q4 sales grew 42% to $4.37B. EPS was $3.40. Two distributors accounted for 42% of FY26 revenue. Channel restocking can temporarily lift orders. Watch end demand and distributor inventory through the next quarter."
+        "reason": "Industrial revenue rose 55% and contributed half of sales. Financial quality loses one point because inventory days rose from 133 to 138 and collection days from 46 to 49 over the year. Two distributors accounted for 42% of FY26 sales."
       },
       "MU": {
         "score": 77,
         "decision": "watch",
-        "reason": "Q4 sales reached $54.23B and EPS was $32.87. Gross margin reached 86.8%. Remaining performance obligations rose from $5B in May to $134B in September. A low P/E assumes strong memory prices persist. Much of the customer deposit balance is repayable."
+        "reason": "Micron earned an 86.8% gross margin in Q4. Its 4.23× forward multiple assumes unusually high memory profits. Of $134B in remaining contracted sales, only about a quarter is expected within a year. Most related deposits are repayable."
       },
-      "AMD": {
+      "CRDO": {
         "score": 75,
         "decision": "caution",
-        "reason": "Q3 sales rose 45% to $13.38B and EPS reached $1.46. Data center revenue rose 97% to $8.5B, accelerating from 32% growth in FY25. Two customer warrants each cover up to 160 million shares if milestones are met."
+        "reason": "Fundamentals gain two points as revenue doubled and operating margin remained above 26%. Value gains two because a 20% cut to forward earnings would still leave a 12.56× multiple. Quality loses one as one customer rose from 16% to 51% of quarterly sales and operating margin fell 2.7 percentage points."
+      },
+      "AMD": {
+        "score": 74,
+        "decision": "caution",
+        "reason": "Data center sales rose 97% to $8.5B. Financial quality loses one point for the terms of two customer agreements. Each grants contingent rights to up to 160M shares. None had vested by September 26. The remaining $4.5B of grant value reduces reported revenue as qualifying sales occur."
       },
       "MRVL": {
         "score": 73,
         "decision": "caution",
-        "reason": "Q3 revenue rose 52% to $3.16B. Data center sales grew 75% and operating cash reached $775.5M. Lumentum requires shareholder and regulatory approvals. Dilution, integration costs and reliance on cloud spending warrant caution."
-      },
-      "CRDO": {
-        "score": 72,
-        "decision": "caution",
-        "reason": "Q2 revenue rose 102% to $540.2M. EPS reached $0.80. One customer represented 51% of sales versus 16% a year earlier. A single customer could drive a large earnings revision if it cuts or postpones orders. Monitor diversification and stock compensation."
+        "reason": "Data center sales rose 75%. One direct customer grew from 11% to 22% of revenue. Diluted shares rose 6.8% year over year. If the proposed Lumentum deal closes, former Lumentum holders would own about a third of the combined company on a fully diluted basis."
       },
       "NVDA": {
         "score": 70,
         "decision": "caution",
-        "reason": "Q3 sales rose 103% to $115.8B. EPS reached $2.70. Nine-month operating cash was $122.7B. Receivables absorbed $42.6B. The Q4 outlook assumes zero China data center compute revenue. The 10-Q reports unresolved control weaknesses and $390B of supply commitments. NVIDIA reported no related misstatement."
+        "reason": "Data center sales grew 110% to $107.6B. The $130B outlook already excludes China data center compute revenue and includes an extra week. Adjusting for 14 weeks versus 13, midpoint sales per week rise about 4.2%. The 10-Q identifies material weaknesses in controls without identifying a related misstatement."
       }
     },
     "focused_score_audit": {
@@ -513,12 +513,12 @@
       },
       "KLAC": {
         "forward_fundamental_surprise": 22,
-        "narrative_and_expectation_shift": 14,
+        "narrative_and_expectation_shift": 15,
         "supply_chain_moat_and_diffusion": 17,
         "valuation_and_reaction_gap": 13,
         "financial_quality_and_positioning_risk": 9,
         "evidence_integrity_and_uncertainty": 8,
-        "total": 83
+        "total": 84
       },
       "ASML": {
         "forward_fundamental_surprise": 23,
@@ -543,9 +543,9 @@
         "narrative_and_expectation_shift": 12,
         "supply_chain_moat_and_diffusion": 15,
         "valuation_and_reaction_gap": 10,
-        "financial_quality_and_positioning_risk": 13,
+        "financial_quality_and_positioning_risk": 12,
         "evidence_integrity_and_uncertainty": 8,
-        "total": 80
+        "total": 79
       },
       "MU": {
         "forward_fundamental_surprise": 21,
@@ -556,14 +556,23 @@
         "evidence_integrity_and_uncertainty": 8,
         "total": 77
       },
+      "CRDO": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 11,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 13,
+        "financial_quality_and_positioning_risk": 5,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 75
+      },
       "AMD": {
         "forward_fundamental_surprise": 21,
         "narrative_and_expectation_shift": 13,
         "supply_chain_moat_and_diffusion": 15,
         "valuation_and_reaction_gap": 9,
-        "financial_quality_and_positioning_risk": 9,
+        "financial_quality_and_positioning_risk": 8,
         "evidence_integrity_and_uncertainty": 8,
-        "total": 75
+        "total": 74
       },
       "MRVL": {
         "forward_fundamental_surprise": 20,
@@ -573,15 +582,6 @@
         "financial_quality_and_positioning_risk": 6,
         "evidence_integrity_and_uncertainty": 8,
         "total": 73
-      },
-      "CRDO": {
-        "forward_fundamental_surprise": 20,
-        "narrative_and_expectation_shift": 11,
-        "supply_chain_moat_and_diffusion": 16,
-        "valuation_and_reaction_gap": 11,
-        "financial_quality_and_positioning_risk": 6,
-        "evidence_integrity_and_uncertainty": 8,
-        "total": 72
       },
       "NVDA": {
         "forward_fundamental_surprise": 22,
@@ -595,19 +595,993 @@
     },
     "evidence_limitations": "One ordinal score only; weights unchanged. No point-in-time consensus history or validated backtest is available. Forward surprise means qualitative earnings trajectory, not measured consensus surprise. Price improves valuation points, not evidence integrity. Undisclosed or unreviewed periodic filings and reported investigations receive explicit deductions.",
     "score_changes_since_prior_review": {
-      "prior_date": "2026-12-10",
-      "TSM": 1,
-      "AMAT": 8,
+      "prior_date": "2026-12-15",
+      "prior_cutoff": "2026-12-15T21:40:00+08:00",
+      "TSM": 0,
+      "AMAT": 0,
       "LRCX": 0,
-      "KLAC": 0,
+      "KLAC": 1,
       "ASML": 0,
-      "AVGO": -1,
-      "ADI": 0,
+      "AVGO": 0,
+      "ADI": -1,
       "MU": 0,
-      "AMD": null,
+      "CRDO": 3,
+      "AMD": -1,
       "MRVL": 0,
-      "CRDO": 0,
       "NVDA": 0
+    },
+    "previous_review": {
+      "cutoff": "2026-12-15T21:40:00+08:00",
+      "scores": {
+        "TSM": {
+          "forward_fundamental_surprise": 23,
+          "narrative_and_expectation_shift": 15,
+          "supply_chain_moat_and_diffusion": 18,
+          "valuation_and_reaction_gap": 16,
+          "financial_quality_and_positioning_risk": 8,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 88
+        },
+        "AMAT": {
+          "forward_fundamental_surprise": 23,
+          "narrative_and_expectation_shift": 14,
+          "supply_chain_moat_and_diffusion": 17,
+          "valuation_and_reaction_gap": 16,
+          "financial_quality_and_positioning_risk": 9,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 87
+        },
+        "LRCX": {
+          "forward_fundamental_surprise": 23,
+          "narrative_and_expectation_shift": 14,
+          "supply_chain_moat_and_diffusion": 17,
+          "valuation_and_reaction_gap": 16,
+          "financial_quality_and_positioning_risk": 8,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 86
+        },
+        "KLAC": {
+          "forward_fundamental_surprise": 22,
+          "narrative_and_expectation_shift": 14,
+          "supply_chain_moat_and_diffusion": 17,
+          "valuation_and_reaction_gap": 13,
+          "financial_quality_and_positioning_risk": 9,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 83
+        },
+        "ASML": {
+          "forward_fundamental_surprise": 23,
+          "narrative_and_expectation_shift": 13,
+          "supply_chain_moat_and_diffusion": 18,
+          "valuation_and_reaction_gap": 12,
+          "financial_quality_and_positioning_risk": 8,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 82
+        },
+        "AVGO": {
+          "forward_fundamental_surprise": 24,
+          "narrative_and_expectation_shift": 15,
+          "supply_chain_moat_and_diffusion": 17,
+          "valuation_and_reaction_gap": 12,
+          "financial_quality_and_positioning_risk": 6,
+          "evidence_integrity_and_uncertainty": 7,
+          "total": 81
+        },
+        "ADI": {
+          "forward_fundamental_surprise": 22,
+          "narrative_and_expectation_shift": 12,
+          "supply_chain_moat_and_diffusion": 15,
+          "valuation_and_reaction_gap": 10,
+          "financial_quality_and_positioning_risk": 13,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 80
+        },
+        "MU": {
+          "forward_fundamental_surprise": 21,
+          "narrative_and_expectation_shift": 10,
+          "supply_chain_moat_and_diffusion": 17,
+          "valuation_and_reaction_gap": 14,
+          "financial_quality_and_positioning_risk": 7,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 77
+        },
+        "AMD": {
+          "forward_fundamental_surprise": 21,
+          "narrative_and_expectation_shift": 13,
+          "supply_chain_moat_and_diffusion": 15,
+          "valuation_and_reaction_gap": 9,
+          "financial_quality_and_positioning_risk": 9,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 75
+        },
+        "MRVL": {
+          "forward_fundamental_surprise": 20,
+          "narrative_and_expectation_shift": 12,
+          "supply_chain_moat_and_diffusion": 16,
+          "valuation_and_reaction_gap": 11,
+          "financial_quality_and_positioning_risk": 6,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 73
+        },
+        "CRDO": {
+          "forward_fundamental_surprise": 20,
+          "narrative_and_expectation_shift": 11,
+          "supply_chain_moat_and_diffusion": 16,
+          "valuation_and_reaction_gap": 11,
+          "financial_quality_and_positioning_risk": 6,
+          "evidence_integrity_and_uncertainty": 8,
+          "total": 72
+        },
+        "NVDA": {
+          "forward_fundamental_surprise": 22,
+          "narrative_and_expectation_shift": 8,
+          "supply_chain_moat_and_diffusion": 18,
+          "valuation_and_reaction_gap": 14,
+          "financial_quality_and_positioning_risk": 3,
+          "evidence_integrity_and_uncertainty": 5,
+          "total": 70
+        }
+      },
+      "score_changes_since_prior_review": {
+        "prior_date": "2026-12-10",
+        "TSM": 1,
+        "AMAT": 8,
+        "LRCX": 0,
+        "KLAC": 0,
+        "ASML": 0,
+        "AVGO": -1,
+        "ADI": 0,
+        "MU": 0,
+        "AMD": null,
+        "MRVL": 0,
+        "CRDO": 0,
+        "NVDA": 0
+      }
+    },
+    "review_cutoff": "2026-12-15T10:14:00-05:00",
+    "reviews": {
+      "TSM": {
+        "ticker": "TSM",
+        "company": "Taiwan Semiconductor",
+        "previous_score": 88,
+        "score": 88,
+        "change": 0,
+        "factor_changes": {},
+        "meets_score_threshold": true,
+        "fresh_entry": false,
+        "headline": "Advanced chips support margins",
+        "score_rationale": "TSMC stays first. Processes at 7 nm and below accounted for 79% of wafer revenue, including 8% from N2. Competing accelerator designs can all generate foundry orders. Geographic concentration keeps the financial quality score at 8/16.",
+        "cash_quality": "Operating cash exceeded profit by 18%, but plant and equipment used more than half of that cash. Cash left after these purchases rose 75% year over year. Overseas factories may reduce gross margins as they ramp.",
+        "upgrade_test": "December revenue near NT$546B and gross margin within the 65–67% range would support the current ranking.",
+        "downside_test": "Recheck below NT$514B at the assumed exchange rate or on a confirmed delay to A16. New software licensing rules create timing risk.",
+        "latest_quarter": {
+          "period": "Q3 2026",
+          "end": "2026-09-30",
+          "currency": "$",
+          "revenue_m": 46720,
+          "sales_growth_yoy_percent": 41.2,
+          "operating_margin_percent": 58.7,
+          "accounting": "Taiwan IFRS"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 53300,
+          "currency": "$",
+          "change_vs_quarter_percent": 14.084,
+          "estimate_currency": "NT$",
+          "fiscal_year": 2026,
+          "analyst_annual_sales_m": 5590000,
+          "reported_fiscal_ytd_m": 3898726.974,
+          "quarters_after_guided_quarter": 0,
+          "required_quarterly_average_m": 1691273.026,
+          "required_average_vs_guidance_percent": -0.216,
+          "interpretation": "The NT$5.59T analyst estimate for 2026 implies roughly NT$542B of December sales. Management’s US$53.3B midpoint implies NT$546B for December at NT$31.8 per US dollar, 2.8% below November.",
+          "ntd_per_usd": 31.8,
+          "october_sales_ntd_m": 586890,
+          "november_sales_ntd_m": 561907,
+          "implied_december_midpoint_ntd_m": 546143,
+          "implied_december_consensus_ntd_m": 542476.026
+        },
+        "cash_flow": {
+          "period": "9M 2026",
+          "currency": "NT$",
+          "operating_cash_m": 2402116.725,
+          "capital_spending_m": 1289970.777,
+          "cash_after_capex_m": 1112145.948,
+          "net_income_m": 2042923.054,
+          "operating_cash_to_profit_percent": 117.58,
+          "after_capex_to_profit_percent": 54.44,
+          "comparability_note": "Cash, consolidated profit and annual sales estimates use NT$. Quarter sales and guidance use US$. Q4 guidance translation assumes NT$31.8 per US$."
+        },
+        "valuation": {
+          "reference_close": 323.2,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 21.96,
+          "forward_pe": 15.59,
+          "pe_at_20pct_estimate_cut": 19.4875,
+          "morning_price_usd": 320.81,
+          "morning_time_et": "10:06",
+          "morning_change_percent": -0.74,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
+          "6-K": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+          "20-F": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+          "November sales": "https://pr.tsmc.com/english/news/3361",
+          "Earnings call": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=3",
+          "A16 licensing": "https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16/",
+          "Price history": "https://stockanalysis.com/stocks/tsm/history/",
+          "Quote": "https://stockanalysis.com/stocks/tsm/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/tsm/forecast/"
+        }
+      },
+      "AMAT": {
+        "ticker": "AMAT",
+        "company": "Applied Materials",
+        "previous_score": 87,
+        "score": 87,
+        "change": 0,
+        "factor_changes": {},
+        "meets_score_threshold": true,
+        "fresh_entry": false,
+        "headline": "Collections improved in Q4",
+        "score_rationale": "The $25.76B backlog supports demand for deposition and materials tools. Applied expects to fill about 80% within a year. Q4 operating margin rose from 25.2% to 35.1%, but the order book still needs to convert to cash.",
+        "cash_quality": "Receivables absorbed $3.79B over the year. In Q4, operating cash less capex was $2.62B, or 96% of profit. That recovery tempers the weak full-year result and keeps the quality score unchanged.",
+        "upgrade_test": "Q1 sales above the $11.1B midpoint and another quarter of strong collections would strengthen the case.",
+        "downside_test": "Reduce conviction below $10.6B if orders also slow. China generated about 25% of Q4 revenue, so licensing changes can move delivery dates.",
+        "latest_quarter": {
+          "period": "Q4 FY26",
+          "end": "2026-10-25",
+          "currency": "$",
+          "revenue_m": 10409,
+          "sales_growth_yoy_percent": 53.1,
+          "operating_margin_percent": 35.1,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 11100,
+          "currency": "$",
+          "change_vs_quarter_percent": 6.638,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 48200,
+          "reported_fiscal_ytd_m": 0,
+          "quarters_after_guided_quarter": 3,
+          "required_quarterly_average_m": 12366.6667,
+          "required_average_vs_guidance_percent": 11.411,
+          "interpretation": "To reach the FY27 sales estimate of $48.20B, Q2 through Q4 would need to average $12.37B per quarter, 11.4% above the midpoint for the coming quarter."
+        },
+        "cash_flow": {
+          "period": "FY26",
+          "currency": "$",
+          "operating_cash_m": 8868,
+          "capital_spending_m": 2672,
+          "cash_after_capex_m": 6196,
+          "net_income_m": 10088,
+          "operating_cash_to_profit_percent": 87.91,
+          "after_capex_to_profit_percent": 61.42,
+          "comparability_note": ""
+        },
+        "valuation": {
+          "reference_close": 297.27,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 23.56,
+          "forward_pe": 15.32,
+          "pe_at_20pct_estimate_cut": 19.15,
+          "morning_price_usd": 299.2,
+          "morning_time_et": "9:45",
+          "morning_change_percent": 0.65,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "Price history": "https://stockanalysis.com/stocks/amat/history/",
+          "Quote": "https://stockanalysis.com/stocks/amat/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/amat/forecast/"
+        }
+      },
+      "LRCX": {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "previous_score": 86,
+        "score": 86,
+        "change": 0,
+        "factor_changes": {},
+        "meets_score_threshold": true,
+        "fresh_entry": false,
+        "headline": "Strong cash flow includes a timing benefit",
+        "score_rationale": "Etching and deposition become more important as chipmakers add layers. Memory rose from 34% to 46% of equipment and upgrade revenue in a year. Lam has more exposure to memory investment cycles than that growth rate alone suggests.",
+        "cash_quality": "Operating assets and liabilities added $535M to quarterly cash flow. Without that contribution, cash after investment would equal about 98% of profit, versus 118% as reported. The quarter alone does not justify more quality points.",
+        "upgrade_test": "Look for $8.6B of December-quarter sales and cash flow that holds up as accrued liabilities are paid. The 16× review level is about $165.",
+        "downside_test": "Watch for a drop below the $8.2B sales floor or delayed memory orders. China accounted for 35% of sales.",
+        "latest_quarter": {
+          "period": "Q1 FY27",
+          "end": "2026-09-27",
+          "currency": "$",
+          "revenue_m": 8219.418,
+          "sales_growth_yoy_percent": 54.4,
+          "operating_margin_percent": 40.0,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 8600,
+          "currency": "$",
+          "change_vs_quarter_percent": 4.63,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 35390,
+          "reported_fiscal_ytd_m": 8219.418,
+          "quarters_after_guided_quarter": 2,
+          "required_quarterly_average_m": 9285.291,
+          "required_average_vs_guidance_percent": 7.969,
+          "interpretation": "To reach the FY27 sales estimate of $35.39B, Q3 and Q4 would need to average $9.29B per quarter, 8.0% above the midpoint for the coming quarter."
+        },
+        "cash_flow": {
+          "period": "Q1 FY27",
+          "currency": "$",
+          "operating_cash_m": 3497.652,
+          "capital_spending_m": 257.697,
+          "cash_after_capex_m": 3239.955,
+          "net_income_m": 2753.138,
+          "operating_cash_to_profit_percent": 127.04,
+          "after_capex_to_profit_percent": 117.68,
+          "comparability_note": "The investment line includes purchases of intangible assets."
+        },
+        "valuation": {
+          "reference_close": 174.49,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 26,
+          "forward_pe": 16.97,
+          "pe_at_20pct_estimate_cut": 21.2125,
+          "morning_price_usd": 174.0,
+          "morning_time_et": "9:56",
+          "morning_change_percent": -0.28,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://investor.lamresearch.com/content/dam/newsroom/press_release_pdfs/2026-10-21-Lam-Research-Corporation-Reports-Financial-Results-for-the-Quarter-Ended-September-27%2C-2026.pdf#page=1",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+          "Price history": "https://stockanalysis.com/stocks/lrcx/history/",
+          "Quote": "https://stockanalysis.com/stocks/lrcx/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/lrcx/forecast/"
+        }
+      },
+      "KLAC": {
+        "ticker": "KLAC",
+        "company": "KLA",
+        "previous_score": 83,
+        "score": 84,
+        "change": 1,
+        "factor_changes": {
+          "narrative_and_expectation_shift": 1
+        },
+        "meets_score_threshold": true,
+        "fresh_entry": false,
+        "headline": "Growth broadened outside China",
+        "score_rationale": "Expectations gain one point. Subtracting reported China sales from total sales gives $2.71B elsewhere, up 39.5% versus 28.9% for the company. This broadens demand for inspection tools, though 21.77× forward earnings still prices in strong execution.",
+        "cash_quality": "Quarterly capex rose to $195M from $96M a year earlier. Cash after investment still covered 86% of profit. The 45% operating margin is calculated from revenue less cost of revenue, R&D and selling, general and administrative expenses.",
+        "upgrade_test": "Watch for sales near $4.70B, gross margin near 61.8% and further growth outside China.",
+        "downside_test": "Below $4.50B in sales or 60.8% gross margin, the premium to Lam and Applied would be harder to justify.",
+        "latest_quarter": {
+          "period": "Q1 FY27",
+          "end": "2026-09-30",
+          "currency": "$",
+          "revenue_m": 4136.015,
+          "sales_growth_yoy_percent": 28.9,
+          "operating_margin_percent": 45.0,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 4700,
+          "currency": "$",
+          "change_vs_quarter_percent": 13.636,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 18880,
+          "reported_fiscal_ytd_m": 4136.015,
+          "quarters_after_guided_quarter": 2,
+          "required_quarterly_average_m": 5021.9925,
+          "required_average_vs_guidance_percent": 6.851,
+          "interpretation": "To reach the FY27 sales estimate of $18.88B, Q3 and Q4 would need to average $5.02B per quarter, 6.9% above the midpoint for the coming quarter."
+        },
+        "cash_flow": {
+          "period": "Q1 FY27",
+          "currency": "$",
+          "operating_cash_m": 1530.939,
+          "capital_spending_m": 194.756,
+          "cash_after_capex_m": 1336.183,
+          "net_income_m": 1548.588,
+          "operating_cash_to_profit_percent": 98.86,
+          "after_capex_to_profit_percent": 86.28,
+          "comparability_note": ""
+        },
+        "valuation": {
+          "reference_close": 135.3,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 33.92,
+          "forward_pe": 21.77,
+          "pe_at_20pct_estimate_cut": 27.2125,
+          "morning_price_usd": 135.84,
+          "morning_time_et": "10:04",
+          "morning_change_percent": 0.4,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+          "Price history": "https://stockanalysis.com/stocks/klac/history/",
+          "Quote": "https://stockanalysis.com/stocks/klac/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/klac/forecast/"
+        }
+      },
+      "ASML": {
+        "ticker": "ASML",
+        "company": "ASML Holding",
+        "previous_score": 82,
+        "score": 82,
+        "change": 0,
+        "factor_changes": {},
+        "meets_score_threshold": true,
+        "fresh_entry": false,
+        "headline": "Deposits make quarterly cash flow uneven",
+        "score_rationale": "ASML retains full competitive advantage points for extreme ultraviolet lithography. Service and upgrade revenue reached €3.29B. A €510M investment gain lifted pretax income without raising operating profit.",
+        "cash_quality": "Q3 operating cash of €11.80B exceeded the nine-month total. Operating assets and liabilities contributed €7.01B in the quarter, including customer prepayments. The longer period better captures cash generation.",
+        "upgrade_test": "Look for at least €14.2B of Q4 sales with gross margin near 57% and deposits turning into installed systems.",
+        "downside_test": "Watch export restrictions on older tools and service. The proposed MATCH restrictions remain uncertain. Only part of the China business may be affected.",
+        "latest_quarter": {
+          "period": "Q3 2026",
+          "end": "2026-09-27",
+          "currency": "€",
+          "revenue_m": 11662,
+          "sales_growth_yoy_percent": 55.2,
+          "operating_margin_percent": 44.4,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 14700,
+          "currency": "€",
+          "change_vs_quarter_percent": 26.05,
+          "estimate_currency": "€",
+          "fiscal_year": 2026,
+          "analyst_annual_sales_m": 44460,
+          "reported_fiscal_ytd_m": 29755.4,
+          "quarters_after_guided_quarter": 0,
+          "required_quarterly_average_m": 14704.6,
+          "required_average_vs_guidance_percent": 0.031,
+          "interpretation": "The FY26 estimate of €44.46B implies €14.70B of Q4 sales. That compares with management’s €14.70B midpoint."
+        },
+        "cash_flow": {
+          "period": "9M 2026",
+          "currency": "€",
+          "operating_cash_m": 11315,
+          "capital_spending_m": 1115.1,
+          "cash_after_capex_m": 10199.9,
+          "net_income_m": 10634.7,
+          "operating_cash_to_profit_percent": 106.4,
+          "after_capex_to_profit_percent": 95.91,
+          "comparability_note": "Euro statements. Excludes separately reported €140.4M of intangible purchases. Including them gives €10.06B after investment."
+        },
+        "valuation": {
+          "reference_close": 1271.57,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 33.86,
+          "forward_pe": 21.18,
+          "pe_at_20pct_estimate_cut": 26.475,
+          "morning_price_usd": 1294.12,
+          "morning_time_et": "9:54",
+          "morning_change_percent": 1.77,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
+          "6-K": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+          "20-F": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+          "Statements": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm",
+          "Policy coverage": "https://finance.yahoo.com/technology/articles/asml-lam-research-stock-fall-130759836.html",
+          "Investor call": "https://stockanalysis.com/quote/ams/ASML/transcripts/651248-q3-2026-investor-call/",
+          "Price history": "https://stockanalysis.com/stocks/asml/history/",
+          "Quote": "https://stockanalysis.com/stocks/asml/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/asml/forecast/"
+        }
+      },
+      "AVGO": {
+        "ticker": "AVGO",
+        "company": "Broadcom",
+        "previous_score": 81,
+        "score": 81,
+        "change": 0,
+        "factor_changes": {},
+        "meets_score_threshold": false,
+        "fresh_entry": false,
+        "headline": "Receivables grew more than twice as fast as sales",
+        "score_rationale": "AI chip revenue rose 245% to $22.3B. Management expects $26B next quarter and $125B for FY27. Broadcom stays one point below the cutoff. The FY26 figures come from the unaudited earnings exhibit. We could not verify the FY26 10-K by the review time.",
+        "cash_quality": "Full-year cash after capex nearly matched profit. In Q4, receivables rose 45.3% sequentially to $19.91B against 19.8% sales growth. Cash after capex fell from 46.2% to 37.7% of sales. Check the annual filing for collections and sales of receivables.",
+        "upgrade_test": "Look for FY26 filing confirmation, better cash collection and at least $38.7B of sales in Q1.",
+        "downside_test": "Reduce conviction if receivables keep outpacing sales or customer financing expands. The rack lease backstop could reach $43B at full deployment. Actual payments depend on defaults and recoveries.",
+        "latest_quarter": {
+          "period": "Q4 FY26",
+          "end": "2026-11-01",
+          "currency": "$",
+          "revenue_m": 35442,
+          "sales_growth_yoy_percent": 96.7,
+          "operating_margin_percent": 54.8,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 38700,
+          "currency": "$",
+          "change_vs_quarter_percent": 9.192,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 179120,
+          "reported_fiscal_ytd_m": 0,
+          "quarters_after_guided_quarter": 3,
+          "required_quarterly_average_m": 46806.6667,
+          "required_average_vs_guidance_percent": 20.947,
+          "interpretation": "To reach the FY27 sales estimate of $179.12B, Q2 through Q4 would need to average $46.81B per quarter, 20.9% above the midpoint for the coming quarter."
+        },
+        "cash_flow": {
+          "period": "FY26",
+          "currency": "$",
+          "operating_cash_m": 47239,
+          "capital_spending_m": 1958,
+          "cash_after_capex_m": 45281,
+          "net_income_m": 45466,
+          "operating_cash_to_profit_percent": 103.9,
+          "after_capex_to_profit_percent": 99.59,
+          "comparability_note": ""
+        },
+        "valuation": {
+          "reference_close": 348.12,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 37.39,
+          "forward_pe": 17.61,
+          "pe_at_20pct_estimate_cut": 22.0125,
+          "morning_price_usd": 353.89,
+          "morning_time_et": "10:07",
+          "morning_change_percent": 1.66,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Q4 exhibit": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "August 10-Q": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+          "FY25 10-K": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+          "Lease 8-K": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+          "Earnings call": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
+          "Filing index": "https://investors.broadcom.com/financial-information/broadcom-inc-sec-filings",
+          "Price history": "https://stockanalysis.com/stocks/avgo/history/",
+          "Quote": "https://stockanalysis.com/stocks/avgo/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/avgo/forecast/"
+        }
+      },
+      "ADI": {
+        "ticker": "ADI",
+        "company": "Analog Devices",
+        "previous_score": 80,
+        "score": 79,
+        "change": -1,
+        "factor_changes": {
+          "financial_quality_and_positioning_risk": -1
+        },
+        "meets_score_threshold": false,
+        "fresh_entry": false,
+        "headline": "Inventory and collections slowed",
+        "score_rationale": "Industrial revenue rose 55% and contributed half of sales. Financial quality loses one point because inventory days rose from 133 to 138 and collection days from 46 to 49 over the year. Two distributors accounted for 42% of FY26 sales.",
+        "cash_quality": "Cash after investment exceeded annual earnings by 9%. The Q1 midpoint implies only 0.6% more sales than Q4, a 40.3% operating margin and an 11.2% decline in GAAP earnings per share to $3.02.",
+        "upgrade_test": "Look for Q1 sales at or above $4.4B and inventory and collections moving back toward 133 and 46 days.",
+        "downside_test": "If sales fall below $4.25B while channel inventory rises, shipments may be running ahead of end demand.",
+        "latest_quarter": {
+          "period": "Q4 FY26",
+          "end": "2026-10-31",
+          "currency": "$",
+          "revenue_m": 4373.42,
+          "sales_growth_yoy_percent": 42.2,
+          "operating_margin_percent": 42.7,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 4400,
+          "currency": "$",
+          "change_vs_quarter_percent": 0.608,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 18840,
+          "reported_fiscal_ytd_m": 0,
+          "quarters_after_guided_quarter": 3,
+          "required_quarterly_average_m": 4813.3333,
+          "required_average_vs_guidance_percent": 9.394,
+          "interpretation": "To reach the FY27 sales estimate of $18.84B, Q2 through Q4 would need to average $4.81B per quarter, 9.4% above the midpoint for the coming quarter."
+        },
+        "cash_flow": {
+          "period": "FY26",
+          "currency": "$",
+          "operating_cash_m": 6185.545,
+          "capital_spending_m": 732.91,
+          "cash_after_capex_m": 5452.635,
+          "net_income_m": 4997.425,
+          "operating_cash_to_profit_percent": 123.77,
+          "after_capex_to_profit_percent": 109.11,
+          "comparability_note": "Investment uses reported net additions to property, plant and equipment."
+        },
+        "valuation": {
+          "reference_close": 326.83,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 32.01,
+          "forward_pe": 19.26,
+          "pe_at_20pct_estimate_cut": 24.075,
+          "morning_price_usd": 329.59,
+          "morning_time_et": "9:42",
+          "morning_change_percent": 0.84,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/adi-20260801.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "Price history": "https://stockanalysis.com/stocks/adi/history/",
+          "Quote": "https://stockanalysis.com/stocks/adi/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/adi/forecast/"
+        }
+      },
+      "MU": {
+        "ticker": "MU",
+        "company": "Micron Technology",
+        "previous_score": 77,
+        "score": 77,
+        "change": 0,
+        "factor_changes": {},
+        "meets_score_threshold": false,
+        "fresh_entry": false,
+        "headline": "The low multiple depends on memory prices",
+        "score_rationale": "Micron earned an 86.8% gross margin in Q4. Its 4.23× forward multiple assumes unusually high memory profits. Of $134B in remaining contracted sales, only about a quarter is expected within a year. Most related deposits are repayable.",
+        "cash_quality": "Receivables used $25.21B this year. Deducting gross equipment spending leaves $58.96B. Micron reports $62.31B of adjusted free cash flow after offsets including incentives. Higher spending can reduce cash flow even if chip prices hold.",
+        "upgrade_test": "On December 17, compare results with $61.5B of sales, 85.95% gross margin and $37.84 of GAAP EPS. Check the next quarter’s memory pricing.",
+        "downside_test": "Watch for weaker NAND pricing, reduced high-bandwidth memory demand or net investment above the roughly $25B first-half plan.",
+        "latest_quarter": {
+          "period": "Q4 FY26",
+          "end": "2026-09-03",
+          "currency": "$",
+          "revenue_m": 54229,
+          "sales_growth_yoy_percent": 379.3,
+          "operating_margin_percent": 80.7,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 61500,
+          "currency": "$",
+          "change_vs_quarter_percent": 13.408,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 275710,
+          "reported_fiscal_ytd_m": 0,
+          "quarters_after_guided_quarter": 3,
+          "required_quarterly_average_m": 71403.3333,
+          "required_average_vs_guidance_percent": 16.103,
+          "interpretation": "To reach the FY27 sales estimate of $275.71B, Q2 through Q4 would need to average $71.40B per quarter, 16.1% above the midpoint for the coming quarter."
+        },
+        "cash_flow": {
+          "period": "FY26",
+          "currency": "$",
+          "operating_cash_m": 89675,
+          "capital_spending_m": 30712,
+          "cash_after_capex_m": 58963,
+          "net_income_m": 84969,
+          "operating_cash_to_profit_percent": 105.54,
+          "after_capex_to_profit_percent": 69.39,
+          "comparability_note": "FY26 included 53 weeks. Spending is before incentives."
+        },
+        "valuation": {
+          "reference_close": 739.65,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 9.95,
+          "forward_pe": 4.23,
+          "pe_at_20pct_estimate_cut": 5.2875,
+          "morning_price_usd": 763.0,
+          "morning_time_et": "10:10",
+          "morning_change_percent": 3.16,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+          "December 17 results": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+          "DRAM outlook": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+          "Price history": "https://stockanalysis.com/stocks/mu/history/",
+          "Quote": "https://stockanalysis.com/stocks/mu/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/mu/forecast/"
+        }
+      },
+      "CRDO": {
+        "ticker": "CRDO",
+        "company": "Credo Technology",
+        "previous_score": 72,
+        "score": 75,
+        "change": 3,
+        "factor_changes": {
+          "forward_fundamental_surprise": 2,
+          "valuation_and_reaction_gap": 2,
+          "financial_quality_and_positioning_risk": -1
+        },
+        "meets_score_threshold": false,
+        "fresh_entry": false,
+        "headline": "One customer accounted for 51% of sales",
+        "score_rationale": "Fundamentals gain two points as revenue doubled and operating margin remained above 26%. Value gains two because a 20% cut to forward earnings would still leave a 12.56× multiple. Quality loses one as one customer rose from 16% to 51% of quarterly sales and operating margin fell 2.7 percentage points.",
+        "cash_quality": "Receivables absorbed $151.6M in six months. Noncash stock compensation of $190M equaled 93% of cash after capex. Diluted shares rose 4.1% year over year. The cash measure excludes $735.6M spent to acquire DustPhotonics.",
+        "upgrade_test": "Look for Q3 revenue near $650M and gross margin of 62–64%, then check whether more customers are buying high-speed cables.",
+        "downside_test": "Watch for slower collections or lost orders as Marvell introduces competing 1.6T cables. Growth at one large buyer leaves little room for delays.",
+        "latest_quarter": {
+          "period": "Q2 FY27",
+          "end": "2026-10-31",
+          "currency": "$",
+          "revenue_m": 540.189,
+          "sales_growth_yoy_percent": 101.5,
+          "operating_margin_percent": 26.7,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 650,
+          "currency": "$",
+          "change_vs_quarter_percent": 20.328,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 2520,
+          "reported_fiscal_ytd_m": 1019.192,
+          "quarters_after_guided_quarter": 1,
+          "required_quarterly_average_m": 850.808,
+          "required_average_vs_guidance_percent": 30.894,
+          "interpretation": "If Q3 sales reach the $650M midpoint, Q4 needs about $850.8M to reach the $2.52B FY27 sales estimate. That requires another 30.9% of sequential growth."
+        },
+        "cash_flow": {
+          "period": "H1 FY27",
+          "currency": "$",
+          "operating_cash_m": 242.96,
+          "capital_spending_m": 38.184,
+          "cash_after_capex_m": 204.776,
+          "net_income_m": 286.402,
+          "operating_cash_to_profit_percent": 84.83,
+          "after_capex_to_profit_percent": 71.5,
+          "comparability_note": ""
+        },
+        "valuation": {
+          "reference_close": 83.7,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 26.37,
+          "forward_pe": 10.05,
+          "pe_at_20pct_estimate_cut": 12.5625,
+          "morning_price_usd": 86.6,
+          "morning_time_et": "9:54",
+          "morning_change_percent": 3.46,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm",
+          "Competing cables": "https://investor.marvell.com/_assets/_4f2e242f86c5f3ee0816d9901d48d916/marvell/news/2026-12-08_Marvell_Introduces_Industry_leading_Active_1046.pdf#page=1",
+          "Price history": "https://stockanalysis.com/stocks/crdo/history/",
+          "Quote": "https://stockanalysis.com/stocks/crdo/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/crdo/forecast/"
+        }
+      },
+      "AMD": {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices",
+        "previous_score": 75,
+        "score": 74,
+        "change": -1,
+        "factor_changes": {
+          "financial_quality_and_positioning_risk": -1
+        },
+        "meets_score_threshold": false,
+        "fresh_entry": false,
+        "headline": "Customer warrants reduce future revenue",
+        "score_rationale": "Data center sales rose 97% to $8.5B. Financial quality loses one point for the terms of two customer agreements. Each grants contingent rights to up to 160M shares. None had vested by September 26. The remaining $4.5B of grant value reduces reported revenue as qualifying sales occur.",
+        "cash_quality": "Receivables and inventory used $6.44B over nine months, partly financed by a $4.48B increase in payables. The separate $1.2B Q3 noncash expense mainly reflected changes in warrant value. Check diluted earnings as new accelerator shipments grow.",
+        "upgrade_test": "Look for $17B of Q4 sales, GAAP operating margin above 21% and faster inventory turnover as MI450 volume rises.",
+        "downside_test": "If sales fall below $16.49B or diluted earnings lag the sales ramp, the 27.12× forward multiple becomes harder to support.",
+        "latest_quarter": {
+          "period": "Q3 2026",
+          "end": "2026-09-26",
+          "currency": "$",
+          "revenue_m": 13377,
+          "sales_growth_yoy_percent": 45,
+          "operating_margin_percent": 21.2,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 17000,
+          "currency": "$",
+          "change_vs_quarter_percent": 27.084,
+          "estimate_currency": "$",
+          "fiscal_year": 2026,
+          "analyst_annual_sales_m": 52250,
+          "reported_fiscal_ytd_m": 35166,
+          "quarters_after_guided_quarter": 0,
+          "required_quarterly_average_m": 17084,
+          "required_average_vs_guidance_percent": 0.494,
+          "interpretation": "The FY26 estimate of $52.25B implies $17.08B of Q4 sales. That compares with management’s $17.00B midpoint."
+        },
+        "cash_flow": {
+          "period": "9M 2026",
+          "currency": "$",
+          "operating_cash_m": 6523,
+          "capital_spending_m": 1845,
+          "cash_after_capex_m": 4678,
+          "net_income_m": 6108,
+          "operating_cash_to_profit_percent": 106.79,
+          "after_capex_to_profit_percent": 76.59,
+          "comparability_note": ""
+        },
+        "valuation": {
+          "reference_close": 408.5,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 88.54,
+          "forward_pe": 27.12,
+          "pe_at_20pct_estimate_cut": 33.9,
+          "morning_price_usd": 413.32,
+          "morning_time_et": "9:53",
+          "morning_change_percent": 1.18,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000188/q32026991.htm",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+          "HPE systems": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+          "Price history": "https://stockanalysis.com/stocks/amd/history/",
+          "Quote": "https://stockanalysis.com/stocks/amd/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/amd/forecast/"
+        }
+      },
+      "MRVL": {
+        "ticker": "MRVL",
+        "company": "Marvell Technology",
+        "previous_score": 73,
+        "score": 73,
+        "change": 0,
+        "factor_changes": {},
+        "meets_score_threshold": false,
+        "fresh_entry": false,
+        "headline": "The key test is cash flow per share",
+        "score_rationale": "Data center sales rose 75%. One direct customer grew from 11% to 22% of revenue. Diluted shares rose 6.8% year over year. If the proposed Lumentum deal closes, former Lumentum holders would own about a third of the combined company on a fully diluted basis.",
+        "cash_quality": "Cash after investment equaled 150% of nine-month profit. Operating cash adds back $833M in share compensation and $634M of amortization on acquired intangibles. Q3 pretax profit also benefited from $168M of investment and earnout gains.",
+        "upgrade_test": "Look for $3.9B of Q4 sales, 55.3–56.3% gross margin and higher cash generation per diluted share. New cable orders would broaden the growth drivers.",
+        "downside_test": "Watch for sales below $3.71B, a further rise in customer concentration or higher merger costs before the companies combine.",
+        "latest_quarter": {
+          "period": "Q3 FY27",
+          "end": "2026-10-31",
+          "currency": "$",
+          "revenue_m": 3155.2,
+          "sales_growth_yoy_percent": 52.1,
+          "operating_margin_percent": 20.4,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 3900,
+          "currency": "$",
+          "change_vs_quarter_percent": 23.605,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 12200,
+          "reported_fiscal_ytd_m": 8312.3,
+          "quarters_after_guided_quarter": 0,
+          "required_quarterly_average_m": 3887.7,
+          "required_average_vs_guidance_percent": -0.315,
+          "interpretation": "The FY27 estimate of $12.20B implies $3.89B of Q4 sales. That compares with management’s $3.90B midpoint."
+        },
+        "cash_flow": {
+          "period": "9M FY27",
+          "currency": "$",
+          "operating_cash_m": 2019.8,
+          "capital_spending_m": 463.9,
+          "cash_after_capex_m": 1555.9,
+          "net_income_m": 1035.6,
+          "operating_cash_to_profit_percent": 195.04,
+          "after_capex_to_profit_percent": 150.24,
+          "comparability_note": ""
+        },
+        "valuation": {
+          "reference_close": 147.51,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 92.38,
+          "forward_pe": 19.61,
+          "pe_at_20pct_estimate_cut": 24.5125,
+          "morning_price_usd": 151.48,
+          "morning_time_et": "10:10",
+          "morning_change_percent": 2.69,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+          "Cable launch": "https://investor.marvell.com/_assets/_4f2e242f86c5f3ee0816d9901d48d916/marvell/news/2026-12-08_Marvell_Introduces_Industry_leading_Active_1046.pdf#page=1",
+          "Price history": "https://stockanalysis.com/stocks/mrvl/history/",
+          "Quote": "https://stockanalysis.com/stocks/mrvl/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/mrvl/forecast/"
+        }
+      },
+      "NVDA": {
+        "ticker": "NVDA",
+        "company": "NVIDIA",
+        "previous_score": 70,
+        "score": 70,
+        "change": 0,
+        "factor_changes": {},
+        "meets_score_threshold": false,
+        "fresh_entry": false,
+        "headline": "Financial controls still block an entry",
+        "score_rationale": "Data center sales grew 110% to $107.6B. The $130B outlook already excludes China data center compute revenue and includes an extra week. Adjusting for 14 weeks versus 13, midpoint sales per week rise about 4.2%. The 10-Q identifies material weaknesses in controls without identifying a related misstatement.",
+        "cash_quality": "Equity gains of $25.47B boosted profit while receivables used $42.64B of cash. Collection days rose to 64 from 60. Cash after investment covered 62% of reported profit. These figures make the 8.58× forward multiple less persuasive.",
+        "upgrade_test": "Require verified remediation of the control weaknesses. Look for collections closer to 60 days and Q4 gross margin of 71–72%.",
+        "downside_test": "Monitor $390B of supply commitments and up to $118B of guarantees. These exposures have different terms. A slowdown in orders or calls on guarantees could strain cash.",
+        "latest_quarter": {
+          "period": "Q3 FY27",
+          "end": "2026-10-25",
+          "currency": "$",
+          "revenue_m": 115844,
+          "sales_growth_yoy_percent": 103,
+          "operating_margin_percent": 66.9,
+          "accounting": "U.S. GAAP"
+        },
+        "guidance_check": {
+          "next_quarter_midpoint_m": 130000,
+          "currency": "$",
+          "change_vs_quarter_percent": 12.22,
+          "estimate_currency": "$",
+          "fiscal_year": 2027,
+          "analyst_annual_sales_m": 423220,
+          "reported_fiscal_ytd_m": 293681,
+          "quarters_after_guided_quarter": 0,
+          "required_quarterly_average_m": 129539,
+          "required_average_vs_guidance_percent": -0.355,
+          "interpretation": "The FY27 estimate of $423.22B implies $129.54B of Q4 sales. That compares with management’s $130.00B midpoint."
+        },
+        "cash_flow": {
+          "period": "9M FY27",
+          "currency": "$",
+          "operating_cash_m": 122675,
+          "capital_spending_m": 8856,
+          "cash_after_capex_m": 113819,
+          "net_income_m": 183297,
+          "operating_cash_to_profit_percent": 66.93,
+          "after_capex_to_profit_percent": 62.1,
+          "comparability_note": "The investment line includes purchases of intangible assets."
+        },
+        "valuation": {
+          "reference_close": 123.62,
+          "reference_date": "2026-12-14",
+          "trailing_pe": 13.28,
+          "forward_pe": 8.58,
+          "pe_at_20pct_estimate_cut": 10.725,
+          "morning_price_usd": 121.3,
+          "morning_time_et": "10:13",
+          "morning_change_percent": -1.88,
+          "morning_date": "2026-12-15"
+        },
+        "sources": {
+          "Results": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+          "10-Q": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "10-K": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+          "Reuters": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
+          "CFO commentary": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+          "Price history": "https://stockanalysis.com/stocks/nvda/history/",
+          "Quote": "https://stockanalysis.com/stocks/nvda/",
+          "Analyst estimates": "https://stockanalysis.com/stocks/nvda/forecast/"
+        }
+      }
+    },
+    "review_basis": {
+      "price": "USD closes on December 14. December 15 morning quotes are separate observations at the listed times in ET.",
+      "cash": "Operating cash less purchases of plant and equipment divided by consolidated net income for the stated fiscal period. Excludes acquisitions. See individual notes for exceptions.",
+      "sales": "Amounts in millions. Subtract revenue already reported and, for interim periods, the company guidance midpoint from rounded Stock Analysis fiscal sales estimates. Divide by quarters remaining. For a guided fourth quarter compare its implied sales directly with the midpoint.",
+      "valuation": "Divide December 14 forward P/E by 0.80 for the reduced earnings scenario. Assumes a fixed stock price.",
+      "limitations": "The six categories are analyst judgments. Differences of one or two points do not measure a difference in expected returns."
     }
   },
   "rankings": {
@@ -634,14 +1608,14 @@
       "FORM"
     ],
     "keep_caution_today": [
-      "KLAC: China supplied 34.5% of sales. KLA trades at a premium to both equipment leaders.",
+      "KLAC: Sales outside China rose 39.5%. China still provided 34.5% of sales and KLA trades at a premium to both equipment leaders.",
       "ASML: China restrictions could affect tool sales and service. The share of sales to China is not an estimate of losses.",
       "AVGO: Receivables rose 179% year over year. A rack lease carries up to $43B in contingent support on full deployment.",
       "ADI: Channel restocking can temporarily lift orders. Watch end demand and distributor inventory through the next quarter.",
       "MU: A low P/E assumes strong memory prices persist. Much of the customer deposit balance is repayable.",
+      "CRDO: A single customer could drive a large earnings revision if it cuts or postpones orders. Monitor diversification and stock compensation.",
       "AMD: Two customer warrants each cover up to 160 million shares if milestones are met.",
       "MRVL: Lumentum requires shareholder and regulatory approvals. Dilution, integration costs and reliance on cloud spending warrant caution.",
-      "CRDO: A single customer could drive a large earnings revision if it cuts or postpones orders. Monitor diversification and stock compensation.",
       "NVDA: The 10-Q reports unresolved control weaknesses and $390B of supply commitments. NVIDIA reported no related misstatement."
     ],
     "execution_conditions": {
@@ -812,7 +1786,15 @@
       "prior_q3_long_range_signal": "$179.2B remaining performance obligations, spanning software and semiconductors; not an AI-only backlog",
       "prior_q3_balance_sheet_risk": "$59.419B debt carrying value; $61.079B principal",
       "prior_q3_customer_concentration": "About 55% of Q3 net revenue came from the five largest end customers",
-      "receivables_usd_b": 19.91
+      "receivables_usd_b": 19.91,
+      "conviction_review": {
+        "reported_operating_margin_percent": 54.8,
+        "cash_after_capex_m": 45281,
+        "cash_period": "FY26",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 38700,
+        "sales_currency": "$"
+      }
     },
     "NVDA": {
       "period": "FY2027 Q3 ended October 25. November 17 earnings and December 9 Form 10-Q.",
@@ -845,7 +1827,15 @@
       "filing_review_status": "Current 10-Q reviewed. Material control weaknesses remain unresolved.",
       "contingent_financing": "Maximum contingent exposure as of October 25; the filing reports no payments on those guarantees to date.",
       "maximum_gross_guarantees_usd_b": 118,
-      "risk": "The 10-Q reports unresolved control weaknesses and $390B of supply commitments. NVIDIA reported no related misstatement."
+      "risk": "The 10-Q reports unresolved control weaknesses and $390B of supply commitments. NVIDIA reported no related misstatement.",
+      "conviction_review": {
+        "reported_operating_margin_percent": 66.9,
+        "cash_after_capex_m": 113819,
+        "cash_period": "9M FY27",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 130000,
+        "sales_currency": "$"
+      }
     },
     "CRDO": {
       "period": "Q2 FY2027 ended October 31, released December 1",
@@ -865,7 +1855,15 @@
         "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
         "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
         "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm"
-      ]
+      ],
+      "conviction_review": {
+        "reported_operating_margin_percent": 26.7,
+        "cash_after_capex_m": 204.776,
+        "cash_period": "H1 FY27",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 650,
+        "sales_currency": "$"
+      }
     },
     "MRVL": {
       "period": "Q3 FY2027 ended October 31, released December 1",
@@ -889,7 +1887,15 @@
         "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
         "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm",
         "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/a20261210dividendpressrele.htm"
-      ]
+      ],
+      "conviction_review": {
+        "reported_operating_margin_percent": 20.4,
+        "cash_after_capex_m": 1555.9,
+        "cash_period": "9M FY27",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 3900,
+        "sales_currency": "$"
+      }
     },
     "KLAC": {
       "period": "FY2027 Q1 ended September 30, 2026; October 28 earnings and October 29 Form 10-Q",
@@ -911,7 +1917,15 @@
       "capital_expenditures": "$194.8M",
       "china_revenue_share_percent": 34.5,
       "data_stale": false,
-      "risk": "China supplied 34.5% of sales. KLA trades at a premium to both equipment leaders."
+      "risk": "China supplied 34.5% of sales. KLA trades at a premium to both equipment leaders.",
+      "conviction_review": {
+        "reported_operating_margin_percent": 45.0,
+        "cash_after_capex_m": 1336.183,
+        "cash_period": "Q1 FY27",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 4700,
+        "sales_currency": "$"
+      }
     },
     "MU": {
       "period": "FY2026 Q4 ended September 3, 2026; September 30 release and FY2026 10-K",
@@ -936,7 +1950,15 @@
       "reviewed_on": "2026-12-15",
       "freshness_note": "Review date does not change the reported period. New releases and 8-K exhibits are distinguished from independently reviewed periodic filings.",
       "next_event": "FY2027 Q1 earnings December 17 after the U.S. close.",
-      "gaap_eps": "Q4 $32.87 and FY26 $74.33"
+      "gaap_eps": "Q4 $32.87 and FY26 $74.33",
+      "conviction_review": {
+        "reported_operating_margin_percent": 80.7,
+        "cash_after_capex_m": 58963,
+        "cash_period": "FY26",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 61500,
+        "sales_currency": "$"
+      }
     },
     "FORM": {
       "period": "Q3 2026 ended September 26; October 28 release and Q3 10-Q",
@@ -1007,7 +2029,15 @@
         "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R14.htm",
         "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm",
         "https://www.afp.com/en/dutch-pm-urges-trump-fight-us-chip-export-bill"
-      ]
+      ],
+      "conviction_review": {
+        "reported_operating_margin_percent": 44.4,
+        "cash_after_capex_m": 10199.9,
+        "cash_period": "9M 2026",
+        "cash_currency": "€",
+        "next_sales_midpoint_m": 14700,
+        "sales_currency": "€"
+      }
     },
     "LRCX": {
       "period": "FY2027 Q1 ended September 27, 2026; release October 21; 10-Q filed October 22",
@@ -1029,7 +2059,15 @@
       ],
       "data_stale": false,
       "reviewed_on": "2026-12-15",
-      "freshness_note": "Review date does not change the reported period. New releases and 8-K exhibits are distinguished from independently reviewed periodic filings."
+      "freshness_note": "Review date does not change the reported period. New releases and 8-K exhibits are distinguished from independently reviewed periodic filings.",
+      "conviction_review": {
+        "reported_operating_margin_percent": 40.0,
+        "cash_after_capex_m": 3239.955,
+        "cash_period": "Q1 FY27",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 8600,
+        "sales_currency": "$"
+      }
     },
     "AEHR": {
       "period": "FY2027 Q1 ended September 25, 2026; November 2 earnings and November 6 Form 10-Q",
@@ -1087,7 +2125,15 @@
         578
       ],
       "guidance_fx_ntd_per_usd": 31.8,
-      "licensing_watch": "New licensing rules for certain backside power delivery design tools and technology could slow TSMC A16 customer projects. A delay has yet to be confirmed."
+      "licensing_watch": "New licensing rules for certain backside power delivery design tools and technology could slow TSMC A16 customer projects. A delay has yet to be confirmed.",
+      "conviction_review": {
+        "reported_operating_margin_percent": 58.7,
+        "cash_after_capex_m": 1112145.948,
+        "cash_period": "9M 2026",
+        "cash_currency": "NT$",
+        "next_sales_midpoint_m": 53300,
+        "sales_currency": "$"
+      }
     },
     "AMD": {
       "period": "Q3 ended September 26, 2026; November 3 earnings and November 10-Q",
@@ -1102,7 +2148,15 @@
         "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
         "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
         "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm"
-      ]
+      ],
+      "conviction_review": {
+        "reported_operating_margin_percent": 21.2,
+        "cash_after_capex_m": 4678,
+        "cash_period": "9M 2026",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 17000,
+        "sales_currency": "$"
+      }
     },
     "ADI": {
       "period": "Q4 FY2026 ended October 31, released November 24",
@@ -1122,7 +2176,15 @@
         "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026",
         "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/adi-20260801.htm",
         "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm"
-      ]
+      ],
+      "conviction_review": {
+        "reported_operating_margin_percent": 42.7,
+        "cash_after_capex_m": 5452.635,
+        "cash_period": "FY26",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 4400,
+        "sales_currency": "$"
+      }
     },
     "AMAT": {
       "period": "FY2026 ended October 25. November 12 results and December 11 Form 10-K.",
@@ -1143,7 +2205,15 @@
       "receivables_usd_b": 8.998,
       "china_revenue_fy26_usd_b": 9.33,
       "china_revenue_nine_month_usd_b": 6.688,
-      "filing_review_status": "FY26 Form 10-K, Q4 results and July 10-Q reviewed. China represented ($9.330B − $6.688B) / $10.41B of Q4 revenue."
+      "filing_review_status": "FY26 Form 10-K, Q4 results and July 10-Q reviewed. China represented ($9.330B − $6.688B) / $10.41B of Q4 revenue.",
+      "conviction_review": {
+        "reported_operating_margin_percent": 35.1,
+        "cash_after_capex_m": 6196,
+        "cash_period": "FY26",
+        "cash_currency": "$",
+        "next_sales_midpoint_m": 11100,
+        "sales_currency": "$"
+      }
     },
     "VICR": {
       "reviewed_on": "2026-12-15",
@@ -1555,7 +2625,25 @@
     "https://stockanalysis.com/stocks/poet/history/",
     "https://www.sec.gov/Archives/edgar/data/1437424/000117184326007469/exh_991.htm",
     "https://www.sec.gov/Archives/edgar/data/1437424/000149315226051994/ex99-1.htm",
-    "https://www.sec.gov/Archives/edgar/data/1437424/000149315226014253/form20-f.htm"
+    "https://www.sec.gov/Archives/edgar/data/1437424/000149315226014253/form20-f.htm",
+    "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=3",
+    "https://stockanalysis.com/stocks/tsm/forecast/",
+    "https://stockanalysis.com/stocks/amat/forecast/",
+    "https://stockanalysis.com/stocks/lrcx/forecast/",
+    "https://stockanalysis.com/stocks/klac/forecast/",
+    "https://finance.yahoo.com/technology/articles/asml-lam-research-stock-fall-130759836.html",
+    "https://stockanalysis.com/quote/ams/ASML/transcripts/651248-q3-2026-investor-call/",
+    "https://stockanalysis.com/stocks/asml/forecast/",
+    "https://investors.broadcom.com/financial-information/broadcom-inc-sec-filings",
+    "https://stockanalysis.com/stocks/avgo/forecast/",
+    "https://stockanalysis.com/stocks/adi/forecast/",
+    "https://stockanalysis.com/stocks/mu/forecast/",
+    "https://investor.marvell.com/_assets/_4f2e242f86c5f3ee0816d9901d48d916/marvell/news/2026-12-08_Marvell_Introduces_Industry_leading_Active_1046.pdf#page=1",
+    "https://stockanalysis.com/stocks/crdo/forecast/",
+    "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+    "https://stockanalysis.com/stocks/amd/forecast/",
+    "https://stockanalysis.com/stocks/mrvl/forecast/",
+    "https://stockanalysis.com/stocks/nvda/forecast/"
   ],
   "profit_growth_screen": {
     "scope": "Historical research retained only. Not a current ranking; the user removed the visible section. Current reported figures live in filing_screen.",
@@ -2844,7 +3932,7 @@
       "multiple": 69.95
     }
   },
-  "research_cutoff": "2026-12-15T21:40:00+08:00",
+  "research_cutoff": "2026-12-15T23:14:00+08:00",
   "market_updates": {
     "us_event_date": "2026-12-14",
     "AVGO": {

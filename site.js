@@ -36,6 +36,8 @@ for (const control of [more, menu]) {
 }
 document.addEventListener('click', e => {
   if (e.target.closest('a') || !e.target.closest('.more, #menu')) closeMenus();
+  const link = e.target.closest('a[href^="#review-"]');
+  if (link && link.hash === location.hash) navigate();
 });
 document.addEventListener('focusin', e => {
   if (!e.target.closest('nav, #menu')) closeMenus();
@@ -79,6 +81,30 @@ function navigate() {
   markSection();
 }
 
+// Leave all four comparisons readable when JavaScript is unavailable.
+const scoreFilter = $('#score-filter');
+const scoreViews = $$('.score-view');
+const scoreControls = $$('.view-switch button');
+function showComparison(selected) {
+  const viewId = selected.getAttribute('aria-controls');
+  for (const button of scoreControls) button.setAttribute('aria-pressed', String(button === selected));
+  for (const view of scoreViews) {
+    view.hidden = view.id !== viewId;
+    if (view.hidden) continue;
+    let count = 0;
+    for (const row of view.querySelectorAll('tr[data-symbol]')) {
+      row.hidden = (scoreFilter.value === 'high' && Number(row.dataset.score) < 82)
+        || (scoreFilter.value === 'moved' && Number(row.dataset.change) === 0);
+      if (!row.hidden) count++;
+    }
+    $('.score-status').textContent = selected.textContent + ' for ' + count + ' stocks';
+  }
+}
+for (const button of scoreControls) button.addEventListener('click', () => showComparison(button));
+scoreFilter.addEventListener('change', () => showComparison($('.view-switch [aria-pressed=true]')));
+showComparison(scoreControls[0]);
+$('.score-tools').hidden = false;
+
 // Report search uses the same text and tickers as the visible report.
 const catalog = [];
 function entry(el, title, group, extra = '') {
@@ -101,6 +127,10 @@ for (const row of $$('#chain tbody tr, #capital tbody tr, #longterm tbody tr, .i
   entry(row, row.cells[0].textContent, row.closest('.page').dataset.label, row.textContent);
 }
 for (const card of $$('#longterm .card')) entry(card, card.querySelector('.ticker').textContent, '10x research', card.textContent);
+for (const review of $$('.stock-review')) {
+  const ticker = review.querySelector('summary strong').textContent;
+  entry(review, ticker + ' · ' + review.querySelector('.review-title').textContent, 'Conviction scores', review.textContent);
+}
 
 window.addEventListener('hashchange', navigate);
 navigate();
