@@ -226,3 +226,94 @@ for (const [i, card] of $$('.index-card').entries()) {
     indexDialog.scrollTop = 0;
   });
 }
+
+// Ten-year scenarios are independent of the fixed comparison and trading screen.
+function setupTenYearModel(form) {
+  const company = form.elements.company;
+  const controls = Array.from(form.querySelectorAll('input[type=range]'));
+  const presets = Array.from(form.querySelectorAll('[data-assumptions]'));
+  const chart = $('#ten-chart');
+  const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+  const salesLabel = m => m >= 1000 ? '$' + (m / 1000).toFixed(2) + 'B' : '$' + m.toFixed(m < 10 ? 2 : 1) + 'M';
+
+  // Both paths start at the reported four-quarter sales total, in USD millions.
+  function plotSales(start, scenario, required) {
+    const width = Math.max(240, chart.clientWidth);
+    const left = 69, top = 12, bottom = 152;
+    const ceiling = Math.max(start, scenario, required);
+    const x = i => left + i * (width - left - 17) / 10;
+    const y = n => bottom - (bottom - top) * n / ceiling;
+    const path = end => Array.from({length:11}, (_, i) =>
+      (i ? 'L' : 'M') + x(i) + ' ' + y(start * (end / start) ** (i / 10))
+    ).join(' ');
+    const levels = [0, 0.5, 1].map(f => {
+      const v = ceiling * f;
+      return '<line x1="'+left+'" x2="'+x(10)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--line)"/>' +
+        '<text x="0" y="'+(y(v)+4)+'">'+(f ? salesLabel(v) : '$0')+'</text>';
+    });
+    const years = (width < 420 ? [0, 5, 10] : [0, 2, 4, 6, 8, 10]).map(i =>
+      '<text x="'+x(i)+'" y="176" text-anchor="middle">'+(2026+i)+'</text>');
+    chart.setAttribute('viewBox', '0 0 '+width+' 184');
+    chart.innerHTML = levels.join('') + years.join('') +
+      '<path d="'+path(scenario)+'" fill="none" stroke="var(--accent)" stroke-width="2.7"/>' +
+      '<path d="'+path(required)+'" fill="none" stroke="var(--mute)" stroke-width="2" stroke-dasharray="5 5"/>' +
+      '<circle cx="'+x(10)+'" cy="'+y(scenario)+'" r="4" fill="var(--accent)"/>';
+  }
+
+  function calculate() {
+    const stock = company.selectedOptions[0];
+    const price = Number(stock.dataset.price);
+    const start = Number(stock.dataset.sales);
+    const {growth, dilution, margin, pe} = form.elements;
+    const shares = Number(stock.dataset.shares) * (1 + dilution.valueAsNumber / 100) ** 10;
+    const endSales = start * (1 + growth.valueAsNumber / 100) ** 10;
+    const priceToSales = margin.valueAsNumber / 100 * pe.valueAsNumber;
+    const endPrice = endSales * priceToSales / shares;
+    const required = 10 * price * shares / priceToSales;
+    const hurdle = ((required / start) ** 0.1 - 1) * 100;
+    for (const input of controls) {
+      const value = input.value + input.dataset.unit;
+      form.querySelector('[data-readout="'+input.name+'"]').textContent = value;
+      input.setAttribute('aria-valuetext', value);
+    }
+    const current = controls.map(input => input.value).join(',');
+    for (const button of presets) {
+      button.setAttribute('aria-pressed', String(button.dataset.assumptions === current));
+    }
+    $('#ten-name').textContent = company.value + ' · 2036 scenario';
+    $('#ten-close').textContent = 'Dec 14 close ' + dollars.format(price);
+    $('#ten-price').textContent = dollars.format(endPrice);
+    const multiple = endPrice / price;
+    $('#ten-return').textContent = multiple < 0.01 ? '<0.01×' : multiple.toFixed(2)+'×';
+    $('#ten-needed').textContent = hurdle.toFixed(1)+'% / yr';
+    $('#ten-note').textContent = 'Sales move from ' + salesLabel(start) + ' to ' + salesLabel(endSales) +
+      ' in this scenario. A 10× price of ' + dollars.format(10 * price) + ' requires ' +
+      salesLabel(required) + ' in annual sales with ' + shares.toFixed(1) + 'M shares.';
+    plotSales(start, endSales, required);
+  }
+  form.addEventListener('input', calculate);
+  for (const button of presets) {
+    button.addEventListener('click', () => {
+      const values = button.dataset.assumptions.split(',');
+      controls.forEach((input, i) => { input.value = values[i]; });
+      calculate();
+    });
+  }
+  form.addEventListener('submit', e => e.preventDefault());
+  form.addEventListener('reset', e => {
+    e.preventDefault();
+    controls.forEach(input => { input.value = input.defaultValue; });
+    calculate();
+  });
+  for (const link of $$('.model-link')) {
+    link.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      company.value = link.dataset.model;
+      calculate();
+    });
+  }
+  form.hidden = false;
+  calculate();
+  new ResizeObserver(calculate).observe(chart);
+}
+setupTenYearModel($('#longterm .ten-model'));
