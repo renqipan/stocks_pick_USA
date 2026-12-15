@@ -3,7 +3,7 @@
 - The layered orange mark is original SVG artwork in `silicon.svg`.
 - [Inter](https://fontsource.org/fonts/inter) uses the [SIL Open Font License](inter-license.txt). The site uses the Latin variable subset.
 - The interface icons are embedded in `index.html` from [Lucide](https://lucide.dev/), version 1.8.0. See the [license](lucide-license.txt).
-- The company marks are 128px WebP files from CompaniesMarketCap for [AVGO](https://companiesmarketcap.com/img/company-logos/128/AVGO.webp), [NVDA](https://companiesmarketcap.com/img/company-logos/128/NVDA.webp), [TSM](https://companiesmarketcap.com/img/company-logos/128/TSM.webp), [LRCX](https://companiesmarketcap.com/img/company-logos/128/LRCX.webp), [KLAC](https://companiesmarketcap.com/img/company-logos/128/KLAC.webp). Trademarks belong to their respective owners.
+- The company marks are 128px WebP files from CompaniesMarketCap for [AMAT](https://companiesmarketcap.com/img/company-logos/128/AMAT.webp), [AVGO](https://companiesmarketcap.com/img/company-logos/128/AVGO.webp), [NVDA](https://companiesmarketcap.com/img/company-logos/128/NVDA.webp), [TSM](https://companiesmarketcap.com/img/company-logos/128/TSM.webp), [LRCX](https://companiesmarketcap.com/img/company-logos/128/LRCX.webp), [KLAC](https://companiesmarketcap.com/img/company-logos/128/KLAC.webp). Trademarks belong to their respective owners.
 
 ## Cover image
 
