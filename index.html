@@ -3,985 +3,417 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI-Driven Semiconductor Market Intelligence</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23eef4ff'/%3E%3Cpath d='M14 42h36M19 22h26M24 14v36M40 14v36' stroke='%231457d9' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='32' y='37' text-anchor='middle' font-family='Arial' font-size='16' font-weight='700' fill='%231457d9'%3EAI%3C/text%3E%3C/svg%3E">
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #141922;
-      --muted: #667085;
-      --soft: #f5f7fb;
-      --paper: #ffffff;
-      --line: #d9e0eb;
-      --blue: #1457d9;
-      --teal: #008c7e;
-      --green: #13844b;
-      --amber: #9a6500;
-      --red: #b42318;
-      --violet: #6d43c4;
-      --shadow: 0 14px 36px rgba(20, 25, 34, .08);
-      --radius: 8px;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      background:
-        linear-gradient(180deg, #ffffff 0%, #f5f7fb 46%, #ffffff 100%);
-      color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.55;
-    }
-
-    html,
-    body {
-      overflow-x: hidden;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    a:hover { color: var(--blue); }
-
-    .shell {
-      width: min(1240px, calc(100% - 32px));
-      margin: 0 auto;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      border-bottom: 1px solid rgba(217, 224, 235, .84);
-      background: rgba(255, 255, 255, .92);
-      backdrop-filter: blur(14px);
-    }
-
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      min-height: 72px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 220px;
-    }
-
-    .brand-mark {
-      display: grid;
-      place-items: center;
-      width: 42px;
-      height: 42px;
-      border: 1px solid #9bb7ff;
-      border-radius: 8px;
-      background: #eef4ff;
-      color: var(--blue);
-      font-weight: 800;
-      letter-spacing: .02em;
-    }
-
-    .brand-title {
-      margin: 0;
-      font-size: 15px;
-      line-height: 1.15;
-      letter-spacing: .01em;
-    }
-
-    .brand-sub {
-      display: block;
-      margin-top: 3px;
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .nav {
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      padding: 14px 0;
-      overscroll-behavior-x: contain;
-      scrollbar-width: none;
-    }
-
-    .nav::-webkit-scrollbar { display: none; }
-
-    .nav a {
-      flex: 0 0 auto;
-      display: inline-flex;
-      align-items: center;
-      min-height: 36px;
-      padding: 8px 11px;
-      border: 1px solid transparent;
-      border-radius: 8px;
-      color: #344054;
-      font-size: 12px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .nav a:hover {
-      border-color: var(--line);
-      background: var(--soft);
-      color: var(--ink);
-    }
-
-    main { padding-bottom: 64px; }
-
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(360px, .95fr);
-      gap: 28px;
-      align-items: stretch;
-      padding: 34px 0 28px;
-    }
-
-    .hero-copy {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 18px;
-      min-height: 440px;
-    }
-
-    .eyebrow {
-      width: fit-content;
-      padding: 5px 9px;
-      border: 1px solid #b9c6da;
-      border-radius: 6px;
-      color: #475467;
-      background: #fff;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      max-width: 780px;
-      margin: 0;
-      font-size: 64px;
-      line-height: .94;
-      letter-spacing: 0;
-    }
-
-    .hero-text {
-      max-width: 760px;
-      margin: 0;
-      color: #475467;
-      font-size: 18px;
-    }
-
-    .status-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 10px;
-      max-width: 790px;
-    }
-
-    .status-pill {
-      min-width: 0;
-      min-height: 76px;
-      padding: 13px 14px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--paper);
-    }
-
-    .kicker {
-      margin: 0 0 4px;
-      color: var(--muted);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-
-    .status-value {
-      color: var(--ink);
-      font-size: 18px;
-      font-weight: 850;
-    }
-
-    .visual-panel {
-      position: relative;
-      min-height: 440px;
-      padding: 18px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background:
-        linear-gradient(135deg, rgba(20, 87, 217, .10), transparent 42%),
-        linear-gradient(315deg, rgba(0, 140, 126, .10), transparent 42%),
-        #ffffff;
-      box-shadow: var(--shadow);
-    }
-
-    .map-title {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .map-title h2 {
-      margin: 0;
-      font-size: 17px;
-      letter-spacing: 0;
-    }
-
-    .source-chip {
-      display: inline-flex;
-      align-items: center;
-      min-height: 24px;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: #eef4ff;
-      color: #1457d9;
-      font-size: 11px;
-      font-weight: 800;
-      white-space: nowrap;
-    }
-
-    .flow-svg {
-      width: 100%;
-      height: auto;
-      display: block;
-      margin-top: 8px;
-    }
-
-    .legend {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      margin-top: 12px;
-    }
-
-    .legend-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      color: #475467;
-      font-size: 12px;
-    }
-
-    .dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 999px;
-      flex: 0 0 auto;
-    }
-
-    .dot.blue { background: var(--blue); }
-    .dot.teal { background: var(--teal); }
-    .dot.amber { background: var(--amber); }
-    .dot.violet { background: var(--violet); }
-
-    section {
-      padding: 28px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .section-head {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 18px;
-      margin-bottom: 18px;
-    }
-
-    .section-head h2 {
-      margin: 0;
-      font-size: 30px;
-      line-height: 1.05;
-      letter-spacing: 0;
-    }
-
-    .section-head p {
-      max-width: 680px;
-      margin: 8px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .stamp {
-      flex: 0 0 auto;
-      padding: 8px 10px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-      color: #475467;
-      font-size: 12px;
-      font-weight: 750;
-    }
-
-    .cards-4,
-    .cards-3,
-    .cards-2 {
-      display: grid;
-      gap: 14px;
-    }
-
-    .cards-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-
-    .quote-grid {
-      display: grid;
-      grid-template-columns: repeat(7, minmax(148px, 1fr));
-      gap: 10px;
-      overflow-x: auto;
-      padding-bottom: 6px;
-      overscroll-behavior-x: contain;
-    }
-
-    .quote-card {
-      min-height: 126px;
-      padding: 13px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-    }
-
-    .quote-symbol {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 8px;
-      font-size: 13px;
-      font-weight: 900;
-    }
-
-    .quote-price {
-      margin-bottom: 3px;
-      font-size: 22px;
-      font-weight: 900;
-      letter-spacing: 0;
-    }
-
-    .quote-meta {
-      color: var(--muted);
-      font-size: 11px;
-    }
-
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .news-card {
-      min-width: 0;
-      min-height: 170px;
-      padding: 15px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-    }
-
-    .news-card h3 {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin: 0 0 8px;
-      font-size: 14px;
-    }
-
-    .news-card h3 a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .news-card h3 a:hover,
-    .news-card h3 a:focus-visible {
-      color: var(--blue);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .news-card p {
-      margin: 0;
-      color: #475467;
-      font-size: 12px;
-    }
-
-    .confidence {
-      color: var(--muted);
-      font-size: 10px;
-      font-weight: 850;
-      letter-spacing: .05em;
-      text-transform: uppercase;
-    }
-
-    .card {
-      position: relative;
-      min-width: 0;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--paper);
-      box-shadow: 0 8px 24px rgba(20, 25, 34, .04);
-    }
-
-    .card.pad { padding: 18px; }
-
-    .metric-big {
-      margin: 4px 0 2px;
-      font-size: 30px;
-      line-height: 1;
-      font-weight: 900;
-      letter-spacing: 0;
-    }
-
-    .metric-caption {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .accent-blue { border-top: 3px solid var(--blue); }
-    .accent-teal { border-top: 3px solid var(--teal); }
-    .accent-green { border-top: 3px solid var(--green); }
-    .accent-amber { border-top: 3px solid var(--amber); }
-    .accent-red { border-top: 3px solid var(--red); }
-    .accent-violet { border-top: 3px solid var(--violet); }
-
-    .bar-stack {
-      display: grid;
-      gap: 12px;
-      margin-top: 10px;
-    }
-
-    .bar-row {
-      display: grid;
-      grid-template-columns: 108px minmax(0, 1fr) 86px;
-      gap: 12px;
-      align-items: center;
-      font-size: 13px;
-    }
-
-    .bar-label { font-weight: 800; }
-
-    .bar-track {
-      height: 12px;
-      border-radius: 999px;
-      background: #edf1f7;
-      overflow: hidden;
-    }
-
-    .bar-fill {
-      height: 100%;
-      border-radius: 999px;
-      background: linear-gradient(90deg, var(--blue), var(--teal));
-    }
-
-    .bar-value {
-      color: #475467;
-      font-size: 12px;
-      font-weight: 750;
-      text-align: right;
-    }
-
-    .chain {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(168px, 1fr));
-      gap: 10px;
-      overflow-x: auto;
-      padding-bottom: 6px;
-      overscroll-behavior-x: contain;
-    }
-
-    .chain-card {
-      min-height: 230px;
-      padding: 16px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-    }
-
-    .chain-card h3 {
-      margin: 0 0 10px;
-      font-size: 15px;
-    }
-
-    .chain-card ul {
-      display: grid;
-      gap: 8px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      color: #475467;
-      font-size: 13px;
-    }
-
-    .ticker-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .ticker {
-      color: var(--blue);
-      font-size: 22px;
-      font-weight: 900;
-      letter-spacing: 0;
-    }
-
-    .tag {
-      display: inline-flex;
-      align-items: center;
-      min-height: 24px;
-      padding: 3px 8px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      font-size: 11px;
-      font-weight: 850;
-      white-space: nowrap;
-    }
-
-    .tag.buy { background: #ecfdf3; color: var(--green); border-color: #abefc6; }
-    .tag.watch { background: #eef4ff; color: var(--blue); border-color: #b9c6ff; }
-    .tag.caution { background: #fff6ed; color: var(--amber); border-color: #fedf89; }
-    .tag.risk { background: #fef3f2; color: var(--red); border-color: #fecdca; }
-    .tag.data { background: #f4f3ff; color: var(--violet); border-color: #d9d6fe; }
-
-    .mini-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      margin: 12px 0;
-    }
-
-    .mini {
-      padding: 9px 10px;
-      border: 1px solid #e6ebf2;
-      border-radius: 8px;
-      background: #fbfcff;
-      min-width: 0;
-    }
-
-    .mini-label {
-      margin: 0 0 2px;
-      color: var(--muted);
-      font-size: 10px;
-      font-weight: 850;
-      letter-spacing: .05em;
-      text-transform: uppercase;
-    }
-
-    .mini-value {
-      overflow-wrap: anywhere;
-      font-size: 13px;
-      font-weight: 850;
-    }
-
-    .thesis {
-      margin: 0;
-      color: #475467;
-      font-size: 13px;
-    }
-
-    .risk-line {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 12px;
-      color: #667085;
-      font-size: 12px;
-    }
-
-    .risk-meter {
-      display: flex;
-      gap: 3px;
-    }
-
-    .risk-meter span {
-      width: 18px;
-      height: 5px;
-      border-radius: 999px;
-      background: #e6ebf2;
-    }
-
-    .risk-meter .on { background: var(--amber); }
-    .risk-meter.high .on { background: var(--red); }
-
-    .table-wrap {
-      max-width: 100%;
-      overflow-x: auto;
-      overscroll-behavior-x: contain;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-    }
-
-    table {
-      width: 100%;
-      min-width: 850px;
-      border-collapse: collapse;
-    }
-
-    th,
-    td {
-      padding: 13px 14px;
-      border-bottom: 1px solid var(--line);
-      text-align: left;
-      vertical-align: top;
-      font-size: 13px;
-    }
-
-    th {
-      color: #475467;
-      background: #f8fafc;
-      font-size: 11px;
-      letter-spacing: .07em;
-      text-transform: uppercase;
-    }
-
-    tr:last-child td { border-bottom: 0; }
-
-    .source-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
-
-    .source-item {
-      display: flex;
-      gap: 10px;
-      min-height: 84px;
-      padding: 14px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-    }
-
-    .source-num {
-      display: grid;
-      place-items: center;
-      flex: 0 0 auto;
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: #eef4ff;
-      color: var(--blue);
-      font-size: 12px;
-      font-weight: 900;
-    }
-
-    .source-item h3 {
-      margin: 0 0 3px;
-      font-size: 14px;
-    }
-
-    .source-item p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .disclaimer {
-      padding: 18px;
-      border: 1px solid #fecdca;
-      border-radius: 8px;
-      background: #fff8f7;
-      color: #7a271a;
-      font-size: 13px;
-    }
-
-    section { scroll-margin-top: 145px; }
-    td a, .thesis a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
-    .metric-big { overflow-wrap: anywhere; }
-    .table-wrap + .table-wrap, .cards-2 + .table-wrap { margin-top: 16px; }
-
-    .footer {
-      padding: 24px 0 44px;
-      color: var(--muted);
-      font-size: 12px;
-      text-align: center;
-    }
-
-    @media (max-width: 980px) {
-      .topbar-inner { align-items: flex-start; flex-direction: column; gap: 0; padding: 12px 0 0; }
-      .brand { min-width: 0; }
-      .nav { width: 100%; }
-      .hero { grid-template-columns: 1fr; }
-      .hero-copy { min-height: auto; padding-top: 10px; }
-      .visual-panel { min-height: 360px; }
-      .status-grid,
-      .cards-4,
-      .cards-3,
-      .cards-2,
-      .news-grid,
-      .source-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .section-head { align-items: flex-start; flex-direction: column; }
-    }
-
-    @media (max-width: 640px) {
-      .shell { width: min(100% - 22px, 1240px); }
-      .status-grid,
-      .cards-4,
-      .cards-3,
-      .cards-2,
-      .news-grid,
-      .source-list,
-      .mini-grid,
-      .legend { grid-template-columns: 1fr; }
-      .quote-grid {
-        grid-template-columns: 1fr;
-        overflow-x: visible;
-      }
-      h1 { font-size: 39px; }
-      .bar-row { grid-template-columns: 88px minmax(0, 1fr); }
-      .bar-value { grid-column: 2; text-align: left; }
-      .visual-panel { padding: 14px; min-height: 320px; }
-      .chain { grid-template-columns: repeat(5, 78vw); }
-      .stamp { width: 100%; }
-    }
-  </style>
+  <meta name="description" content="Track AI infrastructure spending, chip company earnings and US-listed semiconductor stocks with sourced market reports and filings.">
+  <title>SiliconScope · Semiconductor Market Intelligence</title>
+  <link rel="icon" href="assets/silicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script>
+    try { if (localStorage.getItem('silicon-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+  </script>
+  <script defer src="site.js"></script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="shell topbar-inner">
-      <a class="brand" href="#top" aria-label="AI semiconductor intelligence home">
-        <span class="brand-mark">AI</span>
-        <span>
-          <strong class="brand-title">Semiconductor Market Intelligence</strong>
-          <span class="brand-sub">AI data center investment screen</span>
-        </span>
-      </a>
-      <nav class="nav" aria-label="Report sections">
-        <a href="#updates">Latest Updates</a>
-        <a href="#capital">Capital Flow</a>
-        <a href="#today">Short-Term Screen</a>
-        <a href="#prices">Price Tape</a>
-        <a href="#news">News Matrix</a>
-        <a href="#chain">Industry Chain</a>
-        <a href="#longterm">10x Research</a>
+  <!-- Icons from Lucide. License in assets/lucide-license.txt -->
+  <svg aria-hidden="true" class="library" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-ArrowDownRight" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
+    <symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-Cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-Cpu" viewBox="0 0 24 24"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+    <symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-Gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+    <symbol id="i-Landmark" viewBox="0 0 24 24"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></symbol>
+    <symbol id="i-Layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+    <symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+    <symbol id="i-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-Server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+    <symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-Zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  </svg>
+  <a href="#content" class="skip">Skip to report</a>
+  <header class="header">
+    <div class="shell bar">
+      <a href="#top" class="brand"><img src="assets/silicon.svg" width="32" height="32" alt="">SiliconScope</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#top">Overview</a><a href="#today">Stock screen</a><a href="#prices">Markets</a><a href="#capital">Capital flow</a>
+        <div class="more">
+          <button id="more-button" aria-controls="more-links" aria-expanded="false">Research <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"></use></svg></button>
+          <div id="more-links"><a href="#news">News &amp; research</a><a href="#chain">Supply chain</a><a href="#longterm">10x research</a></div>
+        </div>
       </nav>
+      <div class="actions">
+        <button class="search-open" aria-label="Search report" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><span>Search</span><kbd>⌘ K</kbd></button>
+        <button id="theme" aria-label="Switch theme" class="icon-button"><svg class="icon" aria-hidden="true"><use href="#i-Sun"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-Moon"></use></svg></button>
+        <button id="menu" aria-label="Toggle navigation" class="icon-button" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-Menu"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+      </div>
     </div>
   </header>
 
-  <main id="top" class="shell">
-    <section class="hero" aria-label="Dashboard overview">
-      <div class="hero-copy">
-        <span class="eyebrow">Research date: 2026-12-10</span>
-        <h1>AI-Driven Semiconductor Market Intelligence</h1>
-        <p class="hero-text">
-          A sourced dashboard for tracking hyperscaler capital flow, AI data center supply-chain constraints,
-          semiconductor fundamentals, and short-term trade setups.
-        </p>
-      <div class="status-grid">
-          <div class="status-pill">
-            <p class="kicker">Big Four Capex</p>
-            <div class="status-value">$720B-$740B</div>
-            <div class="metric-caption">Directional 2026 plans; lease definitions differ</div>
-          </div>
-          <div class="status-pill">
-            <p class="kicker">2026 Chip Equipment</p>
-            <div class="status-value">US$182B</div>
-            <div class="metric-caption">SEMI December 9 forecast · +35.1% YoY</div>
-          </div>
-          <div class="status-pill">
-            <p class="kicker">Short-Term Screen</p>
-            <div class="status-value"><a href="#today">No Qualifying Entries</a></div>
-            <div class="metric-caption">Top-ranked stocks are TSM, LRCX and KLAC.</div>
+  <main id="content" tabindex="-1">
+    <div id="top" class="page" data-label="Overview">
+      <div class="hero">
+        <div class="hero-art"><img src="assets/processor.webp" width="2021" height="778" fetchpriority="high" alt=""></div>
+        <div class="shell hero-body">
+          <div class="edition"><span><i></i>Market brief</span><time datetime="2026-12-10">December 10, 2026</time></div>
+          <h1>Semiconductor<br>Market Intelligence</h1>
+          <p>Track AI infrastructure spending, chipmaker earnings, and stock valuations across the semiconductor supply chain.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#today">View stock screen <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"></use></svg></a>
+            <a class="button secondary" href="market_feed.json" download><svg class="icon" aria-hidden="true"><use href="#i-Download"></use></svg> Download data</a>
           </div>
         </div>
       </div>
-
-      <aside class="visual-panel" aria-label="AI data center semiconductor capital flow map">
-        <div class="map-title">
-          <h2>Capital Flow Map</h2>
-          <span class="source-chip">Capex -> silicon -> racks</span>
+      <div class="shell">
+        <section class="indices" aria-label="Index closes on December 9, 2026">
+          <a class="index-card panel" href="https://fred.stlouisfed.org/data/SP500" data-dates="2026-11-25 2026-11-27 2026-11-30 2026-12-01 2026-12-02 2026-12-03 2026-12-04 2026-12-07 2026-12-08 2026-12-09" data-closes="7182.78 7297.49 7344.73 7404.20 7401.26 7405.98 7297.07 7222.54 7257.08 7258.07">
+            <span class="index-title">S&amp;P 500</span>
+            <span class="index-number">7,258.07</span>
+            <span class="change gain"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg>+0.01%</span>
+            <span class="spark" aria-hidden="true"></span>
+          </a>
+          <a class="index-card panel" href="https://fred.stlouisfed.org/data/NASDAQCOM" data-dates="2026-11-25 2026-11-27 2026-11-30 2026-12-01 2026-12-02 2026-12-03 2026-12-04 2026-12-07 2026-12-08 2026-12-09" data-closes="23585.80 24129.50 24479.21 24800.05 24689.01 24773.02 24186.78 23826.04 24026.10 24063.38">
+            <span class="index-title">Nasdaq Composite</span>
+            <span class="index-number">24,063.38</span>
+            <span class="change gain"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg>+0.16%</span>
+            <span class="spark" aria-hidden="true"></span>
+          </a>
+          <a class="index-card panel" href="https://fred.stlouisfed.org/data/NASDAQSOX" data-dates="2026-11-25 2026-11-27 2026-11-30 2026-12-01 2026-12-02 2026-12-03 2026-12-04 2026-12-07 2026-12-08 2026-12-09" data-closes="8774.86 9186.71 9438.71 9883.19 9626.80 10002.29 9362.48 8991.85 8933.82 9228.14">
+            <span class="index-title">PHLX Semiconductor</span>
+            <span class="index-number">9,228.14</span>
+            <span class="change gain"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg>+3.29%</span>
+            <span class="spark" aria-hidden="true"></span>
+          </a>
+          <a class="index-card panel" href="https://closelook.net/indices/stock/000300.shg/price-history/" data-dates="2026-11-25 2026-11-26 2026-11-27 2026-11-30 2026-12-01 2026-12-02 2026-12-03 2026-12-04 2026-12-07 2026-12-08 2026-12-09" data-closes="3898.24 3900.55 4063.06 4114.32 4082.27 4076.09 4059.93 4005.79 3994.11 4013.84 3995.85">
+            <span class="index-title">CSI 300</span>
+            <span class="index-number">3,995.85</span>
+            <span class="change loss"><svg class="icon" aria-hidden="true"><use href="#i-ArrowDownRight"></use></svg>-0.45%</span>
+            <span class="spark" aria-hidden="true"></span>
+          </a>
+        </section>
+        <div class="overview-grid">
+          <section id="updates">
+            <div class="block-head">
+              <h2>Latest updates</h2>
+              <a class="see-more" href="#news">All news <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"></use></svg></a>
+            </div>
+            <div class="panel stories">
+              <details class="story">
+                <summary>
+                  <span class="company-logo"><img src="assets/companies/avgo.webp" width="36" height="36" alt=""></span>
+                  <span class="story-body">
+                    <span class="metadata"><strong>Broadcom</strong><span>Earnings</span><time datetime="2026-12-09">Dec 9</time></span>
+                    <span class="headline">Q4 revenue jumps 97% to $35.44B as AI sales surge</span>
+                  </span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"></use></svg>
+                </summary>
+                <div class="story-text"><p>Broadcom’s Q4 revenue rose 97% to $35.44B and AI semiconductor sales rose 245% to $22.3B. Management guided to $38.7B in Q1 FY27 revenue and $26B in AI semiconductor sales, and raised its FY27 AI sales outlook to $125B from $115B on the call.</p><p><a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm">Form 8-K and earnings exhibit</a> · <a href="https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/">Earnings call</a></p></div>
+              </details>
+              <details class="story">
+                <summary>
+                  <span class="company-logo"><img src="assets/companies/nvda.webp" width="36" height="36" alt=""></span>
+                  <span class="story-body">
+                    <span class="metadata"><strong>NVIDIA</strong><span>SEC filing</span><time datetime="2026-12-09">Dec 9</time></span>
+                    <span class="headline">Quarterly filing reveals $118B in guarantee exposure</span>
+                  </span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"></use></svg>
+                </summary>
+                <div class="story-text"><p>The December 9 Form 10-Q confirmed $115.8B in Q3 revenue and $2.70 GAAP EPS. Note 12 discloses $118B of maximum gross guarantee exposure, including $105B tied to SB Energy. Material weaknesses remain unresolved. NVIDIA reported no guarantee payments to date.</p><p><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">SEC filing, Notes 8 and 12 and Item 4</a></p></div>
+              </details>
+              <details class="story">
+                <summary>
+                  <span class="company-logo fed"><svg class="icon" aria-hidden="true"><use href="#i-Landmark"></use></svg></span>
+                  <span class="story-body">
+                    <span class="metadata"><strong>Federal Reserve</strong><span>Monetary policy</span><time datetime="2026-12-09">Dec 9</time></span>
+                    <span class="headline">Fed raises interest rates to 4.00%–4.25%</span>
+                  </span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"></use></svg>
+                </summary>
+                <div class="story-text"><p>The Fed raised the target range by 25 basis points to 4.00%–4.25%. The median year-end 2027 projection rose to 4.6%, consistent with another 50 basis points of tightening. Reuters reported that futures put the odds of a January quarter-point hike at 75.9% after the meeting, up from 67% just before the announcement.</p><p><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">FOMC statement</a> · <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">Projections</a> · <a href="https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1">Reuters on futures</a></p></div>
+              </details>
+            </div>
+            <p class="thesis">A higher rate path increases financing risk for capital-intensive AI deployments. Broadcom’s order outlook strengthens the demand case. NVIDIA’s guarantees show why customer funding and cash collection still matter.</p>
+          </section>
+          <section>
+            <div class="block-head">
+              <h2>Top-ranked stocks</h2>
+              <a class="see-more" href="#scores">View all <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"></use></svg></a>
+            </div>
+            <div class="panel leaders">
+              <div class="leader column-head"><span>Company</span><span>Dec 9 close</span><span>Score</span></div>
+              <a class="leader" href="#stock-TSM">
+                <span class="identity"><span class="company-logo"><img src="assets/companies/tsm.webp" width="36" height="36" alt=""></span><span><b>TSM</b><small>Taiwan Semiconductor</small></span></span>
+                <span class="price">$341.43<span class="change gain"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg>+1.37%</span></span>
+                <span class="score">87<small>/100</small></span>
+              </a>
+              <a class="leader" href="#stock-LRCX">
+                <span class="identity"><span class="company-logo"><img src="assets/companies/lrcx.webp" width="36" height="36" alt=""></span><span><b>LRCX</b><small>Lam Research</small></span></span>
+                <span class="price">$191.72<span class="change gain"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg>+1.46%</span></span>
+                <span class="score">86<small>/100</small></span>
+              </a>
+              <a class="leader" href="#stock-KLAC">
+                <span class="identity"><span class="company-logo"><img src="assets/companies/klac.webp" width="36" height="36" alt=""></span><span><b>KLAC</b><small>KLA</small></span></span>
+                <span class="price">$143.60<span class="change gain"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg>+2.78%</span></span>
+                <span class="score">83<small>/100</small></span>
+              </a>
+            </div>
+            <p class="thesis">No new entries qualified. Prices reflect the December 9 close.</p>
+          </section>
         </div>
-        <svg class="flow-svg" viewBox="0 0 620 430" role="img" aria-label="Capital flows from cloud providers into compute, memory, packaging, optics, power and cooling">
-          <defs>
-            <linearGradient id="coreGrad" x1="0" x2="1" y1="0" y2="1">
-              <stop offset="0%" stop-color="#1457d9"/>
-              <stop offset="100%" stop-color="#008c7e"/>
-            </linearGradient>
-            <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#141922" flood-opacity=".16"/>
-            </filter>
-          </defs>
-          <rect x="20" y="28" width="170" height="72" rx="8" fill="#eef4ff" stroke="#9bb7ff"/>
-          <text x="105" y="58" text-anchor="middle" fill="#1457d9" font-size="15" font-weight="800">Hyperscaler</text>
-          <text x="105" y="80" text-anchor="middle" fill="#475467" font-size="12">Capex budgets</text>
-
-          <rect x="225" y="172" width="170" height="86" rx="8" fill="url(#coreGrad)" filter="url(#softShadow)"/>
-          <text x="310" y="204" text-anchor="middle" fill="#fff" font-size="18" font-weight="900">AI Compute Core</text>
-          <text x="310" y="229" text-anchor="middle" fill="#e6f2ff" font-size="12">GPU, ASIC, HBM, CoWoS</text>
-
-          <rect x="430" y="28" width="170" height="72" rx="8" fill="#f4f3ff" stroke="#bdb4fe"/>
-          <text x="515" y="58" text-anchor="middle" fill="#6d43c4" font-size="15" font-weight="800">Advanced Nodes</text>
-          <text x="515" y="80" text-anchor="middle" fill="#475467" font-size="12">N3, N2, packaging</text>
-
-          <rect x="20" y="318" width="170" height="72" rx="8" fill="#ecfdf3" stroke="#abefc6"/>
-          <text x="105" y="348" text-anchor="middle" fill="#13844b" font-size="15" font-weight="800">Rack Systems</text>
-          <text x="105" y="370" text-anchor="middle" fill="#475467" font-size="12">GB/VR, OAM, servers</text>
-
-          <rect x="430" y="318" width="170" height="72" rx="8" fill="#fff6ed" stroke="#fedf89"/>
-          <text x="515" y="348" text-anchor="middle" fill="#9a6500" font-size="15" font-weight="800">Power + Thermal</text>
-          <text x="515" y="370" text-anchor="middle" fill="#475467" font-size="12">PSU, CDU, grid gear</text>
-
-          <path d="M190 64 C250 70, 250 170, 225 198" fill="none" stroke="#1457d9" stroke-width="6" stroke-linecap="round"/>
-          <path d="M430 64 C370 70, 370 170, 395 198" fill="none" stroke="#6d43c4" stroke-width="6" stroke-linecap="round"/>
-          <path d="M225 230 C170 250, 160 305, 190 348" fill="none" stroke="#13844b" stroke-width="6" stroke-linecap="round"/>
-          <path d="M395 230 C450 250, 460 305, 430 348" fill="none" stroke="#9a6500" stroke-width="6" stroke-linecap="round"/>
-          <path d="M190 354 C250 322, 370 322, 430 354" fill="none" stroke="#008c7e" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>
-          <circle cx="310" cy="215" r="8" fill="#ffffff"/>
-          <circle cx="105" cy="64" r="5" fill="#1457d9"/>
-          <circle cx="515" cy="64" r="5" fill="#6d43c4"/>
-          <circle cx="105" cy="354" r="5" fill="#13844b"/>
-          <circle cx="515" cy="354" r="5" fill="#9a6500"/>
-        </svg>
-        <div class="legend">
-          <div class="legend-item"><span class="dot blue"></span>Cloud capex and AI platform orders</div>
-          <div class="legend-item"><span class="dot violet"></span>Foundry, HBM, and advanced packaging constraints</div>
-          <div class="legend-item"><span class="dot teal"></span>Networking, optics, and storage attach</div>
-          <div class="legend-item"><span class="dot amber"></span>Power delivery and liquid cooling bottlenecks</div>
-        </div>
-      </aside>
-    </section>
-
-    <section id="updates">
-      <div class="section-head"><div><h2>Latest Market Updates</h2><p>December 9 U.S. announcements, reviewed December 10 in Shanghai.</p></div></div>
+        <section class="snapshots">
+          <h2>Sector snapshot</h2>
+          <div class="cards-3">
+            <a class="stat panel" href="#capital"><div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Cloud"></use></svg> Big Four capex <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></div><strong>$720B–$740B</strong><p>Combined 2026 spending plans. Lease definitions vary.</p></a>
+            <a class="stat panel" href="#chain"><div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Cpu"></use></svg> 2026 chip equipment <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></div><strong>$182B</strong><p>SEMI forecasts 35.1% growth from last year.</p></a>
+            <a class="stat panel" href="#today"><div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Gauge"></use></svg> Market risk <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></div><strong>84 <small>/ 100</small></strong><p>Sector selling and event risk remain elevated.</p></a>
+          </div>
+        </section>
+      </div>
+    </div>
+    <section id="today" class="page shell report" data-label="Stock screen">
+      <header class="page-head">
+        <div class="edition"><span><i></i>Short-term research</span><time datetime="2026-12-10">Reviewed 2026-12-10</time></div>
+        <h2>Stock screen</h2>
+        <p>TSMC, Lam Research and KLA lead the December 10 screen. No fresh entries qualified.</p>
+      </header>
       <div class="cards-3">
-<article class="card pad accent-blue"><h3>Broadcom earnings</h3><div class="metric-big">$35.44B Q4 revenue</div><p>Broadcom’s Q4 revenue rose 97% to $35.44B and AI semiconductor sales rose 245% to $22.3B. Management guided to $38.7B in Q1 FY27 revenue and $26B in AI semiconductor sales, and raised its FY27 AI sales outlook to $125B from $115B on the call.</p><p><a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm">Form 8-K and earnings exhibit</a> · <a href="https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/">Earnings call</a></p></article>
-<article class="card pad accent-violet"><h3>NVIDIA Form 10-Q</h3><div class="metric-big">Quarterly filing available</div><p>The December 9 Form 10-Q confirmed $115.8B in Q3 revenue and $2.70 GAAP EPS. Note 12 discloses $118B of maximum gross guarantee exposure, including $105B tied to SB Energy. Material weaknesses remain unresolved. NVIDIA reported no guarantee payments to date.</p><p><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">SEC filing, Notes 8 and 12 and Item 4</a></p></article>
-<article class="card pad accent-amber"><h3>Federal Reserve</h3><div class="metric-big">4.00%–4.25%</div><p>The Fed raised the target range by 25 basis points to 4.00%–4.25%. The median year-end 2027 projection rose to 4.6%, consistent with another 50 basis points of tightening. Reuters reported that futures put the odds of a January quarter-point hike at 75.9% after the meeting, up from 67% just before the announcement.</p><p><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">FOMC statement</a> · <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">Projections</a> · <a href="https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1">Reuters on futures</a></p></article>
-      </div>
-      <p class="thesis">A higher rate path increases financing risk for capital-intensive AI deployments. Broadcom’s order outlook strengthens the demand case. NVIDIA’s guarantees show why customer funding and cash collection still matter.</p>
+      <article class="card"><p class="kicker">Qualifying entries</p><div class="metric-big">0 stocks</div><p class="metric-caption">One of three SOX stabilization sessions is complete.</p></article>
+      <article class="card"><p class="kicker">Research Priorities</p><div class="metric-big">TSM · LRCX · KLAC</div><p class="metric-caption">TSMC moves to the top on November sales. Lam and KLA retain strong equipment exposure.</p></article>
+      <article class="card"><p class="kicker">Market Risk</p><div class="metric-big">84 / 100</div><p class="metric-caption">Subjective estimate of sector selling and event risk.</p></article></div>
+      <div class="jump" role="navigation" aria-label="Report sections"><a href="#leaders">Leaders</a><a href="#caution">Caution</a><a href="#scores">Scorecard</a></div>
+      <h3 id="leaders">Highest-ranked stocks</h3>
+      <div class="table-wrap"><table><thead>
+      <tr><th scope="col">Candidate and December 9 close</th><th scope="col">Investment case and filings</th><th scope="col">Valuation and risks</th><th scope="col">What would support an entry</th></tr></thead><tbody>
+      <tr id="stock-TSM"><td class="candidate" data-label="Candidate and December 9 close"><div class="identity"><span class="company-logo"><img alt="" width="32" height="32" src="assets/companies/tsm.webp"></span><span><strong>TSM</strong><small>Taiwan Semiconductor</small></span></div><span class="rating"><a href="https://stockanalysis.com/stocks/tsm/history/">$341.43</a> · 87/100</span></td><td data-label="Investment case and filings">November sales reached NT$561.91B, up 63.5% year over year and down 4.3% from October. Q3 revenue rose 41.2% in USD, with N2 at 8% of wafer revenue.<br/><a href="https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf">November sales</a> · <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm">Q3 financials via 6-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm">2025 20-F</a></td><td data-label="Valuation and risks">18.6× latest-quarter earnings annualized.<br/>Taiwan concentration, export compliance and the cost of expanding capacity abroad.</td><td data-label="What would support an entry">Watch December sales and the $52.3B–$54.3B Q4 revenue guide. Require further SOX stabilization.</td></tr>
+      <tr id="stock-LRCX"><td class="candidate" data-label="Candidate and December 9 close"><div class="identity"><span class="company-logo"><img alt="" width="32" height="32" src="assets/companies/lrcx.webp"></span><span><strong>LRCX</strong><small>Lam Research</small></span></div><span class="rating"><a href="https://stockanalysis.com/stocks/lrcx/history/">$191.72</a> · 86/100</span></td><td data-label="Investment case and filings">Etch and deposition benefit from more process steps in advanced logic and memory. Revenue rose 54% to $8.22B, and operating cash flow less capex and intangibles was $3.24B.<br/><a href="https://investor.lamresearch.com/content/dam/investor/image/LRCX_Exhibit_99.1_Q1_2027.pdf">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm">FY27 Q1 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm">FY26 10-K</a></td><td data-label="Valuation and risks">21.9× latest-quarter earnings annualized.<br/>China was 35% of quarterly revenue. NAND fab spending and delivery timing are the main earnings risks.</td><td data-label="What would support an entry">Wait for a sector base and confirm that December-quarter shipments support management’s $8.60B revenue midpoint.</td></tr>
+      <tr id="stock-KLAC"><td class="candidate" data-label="Candidate and December 9 close"><div class="identity"><span class="company-logo"><img alt="" width="32" height="32" src="assets/companies/klac.webp"></span><span><strong>KLAC</strong><small>KLA</small></span></div><span class="rating"><a href="https://stockanalysis.com/stocks/klac/history/">$143.60</a> · 83/100</span></td><td data-label="Investment case and filings">Inspection and metrology become more important as yield gets harder to achieve. Q1 revenue rose 29% to $4.14B, and company-defined free cash flow was $1.34B.<br/><a href="https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm">FY27 Q1 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm">FY26 10-K</a></td><td data-label="Valuation and risks">30.4× latest-quarter earnings annualized.<br/>China accounted for 34.5% of quarterly revenue. Valuation is higher than Lam’s on the same recent-quarter EPS basis.</td><td data-label="What would support an entry">Require a sector base and evidence that the $4.70B next-quarter revenue midpoint remains attainable.</td></tr>
+      </tbody>
+      </table></div>
+      <p class="thesis"><strong>Entry rule.</strong> Require three completed U.S. sessions without a new SOX closing low, followed by an orderly hold and a valuation and fundamentals recheck. December 9 was session one. Upcoming checks include U.S. CPI on December 10 and Micron earnings on December 17, U.S. dates. <a href="https://fred.stlouisfed.org/data/NASDAQSOX">SOX</a> · <a href="https://www.bls.gov/schedule/2026/">BLS release calendar</a> · <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx">Micron</a></p>
+      <h3 id="caution">Stocks to approach with caution</h3>
+      <div class="table-wrap"><table><thead>
+      <tr><th scope="col">Ticker</th><th scope="col">Earnings and filings</th><th scope="col">Risk and next check</th></tr></thead><tbody>
+      <tr id="stock-ASML"><td class="candidate" data-label="Ticker"><div class="identity"><span><strong>ASML</strong><small>ASML Holding</small></span></div><span class="rating">82/100</span></td><td data-label="Earnings and filings">Q3 sales reached €11.66B at a 57.5% gross margin. The company expects planned 2027–28 supply to fall short of demand.<br/><a href="https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm">Q3 6-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm">2025 20-F</a></td><td data-label="Risk and next check">The proposed MATCH Act adds China sales and servicing risk. Tool shipments and customer fab readiness affect timing. Reassess as the legislation develops and check bookings, shipment timing and customer capex.</td></tr>
+      <tr id="stock-AVGO"><td class="candidate" data-label="Ticker"><div class="identity"><span><strong>AVGO</strong><small>Broadcom</small></span></div><span class="rating">82/100</span></td><td data-label="Earnings and filings">Broadcom’s Q4 revenue rose 97% to $35.44B and AI semiconductor sales rose 245% to $22.3B. Q4 GAAP EPS was $3.22, adjusted EPS was $3.91 and free cash flow was $13.3B. The pre-release close was 24.6× annualized Q4 GAAP EPS.<br/><a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm">Form 8-K and earnings exhibit</a> · <a href="https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/">Earnings call</a> · <a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm">August 10-Q</a></td><td data-label="Risk and next check">Quarterly free cash flow slipped from $13.7B to $13.3B despite higher sales. The FY26 Form 10-K had yet to be verified. Watch customer funding, residual-value exposure and cash conversion.</td></tr>
+      <tr id="stock-ADI"><td class="candidate" data-label="Ticker"><div class="identity"><span><strong>ADI</strong><small>Analog Devices</small></span></div><span class="rating">80/100</span></td><td data-label="Earnings and filings">FY2026 sales reached $15.2B, up 38%, with $5.5B of company-defined free cash flow. Data center and industrial led Q4 growth.<br/><a href="https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm">FY26 10-K</a></td><td data-label="Risk and next check">A diversified analog franchise offers less direct leading-edge fab exposure. A high multiple requires sustained growth. Recheck the mix of industrial, data-center and communications growth against the Q1 revenue guide.</td></tr>
+      <tr id="stock-AMAT"><td class="candidate" data-label="Ticker"><div class="identity"><span><strong>AMAT</strong><small>Applied Materials</small></span></div><span class="rating">79/100</span></td><td data-label="Earnings and filings">Q4 sales rose 53% to $10.41B and reported free cash flow reached $2.6B. The price implies 25.8× FY26 reported EPS.<br/><a href="https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm">July 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm">November 8-K</a></td><td data-label="Risk and next check">China licensing and fab timing add risk. The latest annual results came from an earnings release and 8-K. July 26 is the latest independently verified 10-Q. Review the FY2026 10-K when available and recheck geographic exposure and annual cash conversion.</td></tr>
+      <tr id="stock-MU"><td class="candidate" data-label="Ticker"><div class="identity"><span><strong>MU</strong><small>Micron Technology</small></span></div><span class="rating">77/100</span></td><td data-label="Earnings and filings">The FY26 10-K reported $74.33 in diluted EPS. The close implies 9.9× reported annual earnings and 19.9× if annual EPS halves.<br/><a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm">FY26 10-K</a> · <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx">Next earnings</a></td><td data-label="Risk and next check">Micron rallied 11.11%, but earnings remain exposed to peak margins and falling commodity spot prices. FY2027 Q1 results are due December 17.</td></tr>
+      <tr id="stock-MRVL"><td class="candidate" data-label="Ticker"><div class="identity"><span><strong>MRVL</strong><small>Marvell Technology</small></span></div><span class="rating">73/100</span></td><td data-label="Earnings and filings">Q3 revenue rose 52% to $3.16B and operating cash flow reached $775.5M. Data center revenue rose 75%.<br/><a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm">Earnings</a> · <a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm">Current 10-Q</a></td><td data-label="Risk and next check">The pending Lumentum deal brings dilution and execution risk. Customer spending is concentrated. Check organic interconnect revenue and diluted cash flow separately from proposed merger economics.</td></tr>
+      <tr id="stock-CRDO"><td class="candidate" data-label="Ticker"><div class="identity"><span><strong>CRDO</strong><small>Credo Technology</small></span></div><span class="rating">72/100</span></td><td data-label="Earnings and filings">Q2 revenue rose 102% to $540.2M as high-speed connectivity scaled.<br/><a href="https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm">Current 10-Q</a></td><td data-label="Risk and next check">One end customer accounted for 51% of revenue in the latest 10-Q. Price momentum weakened after results. Check customer diversification, stock compensation and cash generation as optical products move into volume.</td></tr>
+      <tr id="stock-NVDA"><td class="candidate" data-label="Ticker"><div class="identity"><span><strong>NVDA</strong><small>NVIDIA</small></span></div><span class="rating">70/100</span></td><td data-label="Earnings and filings">The December 9 Form 10-Q confirmed $115.8B in Q3 revenue and $2.70 GAAP EPS. Note 12 discloses $118B of maximum gross guarantee exposure, including $105B tied to SB Energy.<br/><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Current 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm">SEC filing detail</a></td><td data-label="Risk and next check">NVIDIA reported ineffective disclosure controls and material weaknesses. It said the weaknesses caused no misstatement in the current quarter or previously issued financial statements. Prior conclusions on control effectiveness can no longer be relied on. Require evidence that the new controls work and track guarantee exposure.</td></tr>
+      </tbody>
+      </table></div>
+      <h3 id="scores">Conviction scores</h3>
+      <div class="table-wrap scores"><table><thead>
+      <tr><th scope="col">Ticker</th><th scope="col">Fundamentals /24</th><th scope="col">Expectations /16</th><th scope="col">Moat /18</th><th scope="col">Value /18</th><th scope="col">Risk /16</th><th scope="col">Evidence /8</th><th scope="col">Total</th></tr></thead><tbody>
+      <tr><td data-label="Ticker"><a href="#stock-TSM">TSM</a></td><td data-label="Fundamentals /24">23</td><td data-label="Expectations /16">15</td><td data-label="Moat /18">18</td><td data-label="Value /18">15</td><td data-label="Risk /16">8</td><td data-label="Evidence /8">8</td><td data-label="Total"><strong>87</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-LRCX">LRCX</a></td><td data-label="Fundamentals /24">23</td><td data-label="Expectations /16">14</td><td data-label="Moat /18">17</td><td data-label="Value /18">15</td><td data-label="Risk /16">9</td><td data-label="Evidence /8">8</td><td data-label="Total"><strong>86</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-KLAC">KLAC</a></td><td data-label="Fundamentals /24">22</td><td data-label="Expectations /16">14</td><td data-label="Moat /18">17</td><td data-label="Value /18">13</td><td data-label="Risk /16">9</td><td data-label="Evidence /8">8</td><td data-label="Total"><strong>83</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-ASML">ASML</a></td><td data-label="Fundamentals /24">23</td><td data-label="Expectations /16">13</td><td data-label="Moat /18">18</td><td data-label="Value /18">12</td><td data-label="Risk /16">8</td><td data-label="Evidence /8">8</td><td data-label="Total"><strong>82</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-AVGO">AVGO</a></td><td data-label="Fundamentals /24">24</td><td data-label="Expectations /16">15</td><td data-label="Moat /18">17</td><td data-label="Value /18">13</td><td data-label="Risk /16">6</td><td data-label="Evidence /8">7</td><td data-label="Total"><strong>82</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-ADI">ADI</a></td><td data-label="Fundamentals /24">22</td><td data-label="Expectations /16">12</td><td data-label="Moat /18">15</td><td data-label="Value /18">10</td><td data-label="Risk /16">13</td><td data-label="Evidence /8">8</td><td data-label="Total"><strong>80</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-AMAT">AMAT</a></td><td data-label="Fundamentals /24">22</td><td data-label="Expectations /16">13</td><td data-label="Moat /18">17</td><td data-label="Value /18">13</td><td data-label="Risk /16">9</td><td data-label="Evidence /8">5</td><td data-label="Total"><strong>79</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-MU">MU</a></td><td data-label="Fundamentals /24">21</td><td data-label="Expectations /16">10</td><td data-label="Moat /18">17</td><td data-label="Value /18">14</td><td data-label="Risk /16">7</td><td data-label="Evidence /8">8</td><td data-label="Total"><strong>77</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-MRVL">MRVL</a></td><td data-label="Fundamentals /24">20</td><td data-label="Expectations /16">12</td><td data-label="Moat /18">16</td><td data-label="Value /18">11</td><td data-label="Risk /16">6</td><td data-label="Evidence /8">8</td><td data-label="Total"><strong>73</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-CRDO">CRDO</a></td><td data-label="Fundamentals /24">20</td><td data-label="Expectations /16">11</td><td data-label="Moat /18">16</td><td data-label="Value /18">11</td><td data-label="Risk /16">6</td><td data-label="Evidence /8">8</td><td data-label="Total"><strong>72</strong></td></tr>
+      <tr><td data-label="Ticker"><a href="#stock-NVDA">NVDA</a></td><td data-label="Fundamentals /24">22</td><td data-label="Expectations /16">9</td><td data-label="Moat /18">18</td><td data-label="Value /18">13</td><td data-label="Risk /16">3</td><td data-label="Evidence /8">5</td><td data-label="Total"><strong>70</strong></td></tr>
+      </tbody>
+      </table></div>
+      <p class="thesis">A score of 82 is the minimum for consideration. Entry also requires current filings, no unresolved material accounting or liquidity issue, and sector stabilization. Annualized earnings are four times the latest reported quarter. The multiples are sensitive to measurement period, currency and cycle stage. <a download="" href="market_feed.json">Download the research data</a>.</p>
     </section>
 
-    <section id="capital">
-      <div class="section-head"><div><h2>Capital Flow Of Major Technology Companies</h2><p>October disclosures put the combined directional 2026 spending plans near $720B–$740B. The companies use different capex and lease definitions. Cloud buildouts still depend on funded orders, qualified equipment and powered sites.</p></div><div class="stamp">Reviewed 2026-12-10</div></div>
-      <div class="cards-3" style="margin-bottom:14px;"><article class="card pad accent-blue"><p class="kicker">2026 Directional Plans</p><div class="metric-big">$720B-$740B</div><p class="metric-caption">Microsoft ~$170B, Amazon ~$220B, Alphabet $195B-$205B, Meta $135B-$145B. Scopes and lease definitions differ.</p></article><article class="card pad accent-teal"><p class="kicker">Capacity Timing</p><div class="metric-big">Demand ≠ Delivery</div><p class="metric-caption">Microsoft&#39;s revised outlook reflects third-party capacity delays. Tool availability, qualified packages and powered sites still constrain deployments.</p></article><article class="card pad accent-amber"><p class="kicker">Supplier-Backed Finance</p><div class="metric-big">$63B SPV</div><p class="metric-caption">Announced Anthropic procurement financing, not recognized supplier revenue. Broadcom residual-value support relates to the first-lien portion.</p></article></div><div class="table-wrap"><table><thead><tr><th scope="col">Capital Source</th><th scope="col">2026 Plan / Amount</th><th scope="col">Interpretation</th><th scope="col">Evidence</th></tr></thead><tbody><tr><td>Microsoft</td><td>about $170B</td><td>Calendar-2026 capex outlook reduced from about $175B because of third-party capacity delays. FY27 Q1 capex $45.2B; cash property/equipment spending $39.4B. Definitions differ; capacity timing matters.</td><td><a href="https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1">October 28 FY27 Q1 call</a></td></tr><tr><td>Amazon</td><td>about $220B</td><td>Calendar-2026 cash capex outlook reaffirmed; spending covers more than AI. Memory inflation can increase dollars without equivalent physical capacity growth.</td><td><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">October 29 Q3 release</a></td></tr><tr><td>Alphabet</td><td>$195B-$205B</td><td>Calendar-2026 infrastructure capex range; not exclusively AI and not a uniform cash definition across peers.</td><td><a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx">October 28 Q3 call</a></td></tr><tr><td>Meta</td><td>$135B-$145B</td><td>2026 capex including finance-lease principal; narrowed from $130B-$145B. New Q3 disclosure supersedes the June-quarter range.</td><td><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx">October 21 Q3 release</a></td></tr><tr><td>Broadcom / Anthropic SPV</td><td>$63B</td><td>SPV buys XPU/networking and leases to Anthropic, with deliveries expected from 2027. Broadcom provides residual-value support equal to first-lien portion; tranche amount and loss mechanics not quantified in the short release. Not recognized revenue, not automatically all Broadcom debt, and not additional hyperscaler capex.</td><td><a href="https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce">October 26 issuer-hosted announcement</a></td></tr></tbody></table></div><p class="thesis">Do not add the SPV transaction to hyperscaler capex or assume all $63B is Broadcom debt. Capital expenditure dollars, available compute, recognized revenue and free cash flow are four different stages. Rising memory costs and lease treatment can distort comparisons.</p>
+    <section id="prices" class="page shell report" data-label="Market prices">
+      <header class="page-head">
+        <div class="edition"><span><i></i>Closing data</span><time datetime="2026-12-10">Reviewed 2026-12-10</time></div>
+        <h2>Market prices</h2>
+        <p>December 10 research update in Shanghai. U.S. stock prices are December 9 regular-session closes in USD, before Broadcom’s results and NVIDIA’s 10-Q.</p>
+      </header>
+      <div class="table-wrap index-table"><table><thead>
+      <tr><th scope="col">Index</th><th scope="col">Latest close</th><th scope="col">Session move</th><th scope="col">Since November 25</th><th scope="col">Session</th></tr></thead><tbody>
+      <tr><td data-label="Index"><a href="https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca">S&amp;P 500</a></td><td data-label="Latest close">7,258.07</td><td class="gain" data-label="Session move">+0.01%</td><td class="gain" data-label="Since November 25">+1.05%</td><td data-label="Session">2026-12-09</td></tr>
+      <tr><td data-label="Index"><a href="https://fred.stlouisfed.org/data/NASDAQCOM">Nasdaq Composite</a></td><td data-label="Latest close">24,063.38</td><td class="gain" data-label="Session move">+0.16%</td><td class="gain" data-label="Since November 25">+2.02%</td><td data-label="Session">2026-12-09</td></tr>
+      <tr><td data-label="Index"><a href="https://fred.stlouisfed.org/data/NASDAQSOX">PHLX Semiconductor</a></td><td data-label="Latest close">9,228.14</td><td class="gain" data-label="Session move">+3.29%</td><td class="gain" data-label="Since November 25">+5.17%</td><td data-label="Session">2026-12-09</td></tr>
+      <tr><td data-label="Index"><a href="https://closelook.net/indices/stock/000300.shg/price-history/">CSI 300</a></td><td data-label="Latest close">3,995.85</td><td class="loss" data-label="Session move">-0.45%</td><td class="gain" data-label="Since November 25">+2.50%</td><td data-label="Session">2026-12-09</td></tr>
+      </tbody>
+      </table></div>
+      <p class="thesis">The SOX rebounded 3.29% to 9,228.14 after three declining sessions. December 9 was the first completed session without a new closing low since December 8. <a href="https://fred.stlouisfed.org/data/NASDAQSOX">SOX history</a></p>
+      <h3>Stock and ETF prices</h3><div class="quote-grid">
+      <article class="quote-card" id="quote-SOXX"><div class="quote-symbol"><a href="https://stockanalysis.com/etf/soxx/history/">SOXX</a> <span class="tag caution">Sector</span></div><div class="quote-price">$135.55</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+3.51%</span></article>
+      <article class="quote-card" id="quote-LRCX"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/lrcx/history/">LRCX</a> <span class="tag priority">Priority</span></div><div class="quote-price">$191.72</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+1.46%</span></article>
+      <article class="quote-card" id="quote-TSM"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/tsm/history/">TSM</a> <span class="tag priority">Priority</span></div><div class="quote-price">$341.43</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+1.37%</span></article>
+      <article class="quote-card" id="quote-KLAC"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/klac/history/">KLAC</a> <span class="tag priority">Priority</span></div><div class="quote-price">$143.60</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+2.78%</span></article>
+      <article class="quote-card" id="quote-ASML"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/asml/history/">ASML</a> <span class="tag watch">Watch</span></div><div class="quote-price">$1,309.24</div><span class="change loss"><svg aria-hidden="true" class="icon"><use href="#i-ArrowDownRight"></use></svg>-1.53%</span></article>
+      <article class="quote-card" id="quote-AMAT"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/amat/history/">AMAT</a> <span class="tag watch">Watch</span></div><div class="quote-price">$325.98</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+3.03%</span></article>
+      <article class="quote-card" id="quote-MU"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/mu/history/">MU</a> <span class="tag watch">Watch</span></div><div class="quote-price">$739.08</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+11.11%</span></article>
+      <article class="quote-card" id="quote-AVGO"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/avgo/history/">AVGO</a> <span class="tag watch">Watch</span></div><div class="quote-price">$316.37</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+1.39%</span></article>
+      <article class="quote-card" id="quote-NVDA"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/nvda/history/">NVDA</a> <span class="tag watch">Watch</span></div><div class="quote-price">$132.82</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+2.28%</span></article>
+      <article class="quote-card" id="quote-ADI"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/adi/history/">ADI</a> <span class="tag watch">Watch</span></div><div class="quote-price">$345.51</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+2.16%</span></article>
+      <article class="quote-card" id="quote-AMD"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/amd/history/">AMD</a> <span class="tag watch">Watch</span></div><div class="quote-price">$437.85</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+4.51%</span></article>
+      <article class="quote-card" id="quote-MRVL"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/mrvl/history/">MRVL</a> <span class="tag watch">Watch</span></div><div class="quote-price">$153.88</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+4.83%</span></article>
+      <article class="quote-card" id="quote-CRDO"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/crdo/history/">CRDO</a> <span class="tag watch">Watch</span></div><div class="quote-price">$94.24</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+3.73%</span></article>
+      <article class="quote-card" id="quote-FORM"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/form/history/">FORM</a> <span class="tag watch">Watch</span></div><div class="quote-price">$78.00</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+1.88%</span></article>
+      <article class="quote-card" id="quote-PDFS"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/pdfs/history/">PDFS</a> <span class="tag watch">Watch</span></div><div class="quote-price">$34.48</div><span class="change loss"><svg aria-hidden="true" class="icon"><use href="#i-ArrowDownRight"></use></svg>-1.71%</span></article>
+      <article class="quote-card" id="quote-AEHR"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/aehr/history/">AEHR</a> <span class="tag watch">Watch</span></div><div class="quote-price">$46.63</div><span class="change gain"><svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg>+7.72%</span></article>
+      <article class="quote-card" id="quote-VICR"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/vicr/history/">VICR</a> <span class="tag watch">Watch</span></div><div class="quote-price">$132.81</div><span class="change loss"><svg aria-hidden="true" class="icon"><use href="#i-ArrowDownRight"></use></svg>-0.89%</span></article>
+      </div>
+    </section>
+
+    <section id="capital" class="page shell report" data-label="Capital flow">
+      <header class="page-head">
+        <div class="edition"><span><i></i>Infrastructure spending</span><time datetime="2026-12-10">Reviewed 2026-12-10</time></div>
+        <h2>Capital flow</h2>
+        <p>October disclosures put the combined directional 2026 spending plans near $720B–$740B. The companies use different capex and lease definitions. Cloud buildouts still depend on funded orders, qualified equipment and powered sites.</p>
+      </header>
+      <div class="cards-3">
+      <article class="card"><p class="kicker">2026 Directional Plans</p><div class="metric-big">$720B-$740B</div><p class="metric-caption">Microsoft ~$170B, Amazon ~$220B, Alphabet $195B-$205B, Meta $135B-$145B. Scopes and lease definitions differ.</p></article>
+      <article class="card"><p class="kicker">Capacity Timing</p><div class="metric-big">Demand ≠ Delivery</div><p class="metric-caption">Microsoft's revised outlook reflects third-party capacity delays. Tool availability, qualified packages and powered sites still constrain deployments.</p></article>
+      <article class="card"><p class="kicker">Supplier-Backed Finance</p><div class="metric-big">$63B SPV</div><p class="metric-caption">Announced Anthropic procurement financing, not recognized supplier revenue. Broadcom residual-value support relates to the first-lien portion.</p></article></div><div class="flow panel">
+      <h3>Capital flow map</h3>
+      <ol>
+      <li><svg aria-hidden="true" class="icon"><use href="#i-Cloud"></use></svg><strong>Hyperscalers</strong><span>Capital budgets and platform orders</span></li>
+      <li><svg aria-hidden="true" class="icon"><use href="#i-Layers"></use></svg><strong>Advanced nodes</strong><span>N3, N2, HBM and advanced packaging</span></li>
+      <li><svg aria-hidden="true" class="icon"><use href="#i-Cpu"></use></svg><strong>AI compute</strong><span>GPU, ASIC and CoWoS</span></li>
+      <li><svg aria-hidden="true" class="icon"><use href="#i-Server"></use></svg><strong>Rack systems</strong><span>GB/VR, OAM, servers, optics and storage</span></li>
+      <li><svg aria-hidden="true" class="icon"><use href="#i-Zap"></use></svg><strong>Power and cooling</strong><span>Power supplies, liquid cooling and grid gear</span></li>
+      </ol>
+      </div>
+      <div class="table-wrap"><table><thead>
+      <tr><th scope="col">Capital Source</th><th scope="col">2026 Plan / Amount</th><th scope="col">Interpretation</th><th scope="col">Evidence</th></tr></thead><tbody>
+      <tr><td data-label="Capital Source">Microsoft</td><td data-label="2026 Plan / Amount">about $170B</td><td data-label="Interpretation">Calendar-2026 capex outlook reduced from about $175B because of third-party capacity delays. FY27 Q1 capex $45.2B; cash property/equipment spending $39.4B. Definitions differ; capacity timing matters.</td><td data-label="Evidence"><a href="https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1">October 28 FY27 Q1 call</a></td></tr>
+      <tr><td data-label="Capital Source">Amazon</td><td data-label="2026 Plan / Amount">about $220B</td><td data-label="Interpretation">Calendar-2026 cash capex outlook reaffirmed; spending covers more than AI. Memory inflation can increase dollars without equivalent physical capacity growth.</td><td data-label="Evidence"><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">October 29 Q3 release</a></td></tr>
+      <tr><td data-label="Capital Source">Alphabet</td><td data-label="2026 Plan / Amount">$195B-$205B</td><td data-label="Interpretation">Calendar-2026 infrastructure capex range; not exclusively AI and not a uniform cash definition across peers.</td><td data-label="Evidence"><a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx">October 28 Q3 call</a></td></tr>
+      <tr><td data-label="Capital Source">Meta</td><td data-label="2026 Plan / Amount">$135B-$145B</td><td data-label="Interpretation">2026 capex including finance-lease principal; narrowed from $130B-$145B. New Q3 disclosure supersedes the June-quarter range.</td><td data-label="Evidence"><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx">October 21 Q3 release</a></td></tr>
+      <tr><td data-label="Capital Source">Broadcom / Anthropic SPV</td><td data-label="2026 Plan / Amount">$63B</td><td data-label="Interpretation">SPV buys XPU/networking and leases to Anthropic, with deliveries expected from 2027. Broadcom provides residual-value support equal to first-lien portion; tranche amount and loss mechanics not quantified in the short release. Not recognized revenue, not automatically all Broadcom debt, and not additional hyperscaler capex.</td><td data-label="Evidence"><a href="https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce">October 26 issuer-hosted announcement</a></td></tr>
+      </tbody>
+      </table></div>
+      <p class="thesis">Do not add the SPV transaction to hyperscaler capex or assume all $63B is Broadcom debt. Capital expenditure dollars, available compute, recognized revenue and free cash flow are four different stages. Rising memory costs and lease treatment can distort comparisons.</p>
       <p class="thesis">Anthropic’s November 18 prospectus discloses up to $42B of conditional convertible-note financing from Broadcom or a designated financial partner, with zero notes issued as of the prospectus. <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">Anthropic prospectus</a></p>
       <p class="thesis">HPE’s November 23 results supply a downstream check on server delivery and cash conversion. <a href="https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-press-release.pdf">HPE Q4 results</a></p>
     </section>
 
-    <section id="prices">
-      <div class="section-head"><div><h2>Market and Stock Prices</h2><p>December 10 research update in Shanghai. U.S. stock prices are December 9 regular-session closes in USD, before Broadcom’s results and NVIDIA’s 10-Q.</p></div><div class="stamp">Reviewed 2026-12-10</div></div>
-      <div class="table-wrap"><table><thead><tr><th scope="col">Index</th><th scope="col">Latest close</th><th scope="col">Session move</th><th scope="col">Since November 25</th><th scope="col">Session</th></tr></thead><tbody>
-<tr><td><a href="https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca">S&amp;P 500</a></td><td>7,258.07</td><td>+0.01%</td><td>+1.05%</td><td>2026-12-09</td></tr>
-<tr><td><a href="https://fred.stlouisfed.org/data/NASDAQCOM">Nasdaq Composite</a></td><td>24,063.38</td><td>+0.16%</td><td>+2.02%</td><td>2026-12-09</td></tr>
-<tr><td><a href="https://fred.stlouisfed.org/data/NASDAQSOX">PHLX Semiconductor</a></td><td>9,228.14</td><td>+3.29%</td><td>+5.17%</td><td>2026-12-09</td></tr>
-<tr><td><a href="https://closelook.net/indices/stock/000300.shg/price-history/">CSI 300</a></td><td>3,995.85</td><td>-0.45%</td><td>+2.50%</td><td>2026-12-09</td></tr>
-</tbody></table></div>
-      <p class="thesis">The SOX rebounded 3.29% to 9,228.14 after three declining sessions. December 9 was the first completed session without a new closing low since December 8. <a href="https://fred.stlouisfed.org/data/NASDAQSOX">SOX history</a></p>
-      <div class="quote-grid">
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/etf/soxx/history/">SOXX</a> <span class="tag caution">Sector</span></div><div class="quote-price">$135.55</div><div class="quote-meta">Dec. 9 close · +3.51%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/lrcx/history/">LRCX</a> <span class="tag watch">Priority</span></div><div class="quote-price">$191.72</div><div class="quote-meta">Dec. 9 close · +1.46%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/tsm/history/">TSM</a> <span class="tag watch">Priority</span></div><div class="quote-price">$341.43</div><div class="quote-meta">Dec. 9 close · +1.37%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/klac/history/">KLAC</a> <span class="tag watch">Priority</span></div><div class="quote-price">$143.60</div><div class="quote-meta">Dec. 9 close · +2.78%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/asml/history/">ASML</a> <span class="tag watch">Watch</span></div><div class="quote-price">$1,309.24</div><div class="quote-meta">Dec. 9 close · -1.53%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/amat/history/">AMAT</a> <span class="tag watch">Watch</span></div><div class="quote-price">$325.98</div><div class="quote-meta">Dec. 9 close · +3.03%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/mu/history/">MU</a> <span class="tag watch">Watch</span></div><div class="quote-price">$739.08</div><div class="quote-meta">Dec. 9 close · +11.11%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/avgo/history/">AVGO</a> <span class="tag watch">Watch</span></div><div class="quote-price">$316.37</div><div class="quote-meta">Dec. 9 close · +1.39%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/nvda/history/">NVDA</a> <span class="tag watch">Watch</span></div><div class="quote-price">$132.82</div><div class="quote-meta">Dec. 9 close · +2.28%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/adi/history/">ADI</a> <span class="tag watch">Watch</span></div><div class="quote-price">$345.51</div><div class="quote-meta">Dec. 9 close · +2.16%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/amd/history/">AMD</a> <span class="tag watch">Watch</span></div><div class="quote-price">$437.85</div><div class="quote-meta">Dec. 9 close · +4.51%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/mrvl/history/">MRVL</a> <span class="tag watch">Watch</span></div><div class="quote-price">$153.88</div><div class="quote-meta">Dec. 9 close · +4.83%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/crdo/history/">CRDO</a> <span class="tag watch">Watch</span></div><div class="quote-price">$94.24</div><div class="quote-meta">Dec. 9 close · +3.73%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/form/history/">FORM</a> <span class="tag watch">Watch</span></div><div class="quote-price">$78.00</div><div class="quote-meta">Dec. 9 close · +1.88%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/pdfs/history/">PDFS</a> <span class="tag watch">Watch</span></div><div class="quote-price">$34.48</div><div class="quote-meta">Dec. 9 close · -1.71%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/aehr/history/">AEHR</a> <span class="tag watch">Watch</span></div><div class="quote-price">$46.63</div><div class="quote-meta">Dec. 9 close · +7.72%</div></article>
-<article class="quote-card"><div class="quote-symbol"><a href="https://stockanalysis.com/stocks/vicr/history/">VICR</a> <span class="tag watch">Watch</span></div><div class="quote-price">$132.81</div><div class="quote-meta">Dec. 9 close · -0.89%</div></article>
-</div>
-    </section>
-
-    <section id="news">
-      <div class="section-head"><div><h2>Semiconductor News and Industry Research</h2><p>Eleven publishers reviewed. Publication dates and access levels are shown with each source.</p></div><div class="stamp">Reviewed 2026-12-10</div></div>
+    <section id="news" class="page shell report" data-label="News &amp; research">
+      <header class="page-head">
+        <div class="edition"><span><i></i>Industry coverage</span><time datetime="2026-12-10">Reviewed 2026-12-10</time></div>
+        <h2>News &amp; research</h2>
+        <p>Eleven publishers reviewed. Publication dates and access levels are shown with each source.</p>
+      </header>
       <div class="news-grid">
-<article class="news-card accent-blue"><h3><a href="https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars">Benzinga</a></h3><p class="kicker">2026-12-09 · Public earnings coverage</p><p>Broadcom beat sales and adjusted EPS estimates. The earnings call raised the FY27 AI revenue outlook from $115B to $125B.</p></article>
-<article class="news-card accent-teal"><h3><a href="https://www.eetasia.com/semi-global-chip-equipment-sales-forecast-to-hit-record-279b-in-2028/">EE Times</a></h3><p class="kicker">2026-12-09 · EE Times Asia coverage</p><p>The report highlights rising test and packaging equipment demand. It covers the same SEMI release cited below, so it adds context without a second independent forecast.</p></article>
-<article class="news-card accent-violet"><h3><a href="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things">SemiAnalysis</a></h3><p class="kicker">2026-12-04 · Public portion of paywalled analysis</p><p>The public analysis examines how tighter licensing and end-use rules can delay accelerator shipments. Proprietary shipment estimates and paid models were excluded.</p></article>
-<article class="news-card accent-amber"><h3><a href="https://seekingalpha.com/symbol/MU">Seeking Alpha</a></h3><p class="kicker">2026-12-08 · Public news headlines and summaries</p><p>Stifel sees long-term agreements as a buffer for Micron, while Bernstein flagged the risk of peak pricing. Customer commitments and cash economics need confirmation in Micron’s next report.</p></article>
-<article class="news-card accent-blue"><h3><a href="https://www.techinsights.com/chip-observer/november-2026">TechInsights</a></h3><p class="kicker">2026-11 · Public November Chip Observer</p><p>TechInsights highlighted rising semiconductor capex and constrained HBM. Higher spending and HBM allocation coexist with weakness in commodity memory spot markets.</p></article>
-<article class="news-card accent-teal"><h3><a href="https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/">TrendForce</a></h3><p class="kicker">2026-12-09 · Public December 9 spot-price update</p><p>Mainstream DDR4 spot fell 1.85% week over week to $40.80. The 512Gb TLC NAND wafer quote fell 20.46%. These are spot prices for specific products. HBM and contract pricing have separate drivers.</p></article>
-<article class="news-card accent-violet"><h3><a href="https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports">SEMI</a></h3><p class="kicker">2026-12-09 · Primary industry forecast</p><p>Forecasts total equipment sales of $182B in 2026 (+35.1%), $240B in 2027 and $279B in 2028. The 2026 wafer fab equipment forecast rose to $156.7B from $143.9B at midyear.</p></article>
-<article class="news-card accent-amber"><h3><a href="https://www.servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai/">ServeTheHome</a></h3><p class="kicker">2026-12-01 · Public architecture coverage</p><p>Cerebras and NVIDIA are collaborating on disaggregated, low-latency inference. Separate compute stages could change accelerator and networking demand. The announcement supplies no production shipment figures.</p></article>
-<article class="news-card accent-blue"><h3><a href="https://www.hpcwire.com/aiwire/2026/12/08/ceres-raises-65m-for-silicon-photonic-ai-inference-chips/">HPCwire</a></h3><p class="kicker">2026-12-08 · AIwire headline indexed, full article unavailable</p><p>The public headline reports funding for silicon-photonic inference chips. It supplies early-stage context only. No production, supplier-share or earnings assumptions rely on it.</p></article>
-<article class="news-card accent-teal"><h3><a href="https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1">Reuters</a></h3><p class="kicker">2026-12-09 · Reuters reporting via Fidelity</p><p>The Fed raised rates by 25 basis points. Futures repriced the chance of a January hike after the announcement.</p></article>
-<article class="news-card accent-violet"><h3><a href="https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html">Yahoo Finance</a></h3><p class="kicker">2026-12-09 · Public earnings coverage</p><p>Broadcom’s results and Q1 guidance cleared reported expectations. The report highlights investor scrutiny of AI financing.</p></article>
-</div>
+      <article class="news-card">
+      <h3><a href="https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars">Benzinga<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-09 · Public earnings coverage</p><p>Broadcom beat sales and adjusted EPS estimates. The earnings call raised the FY27 AI revenue outlook from $115B to $125B.</p></article>
+      <article class="news-card">
+      <h3><a href="https://www.eetasia.com/semi-global-chip-equipment-sales-forecast-to-hit-record-279b-in-2028/">EE Times<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-09 · EE Times Asia coverage</p><p>The report highlights rising test and packaging equipment demand. It covers the same SEMI release cited below, so it adds context without a second independent forecast.</p></article>
+      <article class="news-card">
+      <h3><a href="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things">SemiAnalysis<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-04 · Public portion of paywalled analysis</p><p>The public analysis examines how tighter licensing and end-use rules can delay accelerator shipments. Proprietary shipment estimates and paid models were excluded.</p></article>
+      <article class="news-card">
+      <h3><a href="https://seekingalpha.com/symbol/MU">Seeking Alpha<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-08 · Public news headlines and summaries</p><p>Stifel sees long-term agreements as a buffer for Micron, while Bernstein flagged the risk of peak pricing. Customer commitments and cash economics need confirmation in Micron’s next report.</p></article>
+      <article class="news-card">
+      <h3><a href="https://www.techinsights.com/chip-observer/november-2026">TechInsights<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-11 · Public November Chip Observer</p><p>TechInsights highlighted rising semiconductor capex and constrained HBM. Higher spending and HBM allocation coexist with weakness in commodity memory spot markets.</p></article>
+      <article class="news-card">
+      <h3><a href="https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/">TrendForce<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-09 · Public December 9 spot-price update</p><p>Mainstream DDR4 spot fell 1.85% week over week to $40.80. The 512Gb TLC NAND wafer quote fell 20.46%. These are spot prices for specific products. HBM and contract pricing have separate drivers.</p></article>
+      <article class="news-card">
+      <h3><a href="https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports">SEMI<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-09 · Primary industry forecast</p><p>Forecasts total equipment sales of $182B in 2026 (+35.1%), $240B in 2027 and $279B in 2028. The 2026 wafer fab equipment forecast rose to $156.7B from $143.9B at midyear.</p></article>
+      <article class="news-card">
+      <h3><a href="https://www.servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai/">ServeTheHome<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-01 · Public architecture coverage</p><p>Cerebras and NVIDIA are collaborating on disaggregated, low-latency inference. Separate compute stages could change accelerator and networking demand. The announcement supplies no production shipment figures.</p></article>
+      <article class="news-card">
+      <h3><a href="https://www.hpcwire.com/aiwire/2026/12/08/ceres-raises-65m-for-silicon-photonic-ai-inference-chips/">HPCwire<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-08 · AIwire headline indexed, full article unavailable</p><p>The public headline reports funding for silicon-photonic inference chips. It supplies early-stage context only. No production, supplier-share or earnings assumptions rely on it.</p></article>
+      <article class="news-card">
+      <h3><a href="https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1">Reuters<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-09 · Reuters reporting via Fidelity</p><p>The Fed raised rates by 25 basis points. Futures repriced the chance of a January hike after the announcement.</p></article>
+      <article class="news-card">
+      <h3><a href="https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html">Yahoo Finance<svg aria-hidden="true" class="icon"><use href="#i-ArrowUpRight"></use></svg></a></h3><p class="kicker">2026-12-09 · Public earnings coverage</p><p>Broadcom’s results and Q1 guidance cleared reported expectations. The report highlights investor scrutiny of AI financing.</p></article>
+      </div>
       <p class="thesis">The equipment outlook favors companies that earn revenue from more process steps and tighter yield tolerances. Softer commodity-memory spot prices lower confidence in extrapolating current memory profits. <a href="https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports">SEMI equipment forecast</a> · <a href="https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/">TrendForce spot update</a> · <a href="https://www.investing.com/news/stock-market-news/dutch-trade-minister-travels-to-us-to-lobby-against-match-bill-targeting-asml-5070807">Reuters on the proposed MATCH Act</a></p>
     </section>
 
-    <section id="chain">
-      <div class="section-head"><div><h2>AI Data Center Supply Chain Through 2028</h2><p>The industry forecast favors equipment and test demand. The stock screen emphasizes companies with verified earnings and cash generation.</p></div><div class="stamp">Reviewed 2026-12-10</div></div>
-      <div class="table-wrap"><table><thead><tr><th scope="col">Layer</th><th scope="col">Constraint</th><th scope="col">What the evidence shows</th><th scope="col">U.S.-listed exposure</th></tr></thead><tbody>
-<tr><td>Compute and foundry</td><td>Leading-edge wafer capacity and export permissions</td><td>TSMC’s November sales rose 63.5% year over year. NVIDIA filed its 10-Q with unresolved control weaknesses and contingent AI infrastructure guarantees.</td><td>TSM, NVDA</td></tr>
-<tr><td>Wafer-fab equipment</td><td>Tool output, cleanroom readiness and process complexity</td><td>SEMI sees $156.7B in 2026 WFE. Lam adds etch and deposition exposure, KLA adds inspection and metrology, and ASML supplies lithography.</td><td>LRCX, KLAC, ASML, AMAT</td></tr>
-<tr><td>Memory</td><td>HBM qualification, advanced DRAM yields and commodity inventory</td><td>HBM allocation can stay tight while specific DDR4 and TLC NAND spot quotes fall.</td><td>MU</td></tr>
-<tr><td>Networking and optics</td><td>Customer qualification and serviceability at scale</td><td>Broadcom raised its FY27 AI semiconductor sales outlook to $125B. Custom chips and faster interconnect can grow together as customers bring funded capacity online.</td><td>AVGO, MRVL, CRDO</td></tr>
-<tr><td>Power and cooling</td><td>Powered sites, grid capacity and rack thermal qualification</td><td>These constraints determine when chip shipments deliver useful compute and customer cash flow.</td><td>VICR remains speculative</td></tr>
-</tbody></table></div>
+    <section id="chain" class="page shell report" data-label="AI data center supply chain">
+      <header class="page-head">
+        <div class="edition"><span><i></i>Outlook through 2028</span><time datetime="2026-12-10">Reviewed 2026-12-10</time></div>
+        <h2>AI data center supply chain</h2>
+        <p>The industry forecast favors equipment and test demand. The stock screen emphasizes companies with verified earnings and cash generation.</p>
+      </header>
+      <div class="table-wrap"><table><thead>
+      <tr><th scope="col">Layer</th><th scope="col">Constraint</th><th scope="col">What the evidence shows</th><th scope="col">U.S.-listed exposure</th></tr></thead><tbody>
+      <tr><td data-label="Layer">Compute and foundry</td><td data-label="Constraint">Leading-edge wafer capacity and export permissions</td><td data-label="What the evidence shows">TSMC’s November sales rose 63.5% year over year. NVIDIA filed its 10-Q with unresolved control weaknesses and contingent AI infrastructure guarantees.</td><td data-label="U.S.-listed exposure">TSM, NVDA</td></tr>
+      <tr><td data-label="Layer">Wafer-fab equipment</td><td data-label="Constraint">Tool output, cleanroom readiness and process complexity</td><td data-label="What the evidence shows">SEMI sees $156.7B in 2026 WFE. Lam adds etch and deposition exposure, KLA adds inspection and metrology, and ASML supplies lithography.</td><td data-label="U.S.-listed exposure">LRCX, KLAC, ASML, AMAT</td></tr>
+      <tr><td data-label="Layer">Memory</td><td data-label="Constraint">HBM qualification, advanced DRAM yields and commodity inventory</td><td data-label="What the evidence shows">HBM allocation can stay tight while specific DDR4 and TLC NAND spot quotes fall.</td><td data-label="U.S.-listed exposure">MU</td></tr>
+      <tr><td data-label="Layer">Networking and optics</td><td data-label="Constraint">Customer qualification and serviceability at scale</td><td data-label="What the evidence shows">Broadcom raised its FY27 AI semiconductor sales outlook to $125B. Custom chips and faster interconnect can grow together as customers bring funded capacity online.</td><td data-label="U.S.-listed exposure">AVGO, MRVL, CRDO</td></tr>
+      <tr><td data-label="Layer">Power and cooling</td><td data-label="Constraint">Powered sites, grid capacity and rack thermal qualification</td><td data-label="What the evidence shows">These constraints determine when chip shipments deliver useful compute and customer cash flow.</td><td data-label="U.S.-listed exposure">VICR remains speculative</td></tr>
+      </tbody>
+      </table></div>
       <p class="thesis"><a href="https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports">SEMI forecast</a> · <a href="https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/">TrendForce spot prices</a> · <a href="https://www.investing.com/news/stock-market-news/dutch-trade-minister-travels-to-us-to-lobby-against-match-bill-targeting-asml-5070807">Reuters on export policy</a></p>
     </section>
 
-    <section id="longterm">
-      <div class="section-head"><div><h2>Long-Term 10x Candidate Screen</h2><p>The November 23 ten-year research snapshot covers speculative candidates PDFS, AEHR and VICR. November results improve some earnings evidence, but cash quality, market expansion and dilution remain decisive.</p></div><div class="stamp">Reviewed 2026-11-23</div></div>
-      <p class="thesis"><strong>Selection standard:</strong> defensible technology, an expanding serviceable market, repeat commercial adoption and durable per-share cash generation. Tenfold price appreciation over ten years requires about 25.9% annual compounding. No second stock score or guaranteed outcome is used.</p><h3>Technology Paths With Expanding Opportunity</h3><div class="table-wrap"><table><thead><tr><th scope="col">Technology</th><th scope="col">2026-2028 Adoption</th><th scope="col">Long-Term Opportunity / Evidence</th><th scope="col">Exposure</th></tr></thead><tbody><tr><td>Manufacturing intelligence</td><td>2026-2028: chiplets, hybrid packaging and more process data increase yield/debug complexity.</td><td>2029-2036: opportunity for cross-fab analytics and closed-loop workflows; software adoption must create measurable customer savings. Paid software adoption, retention, mix and cash per share, not AI feature announcements.</td><td><a href="https://www.pdf.com/resources/introducing-exensio-aurora-pdf-solutions-unveils-highly-scalable-architecture-for-exensio-analytics/">PDFS</a></td></tr><tr><td>Reliability and known-good devices</td><td>2026-2028: high-power AI processors and optical devices require reliable qualification; AI and photonics can diversify test demand.</td><td>2029-2036: more device generations and consumables could compound, but alternative test methods can lower intensity. Multiple production customers, accepted shipments and recurring consumables; no assumed monopoly.</td><td><a href="https://www.aehr.com/2026/10/aehr-receives-follow-on-sonoma-production-orders-for-lead-hyperscale-customer-s-next-generation-ai-processor/">AEHR, FORM</a></td></tr><tr><td>Rack fabrics and optical reach</td><td>2026-2028: PCIe fabrics, open interconnect roadmaps, 1.6T links and memory tiers increase connectivity content.</td><td>2029-2036: optical I/O and fabric disaggregation may expand the market; system-level efficiency can reduce some component demand. Qualification yield, architecture share and customer economics; no double-counting components inside modules.</td><td><a href="https://asteralabs.gcs-web.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale">ALAB, CRDO, POET</a></td></tr><tr><td>Power delivery density</td><td>2026-2028: 800V roadmaps and higher-current processors change conversion and distribution requirements.</td><td>2029-2036: efficient conversion and near-chip delivery may gain value, but standards create opportunities for competing vendors. Vendor-specific design wins, recurring license economics and return on manufacturing investment.</td><td><a href="https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/">VICR</a></td></tr></tbody></table></div><h3 style="margin-top:24px;">Selected Research Candidates</h3><div class="cards-3"><article class="card pad accent-blue"><div class="ticker-row"><span class="ticker">PDFS</span><span class="tag watch">Platform</span></div><p class="kicker">PDF Solutions | <a href="https://stockanalysis.com/stocks/pdfs/history/">$30.44</a> Nov. 20 close</p><p class="thesis"><strong>Why investigate:</strong> Chiplets, 3D integration and hybrid packaging increase cross-fab data complexity. Exensio Aurora could make yield analytics, equipment connectivity and workflow automation more valuable.</p><p class="thesis"><strong>Reported evidence:</strong> November 5 Q3 release: revenue $68.3M, +20% YoY; GAAP net income $6.841M and EPS $0.16. Backlog fell to $247.2M from $270.7M. The <a href="https://www.sec.gov/Archives/edgar/data/1120914/000143774926035296/pdfs20260930_10q.htm">November 5 Form 10-Q</a> showed nine-month operating cash flow of $31.8M versus $6.7M a year earlier.</p><p class="thesis"><strong>Price discipline:</strong> At $30.44, annualizing Q3 GAAP EPS $0.16 produces about 47.6x, not a consensus forward multiple. Backlog contraction and uncertain recurring-software economics prevent a fresh buy.</p><p class="thesis"><strong>What can break:</strong> Customer in-house tools or larger software competitors win; platform growth stalls; hardware mix, integration costs or dilution prevent a 20% net margin.</p><p><a href="https://www.pdf.com/resources/pdf-solutions-reports-third-quarter-2026-financial-results/">Latest earnings release</a> | <a href="https://www.pdf.com/resources/introducing-exensio-aurora-pdf-solutions-unveils-highly-scalable-architecture-for-exensio-analytics/">Aurora announcement</a></p></article><article class="card pad accent-teal"><div class="ticker-row"><span class="ticker">AEHR</span><span class="tag watch">Adoption</span></div><p class="kicker">Aehr Test Systems | <a href="https://stockanalysis.com/stocks/aehr/history/">$39.84</a> Nov. 20 close</p><p class="thesis"><strong>Why investigate:</strong> Higher-power AI packages and photonic devices increase the cost of latent failures. Wafer/package-level burn-in and device-specific consumables could capture more test content.</p><p class="thesis"><strong>Reported evidence:</strong> November 2 FY27 Q1 release: revenue $33.007M, +200% YoY; GAAP net income $7.181M and EPS $0.21. The <a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm">November 6 Form 10-Q</a> confirmed negative operating cash flow of $3.1M, with higher receivables and prepayments contributing. FY27 ~$150M revenue and at least 20% non-GAAP net margin are management guidance, not realized GAAP results.</p><p class="thesis"><strong>Price discipline:</strong> At $39.84, Q1 EPS annualization gives about 47.4x. Positive profit with negative operating cash flow, concentrated orders and dilution need scrutiny. Orders and pilot systems do not guarantee accepted volume shipments.</p><p class="thesis"><strong>What can break:</strong> Benchmark wins do not convert, major customers delay capex, burn-in methods change, or concentration and dilution overwhelm revenue growth.</p><p><a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426009385/aehr_ex991.htm">Latest earnings release</a> | <a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm">Prior FY26 10-K</a></p></article><article class="card pad accent-amber"><div class="ticker-row"><span class="ticker">VICR</span><span class="tag watch">Power IP</span></div><p class="kicker">Vicor | <a href="https://stockanalysis.com/stocks/vicr/history/">$125.09</a> Nov. 20 close</p><p class="thesis"><strong>Why investigate:</strong> Denser accelerators need efficient high-current delivery close to the processor. Vertical power delivery and compact modules could gain content as rack power distribution evolves.</p><p class="thesis"><strong>Reported evidence:</strong> Q3 revenue $197.114M comprises $130.501M product revenue and $66.613M royalties; attributable GAAP profit $63.321M. The October 26 10-Q is available through the issuer.</p><p class="thesis"><strong>Price discipline:</strong> At $125.09, annualizing Q3 EPS $1.33 gives about 23.5x. Royalties were $66.613M of $197.114M revenue; licensing timing makes that a poor proxy for normalized recurring earnings.</p><p class="thesis"><strong>What can break:</strong> TI or other architectures win, patent/licensing economics disappoint, customers redesign power delivery, or manufacturing expansion consumes returns.</p><p><a href="https://vicorcorporation.gcs-web.com/node/17966/html">Q3 10-Q / issuer copy</a> | <a href="https://vicorcorporation.gcs-web.com/node/17956">Q3 release</a></p></article></div><h3 style="margin-top:24px;">Evidence Required Before Promotion</h3><div class="table-wrap"><table><thead><tr><th scope="col">Candidate</th><th scope="col">Next Check</th><th scope="col">Durable Proof</th><th scope="col">Invalidation</th></tr></thead><tbody><tr><td>PDFS</td><td>Rebuild backlog and disclose paid Aurora adoption with recurring software growth</td><td>Validate cash generation per diluted share and integration costs in the next periodic filing; Avoid reliance on hardware-led revenue or multiple expansion alone</td><td>Customer in-house tools or larger software competitors win; platform growth stalls; hardware mix, integration costs or dilution prevent a 20% net margin.</td></tr><tr><td>AEHR</td><td>Convert $100.9M quarter-end backlog into accepted shipments and collected cash</td><td>Demonstrate multiple production customers rather than a single major ramp; Turn operating cash flow positive while expanding consumables and controlling dilution</td><td>Benchmark wins do not convert, major customers delay capex, burn-in methods change, or concentration and dilution overwhelm revenue growth.</td></tr><tr><td>VICR</td><td>Separate recurring royalties from new-agreement effects and validate cash collection</td><td>Turn VPD customer interest into disclosed production revenue; Prove capacity-expansion economics, sustainable margins and competitive wins</td><td>TI or other architectures win, patent/licensing economics disappoint, customers redesign power delivery, or manufacturing expansion consumes returns.</td></tr></tbody></table></div><p class="thesis">Orders, a prototype, a new license or a large addressable market do not by themselves establish repeat cash earnings. The PDF Solutions and Aehr Test Systems 10-Qs have been reviewed. VICR's reported royalties must be normalized before estimating durable profit. Potential losses include permanent capital impairment.</p>
+    <section id="longterm" class="page shell report" data-label="Long-term 10x research">
+      <header class="page-head">
+        <div class="edition"><span><i></i>Ten-year outlook</span><time datetime="2026-11-23">Reviewed 2026-11-23</time></div>
+        <h2>Long-term 10x research</h2>
+        <p>The November 23 ten-year research snapshot covers speculative candidates PDFS, AEHR and VICR. November results improve some earnings evidence, but cash quality, market expansion and dilution remain decisive.</p>
+      </header>
+      <p class="thesis"><strong>Selection standard:</strong> defensible technology, an expanding serviceable market, repeat commercial adoption and durable per-share cash generation. Tenfold price appreciation over ten years requires about 25.9% annual compounding. No second stock score or guaranteed outcome is used.</p>
+      <div class="jump" role="navigation" aria-label="Report sections"><a href="#trends">Trends</a><a href="#candidates">Candidates</a><a href="#evidence">Evidence</a></div>
+      <h3 id="trends">Technology trends</h3>
+      <div class="table-wrap"><table><thead>
+      <tr><th scope="col">Technology</th><th scope="col">2026-2028 Adoption</th><th scope="col">Long-Term Opportunity / Evidence</th><th scope="col">Exposure</th></tr></thead><tbody>
+      <tr><td data-label="Technology">Manufacturing intelligence</td><td data-label="2026-2028 Adoption">2026-2028: chiplets, hybrid packaging and more process data increase yield/debug complexity.</td><td data-label="Long-Term Opportunity / Evidence">2029-2036: opportunity for cross-fab analytics and closed-loop workflows; software adoption must create measurable customer savings. Paid software adoption, retention, mix and cash per share, not AI feature announcements.</td><td data-label="Exposure"><a href="https://www.pdf.com/resources/introducing-exensio-aurora-pdf-solutions-unveils-highly-scalable-architecture-for-exensio-analytics/">PDFS</a></td></tr>
+      <tr><td data-label="Technology">Reliability and known-good devices</td><td data-label="2026-2028 Adoption">2026-2028: high-power AI processors and optical devices require reliable qualification; AI and photonics can diversify test demand.</td><td data-label="Long-Term Opportunity / Evidence">2029-2036: more device generations and consumables could compound, but alternative test methods can lower intensity. Multiple production customers, accepted shipments and recurring consumables; no assumed monopoly.</td><td data-label="Exposure"><a href="https://www.aehr.com/2026/10/aehr-receives-follow-on-sonoma-production-orders-for-lead-hyperscale-customer-s-next-generation-ai-processor/">AEHR, FORM</a></td></tr>
+      <tr><td data-label="Technology">Rack fabrics and optical reach</td><td data-label="2026-2028 Adoption">2026-2028: PCIe fabrics, open interconnect roadmaps, 1.6T links and memory tiers increase connectivity content.</td><td data-label="Long-Term Opportunity / Evidence">2029-2036: optical I/O and fabric disaggregation may expand the market; system-level efficiency can reduce some component demand. Qualification yield, architecture share and customer economics; no double-counting components inside modules.</td><td data-label="Exposure"><a href="https://asteralabs.gcs-web.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale">ALAB, CRDO, POET</a></td></tr>
+      <tr><td data-label="Technology">Power delivery density</td><td data-label="2026-2028 Adoption">2026-2028: 800V roadmaps and higher-current processors change conversion and distribution requirements.</td><td data-label="Long-Term Opportunity / Evidence">2029-2036: efficient conversion and near-chip delivery may gain value, but standards create opportunities for competing vendors. Vendor-specific design wins, recurring license economics and return on manufacturing investment.</td><td data-label="Exposure"><a href="https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/">VICR</a></td></tr>
+      </tbody>
+      </table></div>
+      <h3 id="candidates">Research candidates</h3>
+      <div class="cards-3">
+      <article class="card"><div class="ticker-row"><span class="ticker">PDFS</span><span class="tag watch">Platform</span></div><p class="kicker">PDF Solutions | <a href="https://stockanalysis.com/stocks/pdfs/history/">$30.44</a> Nov. 20 close</p>
+      <p class="thesis"><strong>Why investigate:</strong> Chiplets, 3D integration and hybrid packaging increase cross-fab data complexity. Exensio Aurora could make yield analytics, equipment connectivity and workflow automation more valuable.</p>
+      <p class="thesis"><strong>Reported evidence:</strong> November 5 Q3 release: revenue $68.3M, +20% YoY; GAAP net income $6.841M and EPS $0.16. Backlog fell to $247.2M from $270.7M. The <a href="https://www.sec.gov/Archives/edgar/data/1120914/000143774926035296/pdfs20260930_10q.htm">November 5 Form 10-Q</a> showed nine-month operating cash flow of $31.8M versus $6.7M a year earlier.</p>
+      <p class="thesis"><strong>Price discipline:</strong> At $30.44, annualizing Q3 GAAP EPS $0.16 produces about 47.6x, not a consensus forward multiple. Backlog contraction and uncertain recurring-software economics prevent a fresh buy.</p>
+      <p class="thesis"><strong>What can break:</strong> Customer in-house tools or larger software competitors win; platform growth stalls; hardware mix, integration costs or dilution prevent a 20% net margin.</p><p><a href="https://www.pdf.com/resources/pdf-solutions-reports-third-quarter-2026-financial-results/">Latest earnings release</a> | <a href="https://www.pdf.com/resources/introducing-exensio-aurora-pdf-solutions-unveils-highly-scalable-architecture-for-exensio-analytics/">Aurora announcement</a></p></article>
+      <article class="card"><div class="ticker-row"><span class="ticker">AEHR</span><span class="tag watch">Adoption</span></div><p class="kicker">Aehr Test Systems | <a href="https://stockanalysis.com/stocks/aehr/history/">$39.84</a> Nov. 20 close</p>
+      <p class="thesis"><strong>Why investigate:</strong> Higher-power AI packages and photonic devices increase the cost of latent failures. Wafer/package-level burn-in and device-specific consumables could capture more test content.</p>
+      <p class="thesis"><strong>Reported evidence:</strong> November 2 FY27 Q1 release: revenue $33.007M, +200% YoY; GAAP net income $7.181M and EPS $0.21. The <a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm">November 6 Form 10-Q</a> confirmed negative operating cash flow of $3.1M, with higher receivables and prepayments contributing. FY27 ~$150M revenue and at least 20% non-GAAP net margin are management guidance, not realized GAAP results.</p>
+      <p class="thesis"><strong>Price discipline:</strong> At $39.84, Q1 EPS annualization gives about 47.4x. Positive profit with negative operating cash flow, concentrated orders and dilution need scrutiny. Orders and pilot systems do not guarantee accepted volume shipments.</p>
+      <p class="thesis"><strong>What can break:</strong> Benchmark wins do not convert, major customers delay capex, burn-in methods change, or concentration and dilution overwhelm revenue growth.</p><p><a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426009385/aehr_ex991.htm">Latest earnings release</a> | <a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm">Prior FY26 10-K</a></p></article>
+      <article class="card"><div class="ticker-row"><span class="ticker">VICR</span><span class="tag watch">Power IP</span></div><p class="kicker">Vicor | <a href="https://stockanalysis.com/stocks/vicr/history/">$125.09</a> Nov. 20 close</p>
+      <p class="thesis"><strong>Why investigate:</strong> Denser accelerators need efficient high-current delivery close to the processor. Vertical power delivery and compact modules could gain content as rack power distribution evolves.</p>
+      <p class="thesis"><strong>Reported evidence:</strong> Q3 revenue $197.114M comprises $130.501M product revenue and $66.613M royalties; attributable GAAP profit $63.321M. The October 26 10-Q is available through the issuer.</p>
+      <p class="thesis"><strong>Price discipline:</strong> At $125.09, annualizing Q3 EPS $1.33 gives about 23.5x. Royalties were $66.613M of $197.114M revenue; licensing timing makes that a poor proxy for normalized recurring earnings.</p>
+      <p class="thesis"><strong>What can break:</strong> TI or other architectures win, patent/licensing economics disappoint, customers redesign power delivery, or manufacturing expansion consumes returns.</p><p><a href="https://vicorcorporation.gcs-web.com/node/17966/html">Q3 10-Q / issuer copy</a> | <a href="https://vicorcorporation.gcs-web.com/node/17956">Q3 release</a></p></article></div>
+      <h3 id="evidence">What to watch next</h3>
+      <div class="table-wrap"><table><thead>
+      <tr><th scope="col">Candidate</th><th scope="col">Next Check</th><th scope="col">Durable Proof</th><th scope="col">Invalidation</th></tr></thead><tbody>
+      <tr><td data-label="Candidate">PDFS</td><td data-label="Next Check">Rebuild backlog and disclose paid Aurora adoption with recurring software growth</td><td data-label="Durable Proof">Validate cash generation per diluted share and integration costs in the next periodic filing; Avoid reliance on hardware-led revenue or multiple expansion alone</td><td data-label="Invalidation">Customer in-house tools or larger software competitors win; platform growth stalls; hardware mix, integration costs or dilution prevent a 20% net margin.</td></tr>
+      <tr><td data-label="Candidate">AEHR</td><td data-label="Next Check">Convert $100.9M quarter-end backlog into accepted shipments and collected cash</td><td data-label="Durable Proof">Demonstrate multiple production customers rather than a single major ramp; Turn operating cash flow positive while expanding consumables and controlling dilution</td><td data-label="Invalidation">Benchmark wins do not convert, major customers delay capex, burn-in methods change, or concentration and dilution overwhelm revenue growth.</td></tr>
+      <tr><td data-label="Candidate">VICR</td><td data-label="Next Check">Separate recurring royalties from new-agreement effects and validate cash collection</td><td data-label="Durable Proof">Turn VPD customer interest into disclosed production revenue; Prove capacity-expansion economics, sustainable margins and competitive wins</td><td data-label="Invalidation">TI or other architectures win, patent/licensing economics disappoint, customers redesign power delivery, or manufacturing expansion consumes returns.</td></tr>
+      </tbody>
+      </table></div>
+      <p class="thesis">Orders, a prototype, a new license or a large addressable market do not by themselves establish repeat cash earnings. The PDF Solutions and Aehr Test Systems 10-Qs have been reviewed. VICR's reported royalties must be normalized before estimating durable profit. Potential losses include permanent capital impairment.</p>
     </section>
 
-    <section id="today">
-      <div class="section-head"><div><h2>Short-Term Buy and Caution Screen</h2><p>TSMC, Lam Research and KLA lead the December 10 screen. No fresh entries qualified.</p></div><div class="stamp">Reviewed 2026-12-10</div></div>
-      <div class="cards-3" style="margin-bottom:14px;"><article class="card pad accent-red"><p class="kicker">Best Buy Today</p><div class="metric-big">0 Stocks</div><p class="metric-caption">One of three SOX stabilization sessions is complete.</p></article><article class="card pad accent-blue"><p class="kicker">Research Priorities</p><div class="metric-big">TSM · LRCX · KLAC</div><p class="metric-caption">TSMC moves to the top on November sales. Lam and KLA retain strong equipment exposure.</p></article><article class="card pad accent-amber"><p class="kicker">Market Risk</p><div class="metric-big">84 / 100</div><p class="metric-caption">Subjective estimate of sector selling and event risk.</p></article></div>
-      <h3>Highest-Ranked Semiconductor Stocks</h3>
-      <div class="table-wrap"><table><thead><tr><th scope="col">Candidate and December 9 close</th><th scope="col">Investment case and filings</th><th scope="col">Valuation and risks</th><th scope="col">What would support an entry</th></tr></thead><tbody>
-<tr><td><strong>TSM</strong> Taiwan Semiconductor<br><a href="https://stockanalysis.com/stocks/tsm/history/">$341.43</a> · 87/100</td><td>November sales reached NT$561.91B, up 63.5% year over year and down 4.3% from October. Q3 revenue rose 41.2% in USD, with N2 at 8% of wafer revenue.<br><a href="https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf">November sales</a> · <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm">Q3 financials via 6-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm">2025 20-F</a></td><td>18.6× latest-quarter earnings annualized.<br>Taiwan concentration, export compliance and the cost of expanding capacity abroad.</td><td>Watch December sales and the $52.3B–$54.3B Q4 revenue guide. Require further SOX stabilization.</td></tr>
-<tr><td><strong>LRCX</strong> Lam Research<br><a href="https://stockanalysis.com/stocks/lrcx/history/">$191.72</a> · 86/100</td><td>Etch and deposition benefit from more process steps in advanced logic and memory. Revenue rose 54% to $8.22B, and operating cash flow less capex and intangibles was $3.24B.<br><a href="https://investor.lamresearch.com/content/dam/investor/image/LRCX_Exhibit_99.1_Q1_2027.pdf">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm">FY27 Q1 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm">FY26 10-K</a></td><td>21.9× latest-quarter earnings annualized.<br>China was 35% of quarterly revenue. NAND fab spending and delivery timing are the main earnings risks.</td><td>Wait for a sector base and confirm that December-quarter shipments support management’s $8.60B revenue midpoint.</td></tr>
-<tr><td><strong>KLAC</strong> KLA<br><a href="https://stockanalysis.com/stocks/klac/history/">$143.60</a> · 83/100</td><td>Inspection and metrology become more important as yield gets harder to achieve. Q1 revenue rose 29% to $4.14B, and company-defined free cash flow was $1.34B.<br><a href="https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm">FY27 Q1 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm">FY26 10-K</a></td><td>30.4× latest-quarter earnings annualized.<br>China accounted for 34.5% of quarterly revenue. Valuation is higher than Lam’s on the same recent-quarter EPS basis.</td><td>Require a sector base and evidence that the $4.70B next-quarter revenue midpoint remains attainable.</td></tr>
-</tbody></table></div>
-      <p class="thesis"><strong>Entry rule.</strong> Require three completed U.S. sessions without a new SOX closing low, followed by an orderly hold and a valuation and fundamentals recheck. December 9 was session one. Upcoming checks include U.S. CPI on December 10 and Micron earnings on December 17, U.S. dates. <a href="https://fred.stlouisfed.org/data/NASDAQSOX">SOX</a> · <a href="https://www.bls.gov/schedule/2026/">BLS release calendar</a> · <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx">Micron</a></p>
-      <h3 style="margin-top:24px;">Keep Caution Today</h3>
-      <div class="table-wrap"><table><thead><tr><th scope="col">Ticker</th><th scope="col">Earnings and filings</th><th scope="col">Risk and next check</th></tr></thead><tbody>
-<tr><td><strong>ASML</strong> · 82/100</td><td>Q3 sales reached €11.66B at a 57.5% gross margin. The company expects planned 2027–28 supply to fall short of demand.<br><a href="https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm">Q3 6-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm">2025 20-F</a></td><td>The proposed MATCH Act adds China sales and servicing risk. Tool shipments and customer fab readiness affect timing. Reassess as the legislation develops and check bookings, shipment timing and customer capex.</td></tr>
-<tr><td><strong>AVGO</strong> · 82/100</td><td>Broadcom’s Q4 revenue rose 97% to $35.44B and AI semiconductor sales rose 245% to $22.3B. Q4 GAAP EPS was $3.22, adjusted EPS was $3.91 and free cash flow was $13.3B. The pre-release close was 24.6× annualized Q4 GAAP EPS.<br><a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm">Form 8-K and earnings exhibit</a> · <a href="https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/">Earnings call</a> · <a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm">August 10-Q</a></td><td>Quarterly free cash flow slipped from $13.7B to $13.3B despite higher sales. The FY26 Form 10-K had yet to be verified. Watch customer funding, residual-value exposure and cash conversion.</td></tr>
-<tr><td><strong>ADI</strong> · 80/100</td><td>FY2026 sales reached $15.2B, up 38%, with $5.5B of company-defined free cash flow. Data center and industrial led Q4 growth.<br><a href="https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm">FY26 10-K</a></td><td>A diversified analog franchise offers less direct leading-edge fab exposure. A high multiple requires sustained growth. Recheck the mix of industrial, data-center and communications growth against the Q1 revenue guide.</td></tr>
-<tr><td><strong>AMAT</strong> · 79/100</td><td>Q4 sales rose 53% to $10.41B and reported free cash flow reached $2.6B. The price implies 25.8× FY26 reported EPS.<br><a href="https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm">July 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm">November 8-K</a></td><td>China licensing and fab timing add risk. The latest annual results came from an earnings release and 8-K. July 26 is the latest independently verified 10-Q. Review the FY2026 10-K when available and recheck geographic exposure and annual cash conversion.</td></tr>
-<tr><td><strong>MU</strong> · 77/100</td><td>The FY26 10-K reported $74.33 in diluted EPS. The close implies 9.9× reported annual earnings and 19.9× if annual EPS halves.<br><a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm">FY26 10-K</a> · <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx">Next earnings</a></td><td>Micron rallied 11.11%, but earnings remain exposed to peak margins and falling commodity spot prices. FY2027 Q1 results are due December 17.</td></tr>
-<tr><td><strong>MRVL</strong> · 73/100</td><td>Q3 revenue rose 52% to $3.16B and operating cash flow reached $775.5M. Data center revenue rose 75%.<br><a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm">Earnings</a> · <a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm">Current 10-Q</a></td><td>The pending Lumentum deal brings dilution and execution risk. Customer spending is concentrated. Check organic interconnect revenue and diluted cash flow separately from proposed merger economics.</td></tr>
-<tr><td><strong>CRDO</strong> · 72/100</td><td>Q2 revenue rose 102% to $540.2M as high-speed connectivity scaled.<br><a href="https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx">Earnings</a> · <a href="https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm">Current 10-Q</a></td><td>One end customer accounted for 51% of revenue in the latest 10-Q. Price momentum weakened after results. Check customer diversification, stock compensation and cash generation as optical products move into volume.</td></tr>
-<tr><td><strong>NVDA</strong> · 70/100</td><td>The December 9 Form 10-Q confirmed $115.8B in Q3 revenue and $2.70 GAAP EPS. Note 12 discloses $118B of maximum gross guarantee exposure, including $105B tied to SB Energy.<br><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Current 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm">SEC filing detail</a></td><td>NVIDIA reported ineffective disclosure controls and material weaknesses. It said the weaknesses caused no misstatement in the current quarter or previously issued financial statements. Prior conclusions on control effectiveness can no longer be relied on. Require evidence that the new controls work and track guarantee exposure.</td></tr>
-</tbody></table></div>
-      <h3 style="margin-top:24px;">Conviction Scores</h3>
-      <div class="table-wrap"><table><thead><tr><th scope="col">Ticker</th><th scope="col">Fundamentals /24</th><th scope="col">Expectations /16</th><th scope="col">Moat /18</th><th scope="col">Value /18</th><th scope="col">Risk /16</th><th scope="col">Evidence /8</th><th scope="col">Total</th></tr></thead><tbody>
-<tr><td><strong>TSM</strong></td><td>23</td><td>15</td><td>18</td><td>15</td><td>8</td><td>8</td><td><strong>87</strong></td></tr>
-<tr><td><strong>LRCX</strong></td><td>23</td><td>14</td><td>17</td><td>15</td><td>9</td><td>8</td><td><strong>86</strong></td></tr>
-<tr><td><strong>KLAC</strong></td><td>22</td><td>14</td><td>17</td><td>13</td><td>9</td><td>8</td><td><strong>83</strong></td></tr>
-<tr><td><strong>ASML</strong></td><td>23</td><td>13</td><td>18</td><td>12</td><td>8</td><td>8</td><td><strong>82</strong></td></tr>
-<tr><td><strong>AVGO</strong></td><td>24</td><td>15</td><td>17</td><td>13</td><td>6</td><td>7</td><td><strong>82</strong></td></tr>
-<tr><td><strong>ADI</strong></td><td>22</td><td>12</td><td>15</td><td>10</td><td>13</td><td>8</td><td><strong>80</strong></td></tr>
-<tr><td><strong>AMAT</strong></td><td>22</td><td>13</td><td>17</td><td>13</td><td>9</td><td>5</td><td><strong>79</strong></td></tr>
-<tr><td><strong>MU</strong></td><td>21</td><td>10</td><td>17</td><td>14</td><td>7</td><td>8</td><td><strong>77</strong></td></tr>
-<tr><td><strong>MRVL</strong></td><td>20</td><td>12</td><td>16</td><td>11</td><td>6</td><td>8</td><td><strong>73</strong></td></tr>
-<tr><td><strong>CRDO</strong></td><td>20</td><td>11</td><td>16</td><td>11</td><td>6</td><td>8</td><td><strong>72</strong></td></tr>
-<tr><td><strong>NVDA</strong></td><td>22</td><td>9</td><td>18</td><td>13</td><td>3</td><td>5</td><td><strong>70</strong></td></tr>
-</tbody></table></div>
-      <p class="thesis">A score of 82 is the minimum for consideration. Entry also requires current filings, no unresolved material accounting or liquidity issue, and sector stabilization. Annualized earnings are four times the latest reported quarter. The multiples are sensitive to measurement period, currency and cycle stage. <a href="market_feed.json">Download the research data</a>.</p>
-    </section>
-
-    <section>
-      <div class="disclaimer">
-        <strong>Educational information only. Not financial advice.</strong>
+  </main>
+  <footer class="shell footer">
+    <div class="credits">
+      <a href="#top" class="brand"><img src="assets/silicon.svg" width="24" height="24" alt="">SiliconScope</a>
+      <span>December 10, 2026 · Shanghai &nbsp; / &nbsp; U.S. close December 9</span>
+      <a href="market_feed.json" download><svg class="icon" aria-hidden="true"><use href="#i-Download"></use></svg> Research data</a>
+    </div>
+    <div class="disclaimer">
+<strong>Educational information only. Not financial advice.</strong>
         The dashboard is a research artifact based on public sources and SEC filings available during this run. Scores are ordinal research judgments, not calibrated probabilities, price targets, or backtested alpha. Point-in-time consensus history, transaction costs, walk-forward validation, and similar-event samples are required before treating the framework as a quantitative trading strategy. It does not consider personal risk tolerance, tax status, liquidity needs, or portfolio concentration. Verify all data before trading.
       </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    Research snapshot dated December 10, 2026 in Asia/Shanghai. U.S. stock prices use the December 9 close.
   </footer>
+  <dialog id="search-dialog" aria-label="Search the report">
+    <div class="search-bar"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><input type="search" id="query" aria-label="Search" placeholder="Search stocks and research" autocomplete="off" autofocus>
+      <button class="icon-button close" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+    </div>
+    <div class="results"></div>
+  </dialog>
+  <dialog id="index-dialog" aria-labelledby="index-heading">
+    <div class="block-head"><h2 id="index-heading"></h2><button class="icon-button close" aria-label="Close market chart"><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button></div>
+    <div class="index-stats"></div>
+    <div class="chart"></div>
+    <details><summary>Daily closes</summary><table><thead><tr><th>Date</th><th>Close</th></tr></thead><tbody></tbody></table></details>
+    <a class="see-more" target="_blank" rel="noopener">Source history <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></a>
+  </dialog>
 </body>
 </html>

@@ -1,0 +1,14 @@
+# Asset notes
+
+- The layered orange mark is original SVG artwork in `silicon.svg`.
+- [Inter](https://fontsource.org/fonts/inter) uses the [SIL Open Font License](inter-license.txt). The site uses the Latin variable subset.
+- The interface icons are embedded in `index.html` from [Lucide](https://lucide.dev/), version 1.8.0. See the [license](lucide-license.txt).
+- The company marks are 128px WebP files from CompaniesMarketCap for [AVGO](https://companiesmarketcap.com/img/company-logos/128/AVGO.webp), [NVDA](https://companiesmarketcap.com/img/company-logos/128/NVDA.webp), [TSM](https://companiesmarketcap.com/img/company-logos/128/TSM.webp), [LRCX](https://companiesmarketcap.com/img/company-logos/128/LRCX.webp), [KLAC](https://companiesmarketcap.com/img/company-logos/128/KLAC.webp). Trademarks belong to their respective owners.
+
+## Cover image
+
+`processor.webp` was produced using the built-in image generation tool, then encoded to WebP. The layout uses CSS to position the image and keep the text legible.
+
+### Generation prompt
+
+Create an ultra-wide, cinematic website hero background image for an elite semiconductor investment research publication. No typography at all. Landscape 2.6:1 composition, wide and low. Show an exquisite, photorealistic close-up 3D product render of a single powerful layered AI microprocessor package seen from an oblique 3/4 isometric viewpoint on a deep graphite-black motherboard. The main microchip is offset RIGHT, centered at 68% across, completely visible, a bold, chunky, wide square chip, with corners towards camera. Show three slim precisely aligned layers suspended a short distance apart like an exploded technical view, black satin metallic wafers, gorgeous complex multichip silicon die pattern on top with fine copper geometric blocks and lithography etched across the die, chamfered silver edges, thousands of tiny golden contact pins, intensely luminous hot amber-orange light coming from within the narrow gaps. No text or letters on the chip. Refined light along a few microscopic printed circuit traces branching outward in sharp paths at 45 and 90 degrees over the dark motherboard to the edges of the image, mostly on the right. Some near and far traces softly go out of focus. Luxurious industrial macro product photography, extremely high contrast, restrained and believable, rich warm copper highlights and a cool silver rim light, sharp focus on the chip, dark inky blacks, charcoal grey tonal shadows. Entire leftmost 35 percent is very dark near-black negative space, smooth falloff to black for later placement of HTML, nothing bright there. Allow some dark breathing room above and below chip and to right. Chip should span about 44% of image width and 70% of height. Precise, premium, clean. No typography, lettering, stock charts, text, logos, illustrations, overlays, symbols, HUD or people, no branding, no watermark.

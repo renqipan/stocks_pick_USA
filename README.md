@@ -1,10 +1,13 @@
-# AI-Driven Semiconductor Market Intelligence
+# SiliconScope · Semiconductor Market Intelligence
 
 Static website for US-listed AI data center and semiconductor market intelligence.
 
 ## Files
 
-- `index.html` - production dashboard.
+- `index.html` - dashboard, research sections and embedded historical closes.
+- `site.css` - layout, responsive tables and light/dark themes.
+- `site.js` - hash navigation, search, theme preference and index charts.
+- `assets/` - locally served artwork, fonts, logos and license files. See [asset notes](assets/README.md).
 - `market_feed.json` - structured research payload used by the dashboard process.
 - `vercel.json` - Vercel static deployment headers and routing configuration.
 
@@ -15,6 +18,10 @@ python3 -m http.server 4173
 ```
 
 Then open `http://127.0.0.1:4173/index.html`.
+
+## Updating the report
+
+The HTML contains the dated research snapshot and works without a build step. The JSON is a separate download. When changing dates, keep the overview, report sections, footer and JSON in sync. The four index links contain matching space-separated `data-dates` and `data-closes` lists in trading-day order. The small charts show the full interval. Their colors reflect the final session's change.
 
 ## Deploy To Vercel
 
