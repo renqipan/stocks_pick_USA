@@ -197,6 +197,7 @@ summary::-webkit-details-marker { display: none; }
 .company-logo { background: white; width: 43px; height: 43px; border-radius: 11px; flex-shrink: 0; display: grid; place-items: center; }
 [data-theme=light] .company-logo { box-shadow: 0 0 0 1px var(--line); }
 .company-logo img { height: 74%; width: 74%; object-fit: contain; }
+.company-logo.ticker-mark { color: #1354a1; font-weight: 750; font-size: 14px; }
 .fed { color: #253a5f; }
 .fed .icon { width: 62%; height: 62%; }
 .metadata { gap: 9px; font-size: 12px; font-weight: 450; color: var(--mute); margin-bottom: 5px; }

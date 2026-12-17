@@ -36,7 +36,7 @@ for (const control of [more, menu]) {
 }
 document.addEventListener('click', e => {
   if (e.target.closest('a') || !e.target.closest('.more, #menu')) closeMenus();
-  const link = e.target.closest('a[href^="#review-"]');
+  const link = e.target.closest('a[href^="#review-"], a[href^="#compare-"]');
   if (link && link.hash === location.hash) navigate();
 });
 document.addEventListener('focusin', e => {
@@ -60,7 +60,11 @@ window.addEventListener('resize', markSection);
 
 // The links and all of the research remain usable as a single document without JS.
 function navigate() {
-  const target = document.getElementById(location.hash.slice(1)) || $('#top');
+  let target = document.getElementById(location.hash.slice(1)) || $('#top');
+  if (target.matches('.score-view')) {
+    showComparison(scoreControls.find(button => button.getAttribute('aria-controls') === target.id));
+    target = $('#scores');
+  }
   if (target.id === 'content') return;
   const current = target.closest('.page') || $('#top');
   pages.forEach(page => { page.hidden = current !== page; });
@@ -311,7 +315,7 @@ function setupTenYearModel(form) {
       button.setAttribute('aria-pressed', String(button.dataset.assumptions === current));
     }
     $('#ten-name').textContent = company.value + ' · 2036 scenario';
-    $('#ten-close').textContent = 'Dec 14 close ' + dollars.format(price);
+    $('#ten-close').textContent = form.dataset.closeLabel + ' close ' + dollars.format(price);
     $('#ten-price').textContent = dollars.format(endPrice);
     const multiple = endPrice / price;
     $('#ten-return').textContent = multiple < 0.01 ? '<0.01×' : multiple.toFixed(2)+'×';
