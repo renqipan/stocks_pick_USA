@@ -4,6 +4,9 @@
   "company": "PDF Solutions",
   "cik": "0001120914",
   "sector": "test",
+  "exposure": [
+    "Packaging & Test"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/pdfs",
   "json": "https://investai-three.vercel.app/data/v1/stocks/PDFS.json",

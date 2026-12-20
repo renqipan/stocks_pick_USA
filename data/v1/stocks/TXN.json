@@ -4,6 +4,9 @@
   "company": "Texas Instruments",
   "cik": "0000097476",
   "sector": "analog",
+  "exposure": [
+    "Power & Energy"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/txn",
   "json": "https://investai-three.vercel.app/data/v1/stocks/TXN.json",

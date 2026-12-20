@@ -4,6 +4,10 @@
   "company": "Marvell Technology",
   "cik": "0001835632",
   "sector": "compute",
+  "exposure": [
+    "Connectivity",
+    "Optics"
+  ],
   "score": 73,
   "url": "https://investai-three.vercel.app/stocks/mrvl",
   "json": "https://investai-three.vercel.app/data/v1/stocks/MRVL.json",

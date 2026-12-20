@@ -4,6 +4,9 @@
   "company": "Coherent",
   "cik": "0000820318",
   "sector": "connectivity",
+  "exposure": [
+    "Optics"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/cohr",
   "json": "https://investai-three.vercel.app/data/v1/stocks/COHR.json",

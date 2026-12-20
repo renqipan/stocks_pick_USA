@@ -4,6 +4,9 @@
   "company": "Applied Materials",
   "cik": "0000006951",
   "sector": "equipment",
+  "exposure": [
+    "Equipment"
+  ],
   "score": 86,
   "url": "https://investai-three.vercel.app/stocks/amat",
   "json": "https://investai-three.vercel.app/data/v1/stocks/AMAT.json",

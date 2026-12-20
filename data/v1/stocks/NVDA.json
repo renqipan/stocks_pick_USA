@@ -4,6 +4,9 @@
   "company": "NVIDIA",
   "cik": "0001045810",
   "sector": "compute",
+  "exposure": [
+    "Compute"
+  ],
   "score": 70,
   "url": "https://investai-three.vercel.app/stocks/nvda",
   "json": "https://investai-three.vercel.app/data/v1/stocks/NVDA.json",

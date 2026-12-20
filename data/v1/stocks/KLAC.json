@@ -4,6 +4,10 @@
   "company": "KLA",
   "cik": "0000319201",
   "sector": "equipment",
+  "exposure": [
+    "Equipment",
+    "Packaging & Test"
+  ],
   "score": 84,
   "url": "https://investai-three.vercel.app/stocks/klac",
   "json": "https://investai-three.vercel.app/data/v1/stocks/KLAC.json",

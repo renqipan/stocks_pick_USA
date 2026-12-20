@@ -4,6 +4,9 @@
   "company": "Sandisk",
   "cik": "0002023554",
   "sector": "memory",
+  "exposure": [
+    "Memory"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/sndk",
   "json": "https://investai-three.vercel.app/data/v1/stocks/SNDK.json",

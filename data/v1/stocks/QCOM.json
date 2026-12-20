@@ -4,6 +4,9 @@
   "company": "Qualcomm",
   "cik": "0000804328",
   "sector": "analog",
+  "exposure": [
+    "Compute"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/qcom",
   "json": "https://investai-three.vercel.app/data/v1/stocks/QCOM.json",

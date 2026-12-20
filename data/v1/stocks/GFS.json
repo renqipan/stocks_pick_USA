@@ -4,6 +4,9 @@
   "company": "GlobalFoundries",
   "cik": "0001709048",
   "sector": "foundry",
+  "exposure": [
+    "Compute"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/gfs",
   "json": "https://investai-three.vercel.app/data/v1/stocks/GFS.json",

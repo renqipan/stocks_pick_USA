@@ -4,6 +4,9 @@
   "company": "ACM Research",
   "cik": "0001680062",
   "sector": "equipment",
+  "exposure": [
+    "Equipment"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/acmr",
   "json": "https://investai-three.vercel.app/data/v1/stocks/ACMR.json",

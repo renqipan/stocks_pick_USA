@@ -44,6 +44,9 @@ REV = D['reviews']
 Q = B['quotes']
 DATE = B['as_of']
 CUT = B['research_cutoff']
+REVISION = B.get('revision', {})
+RELEASE = REVISION.get('issued_at', CUT)
+LAYERS = B['supply_chain_view']['segment_exposure']
 CLOSE = B['quote_source']['as_of']
 OLD_DATE = D['score_changes_since_prior_review']['prior_date']
 OLD = load(V + 'snapshots/' + OLD_DATE + '.json')
@@ -79,6 +82,12 @@ catalog = []
 changes = []
 header = (TOOLS / 'header.html').read_text()
 footer = (TOOLS / 'footer.html').read_text().replace('@@DATE@@', LONG_DATE).replace('@@CLOSE@@', SHORT_CLOSE)
+
+
+def snapshot(doc):
+    version = doc.get('revision', {}).get('number', 1)
+    suffix = f'-r{version}' if version > 1 else ''
+    return 'snapshots/' + doc['as_of'] + suffix + '.json'
 
 
 def name(t):
@@ -139,7 +148,9 @@ def record(t):
         period['operating_margin_pct'] = round(period['operating_income_m'] / period['revenue_m'] * 100, 3) if period['revenue_m'] else None
     url = BASE + '/stocks/' + t.lower()
     j = BASE + '/' + V + 'stocks/' + t + '.json'
-    meta = dict(ticker=t, **ISSUERS[t], sector=slug, score=score, url=url, json=j,
+    tags = [layer for layer, tickers in LAYERS.items() if t in tickers]
+    assert tags, 'Missing supply-chain classification for ' + t
+    meta = dict(ticker=t, **ISSUERS[t], sector=slug, exposure=tags, score=score, url=url, json=j,
                 latest_period=f['quarters'][0]['period'], coverage='scored' if r else ('ten_year' if ten else 'comparison'))
     price = PRICES[t]
     assert price['close'][-1] == q['last'] and price['dates'][-1] == q['date'] == CLOSE
@@ -182,7 +193,7 @@ def record(t):
                 changes.append(dict(ticker=t, observed_at=doc['research_cutoff'], type='editorial_review',
                                     previous_score=review['previous_score'], score=review['score'], factor_changes=delta,
                                     reason=review['score_rationale'], source_ids=list(review['sources']), sources=review['sources'],
-                                    snapshot=BASE+'/'+V+'snapshots/'+doc['as_of']+'.json', url=url))
+                                    snapshot=BASE+'/'+V+snapshot(doc), url=url))
         stock.update(methodology_version=D['methodology_version'], score_weights=D['weights'])
         assert r['guidance_check']['analyst_annual_sales_m'] == annual['sales_m']
     if annual.get('change_m'):
@@ -193,7 +204,10 @@ def record(t):
 
 
 def publish_data():
-    freeze(V+'snapshots/'+DATE+'.json', B)
+    freeze(V+snapshot(B), B)
+    if REVISION:
+        changes.append(dict(type='coverage_revision', ticker=None, observed_at=RELEASE,
+                            metric='segment_exposure', snapshot=BASE+'/'+V+snapshot(B), **REVISION))
     freeze(EVENT, EVENT_MU)
     entries = [record(t) for t in ISSUERS]
     for key, label in [('release','earnings_release'), ('quarterly_filing','periodic_filing')]:
@@ -210,9 +224,10 @@ def publish_data():
     paths = dict(rankings='rankings.json', history='history.json', changes='changes.json', schema='stock.schema.json',
                  micron_event='events/MU/FY27Q1/r1.json')
     save(V+'manifest.json',dict(schema_version='1.0', as_of=DATE, research_cutoff=CUT, quote_date=CLOSE,
+         revision=REVISION.get('number', 1), published_at=RELEASE, latest_snapshot=BASE+'/'+V+snapshot(B),
          formats=['text/html','application/json','application/rss+xml'], stocks=entries, dictionary=BASE+'/data',
          mcp=BASE+'/api/mcp', feed=BASE+'/feed.xml', endpoints={k:BASE+'/'+V+v for k,v in paths.items()},
-         snapshots=[BASE+'/'+V+'snapshots/'+p.name for p in sorted((ROOT/V/'snapshots').glob('*.json'))],
+         snapshots=[BASE+'/'+V+'snapshots/'+p.name for p in sorted((ROOT/V/'snapshots').glob('*.json'), key=lambda p:(p.name[:10],len(p.name),p.name))],
          limitations='US listings and ADRs. Peer coverage is selective. Estimate observations are intermittent. No real-time prices.'))
 
 
@@ -227,7 +242,7 @@ def page(path, title, desc, body, label='Research', schema=None, terms='', datas
   <meta property="og:title" content="{esc(title)} · SiliconScope">
   <meta property="og:description" content="{esc(desc)}">
   <meta property="og:url" content="{url}">'''
-    data = {'@context':'https://schema.org','@type':'WebPage','url':url,'name':title,'description':desc,'dateModified':CUT}
+    data = {'@context':'https://schema.org','@type':'WebPage','url':url,'name':title,'description':desc,'dateModified':RELEASE}
     if schema:
         data.update(schema)
     extra += '\n  <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('</','<\\/') + '</script>'
@@ -397,7 +412,7 @@ def profile(t):
     html += '<details class="panel disclosure"><summary>Daily U.S. closes and volume · '+price['dates'][0]+' to '+CLOSE+'</summary>'
     html += table(['Session','USD close','Shares traded'],[[d,f'${p:,.2f}',f'{vol:,}'] for d,p,vol in reversed(list(zip(price['dates'],price['close'],price['volume'])))],'Regular closes')+'</details>'
     html += sourcebar({'Valuation':v['valuation_source_url'],'Sector comparison':'/sectors/'+slug,'Research archive':'/history','Data dictionary':'/data'})
-    terms = ' '.join([y['period'], 'fy'+y['period'][-2:], 'fy'+y['period'][-4:], GROUPS[slug][0], 'earnings SEC 10-Q 10-K filings revenue EPS',
+    terms = ' '.join([y['period'], 'fy'+y['period'][-2:], 'fy'+y['period'][-4:], GROUPS[slug][0], *s['exposure'], 'earnings SEC 10-Q 10-K filings revenue EPS',
                       {'TSM':'TSMC Taiwan ADR', 'MU':'Micron DRAM HBM NAND', 'AVGO':'Broadcom guarantees', 'NVDA':'Nvidia GPU'}.get(t,'')])
     page('/stocks/'+t.lower(),title,desc,html,'Company',{'about':{'@type':'Corporation','name':name(t),'tickerSymbol':t}},
          terms,V+'stocks/'+t+'.json')
@@ -542,8 +557,10 @@ def resources():
     routes = [('manifest.json','Coverage, CIKs, dates, missing fields and links'),('stock.schema.json','JSON Schema for a company record'),
               ('stocks/MU.json','Micron financials and review'),('events/MU/FY27Q1/r1.json','Fixed Micron earnings record, SEC accessions and formulas'),
               ('changes.json','Score, factor and estimate changes, including unchanged totals'),('rankings.json','Current score breakdowns'),
-              ('history.json','Historical watchlists and comparisons'),('snapshots/'+OLD_DATE+'.json','Previous research snapshot'),
-              ('snapshots/'+DATE+'.json','Current dated snapshot')]
+              ('history.json','Historical watchlists and comparisons'),(snapshot(OLD),'Previous research snapshot'),
+              (snapshot(B),'Current dated snapshot')]
+    if REVISION:
+        html += '<p>Revision '+str(REVISION['number'])+' · '+esc(REVISION['reason'])+' '+link(REVISION['previous'],'Previous version')+'</p>'
     html += titlebar('Public files',link('/feed.xml','Subscribe via RSS ↗'))
     html += table(['Resource','Contents'],[[link('/'+V+p,'/'+V+p),d] for p,d in routes],'Machine-readable resources')
     html += '<p>Use uppercase tickers in JSON paths and lowercase in company page URLs. Start with the manifest, then request a single stock. The complete '+link('/market_feed.json','market report')+' remains available.</p>'
@@ -556,6 +573,7 @@ get_stock({{"ticker":"MU"}})</pre>
     html += titlebar('Data dictionary')
     html += table(['Fields','Meaning'],[
      ['research_cutoff · as_of','Editorial cutoff with UTC offset and local review date. Updates are event-driven. The latest close is '+CLOSE+'.'],
+     ['sector · exposure','One primary comparison group per company and one or more supply-chain layers. The manifest links to the latest dated revision.'],
      ['quote · price_history','Regular closes in USD per listed share or ADR. Forward P/E uses estimated EPS. Trailing P/E uses prior earnings.'],
      ['financials.quarters','Reported fiscal periods in reverse order. Amounts ending in _m are millions in financials.currency. EPS is per share. Percentages use percentage units.'],
      ['financials.cash_flow','TTM or full fiscal year. Cash after capex equals operating cash flow less gross capital expenditures. The company may define adjusted free cash flow differently.'],
@@ -595,7 +613,7 @@ def overview():
         <span class="index-title">{esc(i['index'])}</span><span class="index-number">{i['end_close']:,.2f}</span>
         {change(i['daily_change_percent'])}<span class="spark" aria-hidden="true"></span></a>'''
     html += f'''</section>
-    <div class="quick"><span>{SHORT_CLOSE} close</span><div>{link('/sectors','7 sectors')}{link('/rankings','12 scores')}{link('/history','Research history')}{link('/data','Data & API')}</div></div>
+    <div class="quick"><span>{SHORT_CLOSE} close · Reviewed {CUT[11:16]} Shanghai</span><div>{link('/sectors','7 sectors')}{link('/rankings','12 scores')}{link('/history','Research history')}{link('/data','Data & API')}</div></div>
     <div class="overview-grid"><section id="updates"><div class="block-head"><h2>Latest updates</h2>
     <a class="see-more" href="#news">All news {icon('ArrowRight')}</a></div><div class="panel stories">'''
     events = B['review_events']['events']
@@ -667,7 +685,14 @@ def main():
         profile(t)
     desc = 'Compare archived watchlist observations with SOXX and SPY. Historical entries are research references and do not establish trades.'
     page('/history','Research history',desc,intro('Dated archive','Research history',desc)+history.generate(ROOT,B),dataset=V+'history.json')
-    home = overview() + screen.render(B) + markets() + (TOOLS/'coverage.html').read_text() + (TOOLS/'longterm.html').read_text()
+    coverage = (TOOLS/'coverage.html').read_text()
+    for layer, tickers in LAYERS.items():
+        marker = '@@'+layer+'@@'
+        assert marker in coverage
+        links = ', '.join(stocklink(t) if t in stocks else esc(t) for t in tickers)
+        coverage = coverage.replace(marker, links or 'No direct selection')
+    assert '@@' not in coverage
+    home = overview() + screen.render(B) + markets() + coverage + (TOOLS/'longterm.html').read_text()
     page('/','Semiconductor Market Intelligence','Explore U.S.-listed semiconductor stocks, earnings, valuation and SEC filings across the chip supply chain.',
          home, schema={'@type':'WebSite','name':'SiliconScope'},dataset='market_feed.json')
     discovery()

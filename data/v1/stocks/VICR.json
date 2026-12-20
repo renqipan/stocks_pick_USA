@@ -4,6 +4,9 @@
   "company": "Vicor",
   "cik": "0000751978",
   "sector": "analog",
+  "exposure": [
+    "Power & Energy"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/vicr",
   "json": "https://investai-three.vercel.app/data/v1/stocks/VICR.json",

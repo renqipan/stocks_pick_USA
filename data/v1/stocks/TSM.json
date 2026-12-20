@@ -4,6 +4,9 @@
   "company": "Taiwan Semiconductor Manufacturing",
   "cik": "0001046179",
   "sector": "foundry",
+  "exposure": [
+    "Compute"
+  ],
   "score": 87,
   "url": "https://investai-three.vercel.app/stocks/tsm",
   "json": "https://investai-three.vercel.app/data/v1/stocks/TSM.json",

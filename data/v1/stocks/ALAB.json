@@ -4,6 +4,9 @@
   "company": "Astera Labs",
   "cik": "0001736297",
   "sector": "connectivity",
+  "exposure": [
+    "Connectivity"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/alab",
   "json": "https://investai-three.vercel.app/data/v1/stocks/ALAB.json",

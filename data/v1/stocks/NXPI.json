@@ -4,6 +4,9 @@
   "company": "NXP Semiconductors",
   "cik": "0001413447",
   "sector": "analog",
+  "exposure": [
+    "Power & Energy"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/nxpi",
   "json": "https://investai-three.vercel.app/data/v1/stocks/NXPI.json",

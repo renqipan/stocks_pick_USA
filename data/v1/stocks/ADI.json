@@ -4,6 +4,9 @@
   "company": "Analog Devices",
   "cik": "0000006281",
   "sector": "analog",
+  "exposure": [
+    "Power & Energy"
+  ],
   "score": 79,
   "url": "https://investai-three.vercel.app/stocks/adi",
   "json": "https://investai-three.vercel.app/data/v1/stocks/ADI.json",

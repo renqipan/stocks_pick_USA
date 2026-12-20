@@ -4,6 +4,9 @@
   "company": "Advanced Micro Devices",
   "cik": "0000002488",
   "sector": "compute",
+  "exposure": [
+    "Compute"
+  ],
   "score": 73,
   "url": "https://investai-three.vercel.app/stocks/amd",
   "json": "https://investai-three.vercel.app/data/v1/stocks/AMD.json",

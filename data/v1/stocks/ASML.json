@@ -4,6 +4,9 @@
   "company": "ASML Holding",
   "cik": "0000937966",
   "sector": "equipment",
+  "exposure": [
+    "Equipment"
+  ],
   "score": 82,
   "url": "https://investai-three.vercel.app/stocks/asml",
   "json": "https://investai-three.vercel.app/data/v1/stocks/ASML.json",

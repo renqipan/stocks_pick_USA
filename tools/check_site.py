@@ -70,10 +70,14 @@ def check():
     payload = json.loads((ROOT/'market_feed.json').read_text())
     manifest = json.loads((ROOT/'data/v1/manifest.json').read_text())
     assert manifest['as_of'] == payload['as_of']
+    assert json.loads((ROOT/urlsplit(manifest['latest_snapshot']).path[1:]).read_text()) == payload
+    exposure = payload['supply_chain_view']['segment_exposure']
+    assert set(exposure['Equipment']) >= {'AMAT', 'ASML', 'KLAC', 'LRCX'}
     assert all((ROOT/urlsplit(url).path[1:]).is_file() for url in manifest['endpoints'].values())
     for company in manifest['stocks']:
         stock = json.loads((ROOT/urlsplit(company['json']).path[1:]).read_text())
         assert stock['quote'] == payload['quotes'][company['ticker']]
+        assert stock['exposure'] == [layer for layer,tickers in exposure.items() if company['ticker'] in tickers]
         assert stock['quote']['date'] == manifest['quote_date']
         assert urlsplit(stock['url']).path in targets
         assert company['cik'].isdigit() and len(company['cik']) == 10

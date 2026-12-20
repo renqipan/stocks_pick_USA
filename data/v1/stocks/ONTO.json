@@ -4,6 +4,9 @@
   "company": "Onto Innovation",
   "cik": "0000704532",
   "sector": "test",
+  "exposure": [
+    "Packaging & Test"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/onto",
   "json": "https://investai-three.vercel.app/data/v1/stocks/ONTO.json",

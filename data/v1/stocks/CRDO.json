@@ -4,6 +4,9 @@
   "company": "Credo Technology",
   "cik": "0001807794",
   "sector": "connectivity",
+  "exposure": [
+    "Connectivity"
+  ],
   "score": 74,
   "url": "https://investai-three.vercel.app/stocks/crdo",
   "json": "https://investai-three.vercel.app/data/v1/stocks/CRDO.json",

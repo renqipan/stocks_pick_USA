@@ -4,6 +4,9 @@
   "company": "POET Technologies",
   "cik": "0001437424",
   "sector": "connectivity",
+  "exposure": [
+    "Optics"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/poet",
   "json": "https://investai-three.vercel.app/data/v1/stocks/POET.json",

@@ -4,6 +4,9 @@
   "company": "Lumentum",
   "cik": "0001633978",
   "sector": "connectivity",
+  "exposure": [
+    "Optics"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/lite",
   "json": "https://investai-three.vercel.app/data/v1/stocks/LITE.json",

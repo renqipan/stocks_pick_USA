@@ -4,6 +4,9 @@
   "company": "Lam Research",
   "cik": "0000707549",
   "sector": "equipment",
+  "exposure": [
+    "Equipment"
+  ],
   "score": 84,
   "url": "https://investai-three.vercel.app/stocks/lrcx",
   "json": "https://investai-three.vercel.app/data/v1/stocks/LRCX.json",

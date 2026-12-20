@@ -3,6 +3,9 @@
   "as_of": "2026-12-20",
   "research_cutoff": "2026-12-20T09:53:00+08:00",
   "quote_date": "2026-12-18",
+  "revision": 2,
+  "published_at": "2026-12-20T10:09:19+08:00",
+  "latest_snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
   "formats": [
     "text/html",
     "application/json",
@@ -14,6 +17,9 @@
       "company": "ACM Research",
       "cik": "0001680062",
       "sector": "equipment",
+      "exposure": [
+        "Equipment"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/acmr",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ACMR.json",
@@ -29,6 +35,9 @@
       "company": "Analog Devices",
       "cik": "0000006281",
       "sector": "analog",
+      "exposure": [
+        "Power & Energy"
+      ],
       "score": 79,
       "url": "https://investai-three.vercel.app/stocks/adi",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ADI.json",
@@ -41,6 +50,9 @@
       "company": "Aehr Test Systems",
       "cik": "0001040470",
       "sector": "test",
+      "exposure": [
+        "Packaging & Test"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/aehr",
       "json": "https://investai-three.vercel.app/data/v1/stocks/AEHR.json",
@@ -56,6 +68,9 @@
       "company": "Astera Labs",
       "cik": "0001736297",
       "sector": "connectivity",
+      "exposure": [
+        "Connectivity"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/alab",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ALAB.json",
@@ -71,6 +86,9 @@
       "company": "Applied Materials",
       "cik": "0000006951",
       "sector": "equipment",
+      "exposure": [
+        "Equipment"
+      ],
       "score": 86,
       "url": "https://investai-three.vercel.app/stocks/amat",
       "json": "https://investai-three.vercel.app/data/v1/stocks/AMAT.json",
@@ -83,6 +101,9 @@
       "company": "Advanced Micro Devices",
       "cik": "0000002488",
       "sector": "compute",
+      "exposure": [
+        "Compute"
+      ],
       "score": 73,
       "url": "https://investai-three.vercel.app/stocks/amd",
       "json": "https://investai-three.vercel.app/data/v1/stocks/AMD.json",
@@ -95,6 +116,9 @@
       "company": "ASML Holding",
       "cik": "0000937966",
       "sector": "equipment",
+      "exposure": [
+        "Equipment"
+      ],
       "score": 82,
       "url": "https://investai-three.vercel.app/stocks/asml",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ASML.json",
@@ -107,6 +131,11 @@
       "company": "Broadcom",
       "cik": "0001730168",
       "sector": "compute",
+      "exposure": [
+        "Compute",
+        "Connectivity",
+        "Optics"
+      ],
       "score": 81,
       "url": "https://investai-three.vercel.app/stocks/avgo",
       "json": "https://investai-three.vercel.app/data/v1/stocks/AVGO.json",
@@ -119,6 +148,9 @@
       "company": "Camtek",
       "cik": "0001109138",
       "sector": "test",
+      "exposure": [
+        "Packaging & Test"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/camt",
       "json": "https://investai-three.vercel.app/data/v1/stocks/CAMT.json",
@@ -134,6 +166,9 @@
       "company": "Coherent",
       "cik": "0000820318",
       "sector": "connectivity",
+      "exposure": [
+        "Optics"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/cohr",
       "json": "https://investai-three.vercel.app/data/v1/stocks/COHR.json",
@@ -149,6 +184,9 @@
       "company": "Credo Technology",
       "cik": "0001807794",
       "sector": "connectivity",
+      "exposure": [
+        "Connectivity"
+      ],
       "score": 74,
       "url": "https://investai-three.vercel.app/stocks/crdo",
       "json": "https://investai-three.vercel.app/data/v1/stocks/CRDO.json",
@@ -161,6 +199,9 @@
       "company": "FormFactor",
       "cik": "0001039399",
       "sector": "test",
+      "exposure": [
+        "Packaging & Test"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/form",
       "json": "https://investai-three.vercel.app/data/v1/stocks/FORM.json",
@@ -176,6 +217,9 @@
       "company": "GlobalFoundries",
       "cik": "0001709048",
       "sector": "foundry",
+      "exposure": [
+        "Compute"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/gfs",
       "json": "https://investai-three.vercel.app/data/v1/stocks/GFS.json",
@@ -191,6 +235,9 @@
       "company": "Intel",
       "cik": "0000050863",
       "sector": "foundry",
+      "exposure": [
+        "Compute"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/intc",
       "json": "https://investai-three.vercel.app/data/v1/stocks/INTC.json",
@@ -206,6 +253,10 @@
       "company": "KLA",
       "cik": "0000319201",
       "sector": "equipment",
+      "exposure": [
+        "Equipment",
+        "Packaging & Test"
+      ],
       "score": 84,
       "url": "https://investai-three.vercel.app/stocks/klac",
       "json": "https://investai-three.vercel.app/data/v1/stocks/KLAC.json",
@@ -218,6 +269,9 @@
       "company": "Lumentum",
       "cik": "0001633978",
       "sector": "connectivity",
+      "exposure": [
+        "Optics"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/lite",
       "json": "https://investai-three.vercel.app/data/v1/stocks/LITE.json",
@@ -233,6 +287,9 @@
       "company": "Lam Research",
       "cik": "0000707549",
       "sector": "equipment",
+      "exposure": [
+        "Equipment"
+      ],
       "score": 84,
       "url": "https://investai-three.vercel.app/stocks/lrcx",
       "json": "https://investai-three.vercel.app/data/v1/stocks/LRCX.json",
@@ -245,6 +302,10 @@
       "company": "Marvell Technology",
       "cik": "0001835632",
       "sector": "compute",
+      "exposure": [
+        "Connectivity",
+        "Optics"
+      ],
       "score": 73,
       "url": "https://investai-three.vercel.app/stocks/mrvl",
       "json": "https://investai-three.vercel.app/data/v1/stocks/MRVL.json",
@@ -257,6 +318,9 @@
       "company": "Micron Technology",
       "cik": "0000723125",
       "sector": "memory",
+      "exposure": [
+        "Memory"
+      ],
       "score": 80,
       "url": "https://investai-three.vercel.app/stocks/mu",
       "json": "https://investai-three.vercel.app/data/v1/stocks/MU.json",
@@ -269,6 +333,9 @@
       "company": "NVIDIA",
       "cik": "0001045810",
       "sector": "compute",
+      "exposure": [
+        "Compute"
+      ],
       "score": 70,
       "url": "https://investai-three.vercel.app/stocks/nvda",
       "json": "https://investai-three.vercel.app/data/v1/stocks/NVDA.json",
@@ -281,6 +348,9 @@
       "company": "NXP Semiconductors",
       "cik": "0001413447",
       "sector": "analog",
+      "exposure": [
+        "Power & Energy"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/nxpi",
       "json": "https://investai-three.vercel.app/data/v1/stocks/NXPI.json",
@@ -296,6 +366,9 @@
       "company": "Onto Innovation",
       "cik": "0000704532",
       "sector": "test",
+      "exposure": [
+        "Packaging & Test"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/onto",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ONTO.json",
@@ -311,6 +384,9 @@
       "company": "PDF Solutions",
       "cik": "0001120914",
       "sector": "test",
+      "exposure": [
+        "Packaging & Test"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/pdfs",
       "json": "https://investai-three.vercel.app/data/v1/stocks/PDFS.json",
@@ -326,6 +402,9 @@
       "company": "POET Technologies",
       "cik": "0001437424",
       "sector": "connectivity",
+      "exposure": [
+        "Optics"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/poet",
       "json": "https://investai-three.vercel.app/data/v1/stocks/POET.json",
@@ -343,6 +422,9 @@
       "company": "Qualcomm",
       "cik": "0000804328",
       "sector": "analog",
+      "exposure": [
+        "Compute"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/qcom",
       "json": "https://investai-three.vercel.app/data/v1/stocks/QCOM.json",
@@ -358,6 +440,9 @@
       "company": "Sandisk",
       "cik": "0002023554",
       "sector": "memory",
+      "exposure": [
+        "Memory"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/sndk",
       "json": "https://investai-three.vercel.app/data/v1/stocks/SNDK.json",
@@ -373,6 +458,9 @@
       "company": "Taiwan Semiconductor Manufacturing",
       "cik": "0001046179",
       "sector": "foundry",
+      "exposure": [
+        "Compute"
+      ],
       "score": 87,
       "url": "https://investai-three.vercel.app/stocks/tsm",
       "json": "https://investai-three.vercel.app/data/v1/stocks/TSM.json",
@@ -385,6 +473,9 @@
       "company": "Texas Instruments",
       "cik": "0000097476",
       "sector": "analog",
+      "exposure": [
+        "Power & Energy"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/txn",
       "json": "https://investai-three.vercel.app/data/v1/stocks/TXN.json",
@@ -400,6 +491,9 @@
       "company": "Vicor",
       "cik": "0000751978",
       "sector": "analog",
+      "exposure": [
+        "Power & Energy"
+      ],
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/vicr",
       "json": "https://investai-three.vercel.app/data/v1/stocks/VICR.json",
@@ -423,7 +517,8 @@
   },
   "snapshots": [
     "https://investai-three.vercel.app/data/v1/snapshots/2026-12-17.json",
-    "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json"
+    "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json",
+    "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json"
   ],
   "limitations": "US listings and ADRs. Peer coverage is selective. Estimate observations are intermittent. No real-time prices."
 }

@@ -4,6 +4,9 @@
   "company": "Micron Technology",
   "cik": "0000723125",
   "sector": "memory",
+  "exposure": [
+    "Memory"
+  ],
   "score": 80,
   "url": "https://investai-three.vercel.app/stocks/mu",
   "json": "https://investai-three.vercel.app/data/v1/stocks/MU.json",

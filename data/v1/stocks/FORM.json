@@ -4,6 +4,9 @@
   "company": "FormFactor",
   "cik": "0001039399",
   "sector": "test",
+  "exposure": [
+    "Packaging & Test"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/form",
   "json": "https://investai-three.vercel.app/data/v1/stocks/FORM.json",

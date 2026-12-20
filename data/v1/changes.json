@@ -3,6 +3,17 @@
   "as_of": "2026-12-20",
   "changes": [
     {
+      "type": "coverage_revision",
+      "ticker": null,
+      "observed_at": "2026-12-20T10:09:19+08:00",
+      "metric": "segment_exposure",
+      "snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
+      "number": 2,
+      "issued_at": "2026-12-20T10:09:19+08:00",
+      "previous": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json",
+      "reason": "Expanded the supply-chain map to include equipment, memory, packaging and test. Linked all covered issuers to their research profiles. Scores, estimates and market observations are unchanged."
+    },
+    {
       "ticker": "AMAT",
       "observed_at": "2026-12-20T09:53:00+08:00",
       "type": "editorial_review",
@@ -32,7 +43,7 @@
         "TSMC Texas": "https://pr.tsmc.com/english/news/3364",
         "Samsung Texas": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
       },
-      "snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json",
+      "snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
       "url": "https://investai-three.vercel.app/stocks/amat"
     },
     {
@@ -81,7 +92,7 @@
         "TSMC Texas": "https://pr.tsmc.com/english/news/3364",
         "Samsung Texas": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
       },
-      "snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json",
+      "snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
       "url": "https://investai-three.vercel.app/stocks/lrcx"
     },
     {
@@ -126,7 +137,7 @@
         "Memory pricing": "https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/",
         "Earnings slides": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf"
       },
-      "snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json",
+      "snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
       "url": "https://investai-three.vercel.app/stocks/mu"
     },
     {

@@ -4,6 +4,9 @@
   "company": "Camtek",
   "cik": "0001109138",
   "sector": "test",
+  "exposure": [
+    "Packaging & Test"
+  ],
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/camt",
   "json": "https://investai-three.vercel.app/data/v1/stocks/CAMT.json",
