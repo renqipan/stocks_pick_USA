@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "ticker": "GFS",
+  "company": "GlobalFoundries",
+  "cik": "0001709048",
+  "sector": "foundry",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/gfs",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/GFS.json",
+  "latest_period": "Q3 2026",
+  "coverage": "comparison",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 40.12,
+    "previous_close": 40.34,
+    "change_percent": -0.55,
+    "forward_pe": 16.95,
+    "trailing_pe": 112.57,
+    "source_url": "https://stockanalysis.com/stocks/gfs/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/gfs/",
+    "analyst_annual_sales_m": 7320,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/gfs/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      38.59,
+      36.39,
+      37.29,
+      38.64,
+      36.35,
+      36.91,
+      35.77,
+      35.95,
+      37.59,
+      40.34,
+      40.12
+    ],
+    "adjusted_close": [
+      38.59,
+      36.39,
+      37.29,
+      38.64,
+      36.35,
+      36.91,
+      35.77,
+      35.95,
+      37.59,
+      40.34,
+      40.12
+    ],
+    "volume": [
+      4788220,
+      3048583,
+      4196374,
+      2865061,
+      2277310,
+      3106964,
+      2776375,
+      2422253,
+      5086534,
+      3490917,
+      3640729
+    ],
+    "source_url": "https://stockanalysis.com/stocks/gfs/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/gfs/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 1899,
+        "growth_pct": 12.5,
+        "operating_income_m": 230,
+        "net_income_m": -271,
+        "eps": -0.49,
+        "operating_margin_pct": 12.112
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 1786,
+        "growth_pct": 5.81,
+        "operating_income_m": 174,
+        "net_income_m": 166,
+        "eps": 0.3,
+        "operating_margin_pct": 9.742
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 1634,
+        "growth_pct": 3.09,
+        "operating_income_m": 180,
+        "net_income_m": 103,
+        "eps": 0.18,
+        "operating_margin_pct": 11.016
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 1830,
+        "growth_pct": 0,
+        "operating_income_m": 255,
+        "net_income_m": 199,
+        "eps": 0.36,
+        "operating_margin_pct": 13.934
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/gfs/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 1662,
+      "capex_m": 1232,
+      "net_income_m": 197,
+      "cash_after_capex_m": 430
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/gfs/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 21.93,
+      "FY 2023": 32.87,
+      "FY 2022": 20.29
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 7320,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/gfs/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001709048",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=GFS",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0",
+  "ticker": "CAMT",
+  "company": "Camtek",
+  "cik": "0001109138",
+  "sector": "test",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/camt",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/CAMT.json",
+  "latest_period": "Q3 2026",
+  "coverage": "ten_year",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 92.51,
+    "previous_close": 93.07,
+    "change_percent": -0.6,
+    "forward_pe": 18.68,
+    "trailing_pe": 34.94,
+    "source_url": "https://stockanalysis.com/stocks/camt/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/camt/",
+    "analyst_annual_sales_m": 596.48,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/camt/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      99.21,
+      95.76,
+      95.98,
+      87.5,
+      83.3,
+      84.89,
+      83.79,
+      82.88,
+      86.65,
+      93.07,
+      92.51
+    ],
+    "adjusted_close": [
+      99.21,
+      95.76,
+      95.98,
+      87.5,
+      83.3,
+      84.89,
+      83.79,
+      82.88,
+      86.65,
+      93.07,
+      92.51
+    ],
+    "volume": [
+      460780,
+      327576,
+      204362,
+      1368850,
+      1285272,
+      792662,
+      726288,
+      775612,
+      830401,
+      753773,
+      363634
+    ],
+    "source_url": "https://stockanalysis.com/stocks/camt/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/camt/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 161.29,
+        "growth_pct": 28.02,
+        "operating_income_m": 40.14,
+        "net_income_m": 42.84,
+        "eps": 0.84,
+        "operating_margin_pct": 24.887
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 133.24,
+        "growth_pct": 8.05,
+        "operating_income_m": 27.23,
+        "net_income_m": 23.31,
+        "eps": 0.46,
+        "operating_margin_pct": 20.437
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 121.66,
+        "growth_pct": 2.55,
+        "operating_income_m": 27.27,
+        "net_income_m": 31.65,
+        "eps": 0.63,
+        "operating_margin_pct": 22.415
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 128.12,
+        "growth_pct": 9.23,
+        "operating_income_m": 34.89,
+        "net_income_m": 35.9,
+        "eps": 0.71,
+        "operating_margin_pct": 27.232
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/camt/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2025",
+      "ending": "Dec '25",
+      "operations_m": 141.87,
+      "capex_m": 14.4,
+      "net_income_m": 50.72,
+      "cash_after_capex_m": 127.47
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/camt/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 95.96,
+      "FY 2024": 30.93,
+      "FY 2023": 39.6,
+      "FY 2022": 12.19,
+      "FY 2021": 33.49
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 596.48,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/camt/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": {
+    "ticker": "CAMT",
+    "company": "Camtek",
+    "vertical": "Packaging inspection",
+    "reference_price": 92.51,
+    "reference_date": "2026-12-18",
+    "quote_url": "https://stockanalysis.com/stocks/camt/history/",
+    "quarter": "Q3 2026",
+    "quarterly_revenue_m": 161.294,
+    "quarterly_growth_percent": 28,
+    "quarterly_net_income_m": 42.835,
+    "quarterly_net_margin_percent": 26.557094498245437,
+    "quarterly_weighted_average_shares_m": 51.498,
+    "share_basis": "Diluted weighted average",
+    "subsequent_share_adjustment_m": 0,
+    "starting_shares_m": 51.498,
+    "assumed_terminal_diluted_shares_m": 62.77577464089001,
+    "assumed_terminal_net_margin": 0.2,
+    "terminal_pe": 25,
+    "baseline_revenue_b": 0.54432,
+    "baseline_basis": "Latest four reported quarters. FY sales plus current year to date less the prior-year period.",
+    "revenue_bridge_m": {
+      "annual": 496.072,
+      "current_ytd": 416.196,
+      "prior_ytd": 367.948
+    },
+    "technology_thesis": "More inspection steps for advanced packaging helped sales rise 28% in Q3.",
+    "milestones": [
+      "Check collections and shipments against the roughly $180M Q4 outlook."
+    ],
+    "failure": "Receivables rose to $166.2M from $90.8M at year-end. China accounted for 49% of 2025 sales.",
+    "sources": [
+      "https://cdn.camtek.com/wp-content/uploads/Q32026.pdf#page=6",
+      "https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm",
+      "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm"
+    ],
+    "filing_links": {
+      "Results": "https://cdn.camtek.com/wp-content/uploads/Q32026.pdf#page=6",
+      "6-K": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm",
+      "20-F": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm"
+    },
+    "ten_x_share_price": 925.1,
+    "required_eps": 37.004,
+    "required_net_income_b": 2.322954764811494,
+    "required_revenue_b": 11.614773824057469,
+    "required_revenue_cagr_percent": 35.804964554383844,
+    "required_revenue_b_at_20_pe": 14.518467280071835,
+    "scenarios": [
+      {
+        "label": "Slower growth",
+        "revenue_cagr_percent": 10.0,
+        "revenue_b": 1.4118258958816334,
+        "net_margin": 0.12,
+        "annual_share_growth_percent": 3.0,
+        "diluted_shares_m": 69.2090057034636,
+        "pe": 18,
+        "net_income_b": 0.169419107505796,
+        "share_price": 44.062819630303,
+        "price_multiple": 0.4763033145638633,
+        "annualized_price_return_percent": -7.148620520294424
+      },
+      {
+        "label": "Starting illustration",
+        "revenue_cagr_percent": 20.0,
+        "revenue_b": 3.370285969440767,
+        "net_margin": 0.2,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 62.77577464089001,
+        "pe": 25,
+        "net_income_b": 0.6740571938881535,
+        "share_price": 268.43842140702776,
+        "price_multiple": 2.901723288369125,
+        "annualized_price_return_percent": 11.241183200488102
+      },
+      {
+        "label": "Higher growth",
+        "revenue_cagr_percent": 30.0,
+        "revenue_b": 7.503913428324771,
+        "net_margin": 0.25,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 62.77577464089001,
+        "pe": 30,
+        "net_income_b": 1.8759783570811928,
+        "share_price": 896.5138388874188,
+        "price_multiple": 9.69099382647734,
+        "annualized_price_return_percent": 25.498007789631917
+      }
+    ],
+    "cash_flow": {
+      "period": "Q3 2026",
+      "operating_m": 71.1
+    },
+    "selection": "Comparison only",
+    "decision": "Monitor",
+    "reason": "Receivables rose to $166.2M from $90.8M at year-end. China accounted for 49% of 2025 sales.",
+    "source": "https://cdn.camtek.com/wp-content/uploads/Q32026.pdf#page=6",
+    "market_size_status": "No independently verified forecast for the 2036 addressable market. The sales threshold tests feasibility.",
+    "required_revenue_b_no_dilution": 9.528159959999998,
+    "implied_market_b_at_20pct_share": 58.07386912028734
+  },
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001109138",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=CAMT",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

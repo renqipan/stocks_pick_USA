@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0",
+  "ticker": "LRCX",
+  "company": "Lam Research",
+  "cik": "0000707549",
+  "sector": "equipment",
+  "score": 84,
+  "url": "https://investai-three.vercel.app/stocks/lrcx",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/LRCX.json",
+  "latest_period": "Q1 2027",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 197.18,
+    "previous_close": 199.65,
+    "change_percent": -1.24,
+    "forward_pe": 19.2,
+    "trailing_pe": 29.38,
+    "source_url": "https://stockanalysis.com/stocks/lrcx/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/lrcx/",
+    "analyst_annual_sales_m": 35390,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/lrcx/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      196.5,
+      190.42,
+      188.97,
+      191.72,
+      177.87,
+      182.15,
+      174.49,
+      171.27,
+      184.87,
+      199.65,
+      197.18
+    ],
+    "adjusted_close": [
+      196.5,
+      190.42,
+      188.97,
+      191.72,
+      177.87,
+      182.15,
+      174.49,
+      171.27,
+      184.87,
+      199.65,
+      197.18
+    ],
+    "volume": [
+      10859417,
+      10855297,
+      8871454,
+      12480961,
+      14781921,
+      12369577,
+      11437756,
+      9948580,
+      14228398,
+      13856123,
+      26118468
+    ],
+    "source_url": "https://stockanalysis.com/stocks/lrcx/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/lrcx/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Sep '26",
+        "revenue_m": 8219,
+        "growth_pct": 54.38,
+        "operating_income_m": 3284,
+        "net_income_m": 2753,
+        "eps": 2.19,
+        "operating_margin_pct": 39.956
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jun '26",
+        "revenue_m": 6722,
+        "growth_pct": 29.99,
+        "operating_income_m": 2513,
+        "net_income_m": 2277,
+        "eps": 1.81,
+        "operating_margin_pct": 37.385
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Mar '26",
+        "revenue_m": 5841,
+        "growth_pct": 23.76,
+        "operating_income_m": 2047,
+        "net_income_m": 1825,
+        "eps": 1.45,
+        "operating_margin_pct": 35.045
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Dec '25",
+        "revenue_m": 5345,
+        "growth_pct": 22.14,
+        "operating_income_m": 1810,
+        "net_income_m": 1594,
+        "eps": 1.26,
+        "operating_margin_pct": 33.863
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/lrcx/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 7576,
+      "capex_m": 1039,
+      "net_income_m": 8450,
+      "cash_after_capex_m": 6537
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/lrcx/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 65.25,
+      "FY 2025": 23.2,
+      "FY 2024": 36.37,
+      "FY 2023": 18.13,
+      "FY 2022": 13.56
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 35390,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/lrcx/forecast/",
+    "note": null,
+    "previous_sales_m": 35390,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "LRCX",
+    "company": "Lam Research",
+    "previous_score": 85,
+    "score": 84,
+    "change": -1,
+    "factor_changes": {
+      "valuation_and_reaction_gap": -1
+    },
+    "meets_score_threshold": true,
+    "fresh_entry": false,
+    "headline": "The rally leaves less room for slower orders",
+    "score_rationale": "Lam loses a valuation point as forward P/E climbs above the 18× illustration. Memory represents 46% of equipment and upgrade revenue, up from 34% a year earlier. New Texas fabs could add demand for etch and deposition tools.",
+    "cash_quality": "Operating assets and liabilities added $535M to quarterly cash flow. Without that contribution, cash after investment would equal about 98% of profit, versus 118% as reported. The quarter alone does not justify more quality points.",
+    "upgrade_test": "Check for $8.6B in December-quarter sales and cash flow that holds up as accrued liabilities are paid. The 16× review level is $164.32.",
+    "downside_test": "Watch for a drop below the $8.2B sales floor or delayed memory orders. China accounted for 35% of sales.",
+    "latest_quarter": {
+      "period": "Q1 FY27",
+      "end": "2026-09-27",
+      "currency": "$",
+      "revenue_m": 8219.418,
+      "sales_growth_yoy_percent": 54.4,
+      "operating_margin_percent": 40.0,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 8600,
+      "currency": "$",
+      "change_vs_quarter_percent": 4.63,
+      "estimate_currency": "$",
+      "fiscal_year": 2027,
+      "analyst_annual_sales_m": 35390,
+      "reported_fiscal_ytd_m": 8219.418,
+      "quarters_after_guided_quarter": 2,
+      "required_quarterly_average_m": 9285.291,
+      "required_average_vs_guidance_percent": 7.969,
+      "interpretation": "To reach the FY27 sales estimate of $35.39B, Q3 and Q4 would need to average $9.29B per quarter, 8.0% above the midpoint for the coming quarter."
+    },
+    "cash_flow": {
+      "period": "Q1 FY27",
+      "currency": "$",
+      "operating_cash_m": 3497.652,
+      "capital_spending_m": 257.697,
+      "cash_after_capex_m": 3239.955,
+      "net_income_m": 2753.138,
+      "operating_cash_to_profit_percent": 127.04,
+      "after_capex_to_profit_percent": 117.68,
+      "comparability_note": "The investment line includes purchases of intangible assets."
+    },
+    "valuation": {
+      "reference_close": 197.18,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 29.38,
+      "forward_pe": 19.2,
+      "pe_at_20pct_estimate_cut": 24.0,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://investor.lamresearch.com/content/dam/newsroom/press_release_pdfs/2026-10-21-Lam-Research-Corporation-Reports-Financial-Results-for-the-Quarter-Ended-September-27%2C-2026.pdf#page=1",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      "Price history": "https://stockanalysis.com/stocks/lrcx/history/",
+      "Quote": "https://stockanalysis.com/stocks/lrcx/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/lrcx/forecast/",
+      "TSMC Texas": "https://pr.tsmc.com/english/news/3364",
+      "Samsung Texas": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000707549",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=LRCX",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 14,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 16,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 86
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 14,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 15,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 85
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 14,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 14,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 84
+      }
+    }
+  ],
+  "events": [],
+  "news": [
+    {
+      "publisher": "SEMI",
+      "date": "2026-12-17",
+      "url": "https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing",
+      "access": "Industry association statement",
+      "signal": "TSMC plans a $22.6B fab in Texas. Samsung’s additional $96B brings its US commitment to $133B. Follow delivery schedules to judge when equipment suppliers will recognize revenue.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "TSM",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "ASML"
+      ]
+    },
+    {
+      "publisher": "SemiAnalysis",
+      "date": "2026-12-17",
+      "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+      "access": "Public trade data analysis",
+      "signal": "SemiAnalysis attributes 2,102 crystal pullers to solar manufacturing based in part on missing wafer polishers. Counting all such shipments as chip equipment would overstate fab demand.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "AMAT",
+        "LRCX"
+      ]
+    }
+  ],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

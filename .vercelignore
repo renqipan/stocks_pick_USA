@@ -1,0 +1,8 @@
+tools/
+output/
+research/*.json
+research/events/
+research/history/
+qa-*.png
+*.md
+**/__pycache__/

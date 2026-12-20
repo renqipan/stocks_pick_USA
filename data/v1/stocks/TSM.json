@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "ticker": "TSM",
+  "company": "Taiwan Semiconductor Manufacturing",
+  "cik": "0001046179",
+  "sector": "foundry",
+  "score": 87,
+  "url": "https://investai-three.vercel.app/stocks/tsm",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/TSM.json",
+  "latest_period": "Q3 2026",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 355.06,
+    "previous_close": 357.07,
+    "change_percent": -0.56,
+    "forward_pe": 17.14,
+    "trailing_pe": 24.13,
+    "source_url": "https://stockanalysis.com/stocks/tsm/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/tsm/",
+    "analyst_annual_sales_m": 5590000,
+    "fiscal_year": 2026,
+    "estimate_currency": "NT$",
+    "forecast_url": "https://stockanalysis.com/stocks/tsm/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      358.41,
+      340.8,
+      337.64,
+      341.43,
+      324.26,
+      330.97,
+      323.2,
+      317.41,
+      333.4,
+      357.07,
+      355.06
+    ],
+    "adjusted_close": [
+      357.53,
+      339.96,
+      336.81,
+      340.59,
+      324.26,
+      330.97,
+      323.2,
+      317.41,
+      333.4,
+      357.07,
+      355.06
+    ],
+    "volume": [
+      13953818,
+      20392677,
+      13462814,
+      15817875,
+      21953608,
+      13422575,
+      10684862,
+      11486101,
+      13581724,
+      15960104,
+      13159350
+    ],
+    "source_url": "https://stockanalysis.com/stocks/tsm/history/"
+  },
+  "financials": {
+    "currency": "TWD",
+    "quarterly_source": "https://stockanalysis.com/stocks/tsm/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 1494243,
+        "growth_pct": 50.95,
+        "operating_income_m": 876445,
+        "net_income_m": 763064,
+        "eps": 29.43,
+        "operating_margin_pct": 58.655
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 1270380,
+        "growth_pct": 36.05,
+        "operating_income_m": 766603,
+        "net_income_m": 706562,
+        "eps": 27.25,
+        "operating_margin_pct": 60.344
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 1134103,
+        "growth_pct": 35.13,
+        "operating_income_m": 658966,
+        "net_income_m": 572480,
+        "eps": 22.08,
+        "operating_margin_pct": 58.105
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 1046090,
+        "growth_pct": 20.45,
+        "operating_income_m": 564012,
+        "net_income_m": 485465,
+        "eps": 18.72,
+        "operating_margin_pct": 53.916
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/tsm/financials/cash-flow-statement/",
+      "currency": "TWD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 3127625,
+      "capex_m": 1646877,
+      "net_income_m": 2527571,
+      "cash_after_capex_m": 1480748
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/tsm/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 23.68,
+      "FY 2024": 24.07,
+      "FY 2023": 18.05,
+      "FY 2022": 11.71,
+      "FY 2021": 26.92
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "TWD",
+    "sales_m": 5590000,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/tsm/forecast/",
+    "note": null,
+    "previous_sales_m": 5590000,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "TSM",
+    "company": "Taiwan Semiconductor",
+    "previous_score": 87,
+    "score": 87,
+    "change": 0,
+    "factor_changes": {},
+    "meets_score_threshold": true,
+    "fresh_entry": false,
+    "headline": "Texas expands capacity and raises spending",
+    "score_rationale": "TSMC retains the lead despite trading above 16× forward earnings. Its $22.6B Texas project would manufacture 2 nm chips. Equipment orders have begun. N2 represents 8% of wafer revenue. Overseas utilization and costs will determine returns.",
+    "cash_quality": "Operating cash exceeded profit by 18%, but plant and equipment used more than half of that cash. Cash left after these purchases rose 75% year over year. Overseas factories may reduce gross margins as they ramp.",
+    "upgrade_test": "December revenue near NT$546B and gross margin within the 65–67% range would support the current ranking.",
+    "downside_test": "Recheck below NT$514B at the assumed exchange rate or on a confirmed delay to A16. New software licensing rules create timing risk.",
+    "latest_quarter": {
+      "period": "Q3 2026",
+      "end": "2026-09-30",
+      "currency": "$",
+      "revenue_m": 46720,
+      "sales_growth_yoy_percent": 41.2,
+      "operating_margin_percent": 58.7,
+      "accounting": "Taiwan IFRS"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 53300,
+      "currency": "$",
+      "change_vs_quarter_percent": 14.084,
+      "estimate_currency": "NT$",
+      "fiscal_year": 2026,
+      "analyst_annual_sales_m": 5590000,
+      "reported_fiscal_ytd_m": 3898726.974,
+      "quarters_after_guided_quarter": 0,
+      "required_quarterly_average_m": 1691273.026,
+      "required_average_vs_guidance_percent": -0.216,
+      "interpretation": "The NT$5.59T analyst estimate for 2026 implies roughly NT$542B of December sales. Management’s US$53.3B midpoint implies NT$546B for December at NT$31.8 per US dollar, 2.8% below November.",
+      "ntd_per_usd": 31.8,
+      "october_sales_ntd_m": 586890,
+      "november_sales_ntd_m": 561907,
+      "implied_december_midpoint_ntd_m": 546143,
+      "implied_december_consensus_ntd_m": 542476.026
+    },
+    "cash_flow": {
+      "period": "9M 2026",
+      "currency": "NT$",
+      "operating_cash_m": 2402116.725,
+      "capital_spending_m": 1289970.777,
+      "cash_after_capex_m": 1112145.948,
+      "net_income_m": 2042923.054,
+      "operating_cash_to_profit_percent": 117.58,
+      "after_capex_to_profit_percent": 54.44,
+      "comparability_note": "Cash, consolidated profit and annual sales estimates use NT$. Quarter sales and guidance use US$. Q4 guidance translation assumes NT$31.8 per US$."
+    },
+    "valuation": {
+      "reference_close": 355.06,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 24.13,
+      "forward_pe": 17.14,
+      "pe_at_20pct_estimate_cut": 21.425,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
+      "6-K": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+      "20-F": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+      "November sales": "https://pr.tsmc.com/english/news/3361",
+      "Earnings call": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=3",
+      "A16 licensing": "https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16/",
+      "Price history": "https://stockanalysis.com/stocks/tsm/history/",
+      "Quote": "https://stockanalysis.com/stocks/tsm/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/tsm/forecast/",
+      "TSMC Texas": "https://pr.tsmc.com/english/news/3364",
+      "Samsung Texas": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/",
+      "Texas 6-K": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001046179",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=TSM",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 16,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 88
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 15,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 87
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 15,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 87
+      }
+    }
+  ],
+  "events": [],
+  "news": [
+    {
+      "publisher": "SEMI",
+      "date": "2026-12-17",
+      "url": "https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing",
+      "access": "Industry association statement",
+      "signal": "TSMC plans a $22.6B fab in Texas. Samsung’s additional $96B brings its US commitment to $133B. Follow delivery schedules to judge when equipment suppliers will recognize revenue.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "TSM",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "ASML"
+      ]
+    }
+  ],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

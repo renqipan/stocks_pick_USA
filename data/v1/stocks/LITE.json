@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "ticker": "LITE",
+  "company": "Lumentum",
+  "cik": "0001633978",
+  "sector": "connectivity",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/lite",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/LITE.json",
+  "latest_period": "Q1 2027",
+  "coverage": "comparison",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 691.19,
+    "previous_close": 699.42,
+    "change_percent": -1.18,
+    "forward_pe": 23.61,
+    "trailing_pe": null,
+    "source_url": "https://stockanalysis.com/stocks/lite/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/lite/",
+    "analyst_annual_sales_m": 6660,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/lite/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      577.87,
+      552.29,
+      557.22,
+      582.62,
+      552.6,
+      574.78,
+      575.05,
+      585.28,
+      630.44,
+      699.42,
+      691.19
+    ],
+    "adjusted_close": [
+      577.87,
+      552.29,
+      557.22,
+      582.62,
+      552.6,
+      574.78,
+      575.05,
+      585.28,
+      630.44,
+      699.42,
+      691.19
+    ],
+    "volume": [
+      3759916,
+      3457224,
+      3171715,
+      3315628,
+      3591664,
+      4762377,
+      4387434,
+      3930031,
+      3161557,
+      4188604,
+      5002673
+    ],
+    "source_url": "https://stockanalysis.com/stocks/lite/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/lite/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Sep '26",
+        "revenue_m": 1263,
+        "growth_pct": 136.53,
+        "operating_income_m": 352.9,
+        "net_income_m": 360.3,
+        "eps": 3.54,
+        "operating_margin_pct": 27.941
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jun '26",
+        "revenue_m": 1006,
+        "growth_pct": 109.34,
+        "operating_income_m": 281.3,
+        "net_income_m": -7161,
+        "eps": -84.65,
+        "operating_margin_pct": 27.962
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Mar '26",
+        "revenue_m": 808.4,
+        "growth_pct": 90.12,
+        "operating_income_m": 176,
+        "net_income_m": 142.5,
+        "eps": 1.5,
+        "operating_margin_pct": 21.771
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Dec '25",
+        "revenue_m": 665.5,
+        "growth_pct": 65.46,
+        "operating_income_m": 71.4,
+        "net_income_m": 78.2,
+        "eps": 0.89,
+        "operating_margin_pct": 10.729
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/lite/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 961.2,
+      "capex_m": 604.9,
+      "net_income_m": -6579,
+      "cash_after_capex_m": 356.3
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/lite/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 253.89,
+      "FY 2022": 27
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 6660,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/lite/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001633978",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=LITE",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

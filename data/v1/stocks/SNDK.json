@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "ticker": "SNDK",
+  "company": "Sandisk",
+  "cik": "0002023554",
+  "sector": "memory",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/sndk",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/SNDK.json",
+  "latest_period": "Q1 2027",
+  "coverage": "comparison",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 92.32,
+    "previous_close": 96.55,
+    "change_percent": -4.38,
+    "forward_pe": 3.05,
+    "trailing_pe": 5.94,
+    "source_url": "https://stockanalysis.com/stocks/sndk/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/sndk/",
+    "analyst_annual_sales_m": 49100,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/sndk/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      102.46,
+      90.83,
+      89.6,
+      93.42,
+      85.43,
+      85.59,
+      86.2,
+      82.25,
+      92.01,
+      96.55,
+      92.32
+    ],
+    "adjusted_close": [
+      102.46,
+      90.83,
+      89.6,
+      93.42,
+      85.43,
+      85.59,
+      86.2,
+      82.25,
+      92.01,
+      96.55,
+      92.32
+    ],
+    "volume": [
+      155570832,
+      118543910,
+      90969644,
+      118714204,
+      98438579,
+      92422560,
+      102262744,
+      96883053,
+      106800048,
+      111978573,
+      136393783
+    ],
+    "source_url": "https://stockanalysis.com/stocks/sndk/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/sndk/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Oct '26",
+        "revenue_m": 11031,
+        "growth_pct": 377.95,
+        "operating_income_m": 8780,
+        "net_income_m": 8101,
+        "eps": 6.58,
+        "operating_margin_pct": 79.594
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jul '26",
+        "revenue_m": 8965,
+        "growth_pct": 371.59,
+        "operating_income_m": 7035,
+        "net_income_m": 6903,
+        "eps": 5.5,
+        "operating_margin_pct": 78.472
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Apr '26",
+        "revenue_m": 5950,
+        "growth_pct": 251.03,
+        "operating_income_m": 4164,
+        "net_income_m": 3615,
+        "eps": 2.88,
+        "operating_margin_pct": 69.983
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jan '26",
+        "revenue_m": 3025,
+        "growth_pct": 61.25,
+        "operating_income_m": 1074,
+        "net_income_m": 803,
+        "eps": 0.64,
+        "operating_margin_pct": 35.504
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/sndk/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Oct '26",
+      "operations_m": 17546,
+      "capex_m": 181,
+      "net_income_m": 19422,
+      "cash_after_capex_m": 17365
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/sndk/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 22.6
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 49100,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/sndk/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0002023554",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=SNDK",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

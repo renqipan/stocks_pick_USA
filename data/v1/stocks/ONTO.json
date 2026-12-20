@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ONTO",
+  "company": "Onto Innovation",
+  "cik": "0000704532",
+  "sector": "test",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/onto",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/ONTO.json",
+  "latest_period": "Q3 2026",
+  "coverage": "ten_year",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 188.37,
+    "previous_close": 194.26,
+    "change_percent": -3.03,
+    "forward_pe": 15.68,
+    "trailing_pe": 61.87,
+    "source_url": "https://stockanalysis.com/stocks/onto/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/onto/",
+    "analyst_annual_sales_m": 1490,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/onto/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      188.83,
+      178.15,
+      178.71,
+      180.4,
+      167.99,
+      172.33,
+      165.67,
+      165.15,
+      175.66,
+      194.26,
+      188.37
+    ],
+    "adjusted_close": [
+      188.83,
+      178.15,
+      178.71,
+      180.4,
+      167.99,
+      172.33,
+      165.67,
+      165.15,
+      175.66,
+      194.26,
+      188.37
+    ],
+    "volume": [
+      655903,
+      631741,
+      506381,
+      756190,
+      736900,
+      855815,
+      745192,
+      694044,
+      1032252,
+      1866754,
+      1429509
+    ],
+    "source_url": "https://stockanalysis.com/stocks/onto/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/onto/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 409.75,
+        "growth_pct": 87.79,
+        "operating_income_m": 107.54,
+        "net_income_m": 46.85,
+        "eps": 0.95,
+        "operating_margin_pct": 26.245
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 343.13,
+        "growth_pct": 35.3,
+        "operating_income_m": 78.82,
+        "net_income_m": 60.1,
+        "eps": 1.21,
+        "operating_margin_pct": 22.971
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 291.95,
+        "growth_pct": 9.5,
+        "operating_income_m": 48.91,
+        "net_income_m": 33.75,
+        "eps": 0.67,
+        "operating_margin_pct": 16.753
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Jan '26",
+        "revenue_m": 266.87,
+        "growth_pct": 1.11,
+        "operating_income_m": 55.68,
+        "net_income_m": 10.53,
+        "eps": 0.21,
+        "operating_margin_pct": 20.864
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/onto/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 261.58,
+      "capex_m": 13.93,
+      "net_income_m": 151.23,
+      "cash_after_capex_m": 247.65
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/onto/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 60.22,
+      "FY 2024": 41.8,
+      "FY 2023": 61.94,
+      "FY 2022": 15.1,
+      "FY 2021": 35.04
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 1490,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/onto/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": {
+    "ticker": "ONTO",
+    "company": "Onto Innovation",
+    "vertical": "Chip inspection",
+    "reference_price": 188.37,
+    "reference_date": "2026-12-18",
+    "quote_url": "https://stockanalysis.com/stocks/onto/history/",
+    "quarter": "Q3 2026",
+    "quarterly_revenue_m": 409.748,
+    "quarterly_growth_percent": 87.8,
+    "quarterly_net_income_m": 46.846,
+    "quarterly_net_margin_percent": 11.432880697404258,
+    "quarterly_weighted_average_shares_m": 49.256,
+    "share_basis": "Diluted weighted average",
+    "subsequent_share_adjustment_m": 0,
+    "starting_shares_m": 49.256,
+    "assumed_terminal_diluted_shares_m": 60.042789151261765,
+    "assumed_terminal_net_margin": 0.2,
+    "terminal_pe": 25,
+    "baseline_revenue_b": 1.311692,
+    "baseline_basis": "Latest four reported quarters. FY sales plus current year to date less the prior-year period.",
+    "revenue_bridge_m": {
+      "annual": 1005.263,
+      "current_ytd": 1044.826,
+      "prior_ytd": 738.397
+    },
+    "technology_thesis": "Stacking more chips makes defects costlier. Manufacturers use Onto’s inspection and measurement systems to catch faults before assembly.",
+    "milestones": [
+      "Track conversion of $1.5B of reported backlog. Even the $4B upper end of management’s undated sales scenarios is below the tenfold hurdle."
+    ],
+    "failure": "Nine-month operating cash fell from $233.3M to $166.6M. Convertible debt could dilute shareholders.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-ex99_1.htm",
+      "https://www.sec.gov/Archives/edgar/data/704532/000119312526453859/onto-20260930.htm",
+      "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
+      "https://stockanalysis.com/stocks/onto/transcripts/730629-investor-day-2026/"
+    ],
+    "filing_links": {
+      "Results": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-ex99_1.htm",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453859/onto-20260930.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm"
+    },
+    "ten_x_share_price": 1883.7,
+    "required_eps": 75.348,
+    "required_net_income_b": 4.524104076969272,
+    "required_revenue_b": 22.62052038484636,
+    "required_revenue_cagr_percent": 32.943488960689834,
+    "required_revenue_b_at_20_pe": 28.275650481057948,
+    "scenarios": [
+      {
+        "label": "Slower growth",
+        "revenue_cagr_percent": 10.0,
+        "revenue_b": 3.402191234973492,
+        "net_margin": 0.12,
+        "annual_share_growth_percent": 3.0,
+        "diluted_shares_m": 66.19594518097408,
+        "pe": 18,
+        "net_income_b": 0.408262948196819,
+        "share_price": 111.01485215524805,
+        "price_multiple": 0.5893446523079474,
+        "annualized_price_return_percent": -5.150087472161768
+      },
+      {
+        "label": "Starting illustration",
+        "revenue_cagr_percent": 20.0,
+        "revenue_b": 8.121651131370697,
+        "net_margin": 0.2,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 60.042789151261765,
+        "pe": 25,
+        "net_income_b": 1.6243302262741395,
+        "share_price": 676.3219402508407,
+        "price_multiple": 3.590390934070397,
+        "annualized_price_return_percent": 13.63553837523428
+      },
+      {
+        "label": "Higher growth",
+        "revenue_cagr_percent": 30.0,
+        "revenue_b": 18.08278808903986,
+        "net_margin": 0.25,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 60.042789151261765,
+        "pe": 30,
+        "net_income_b": 4.520697022259965,
+        "share_price": 2258.737686654401,
+        "price_multiple": 11.990962927506509,
+        "annualized_price_return_percent": 28.199226850111337
+      }
+    ],
+    "reported_evidence": "Q3 sales grew 87.8% to $409.7M. Net income was $46.8M after a $40.8M unrealized loss on the Rigaku investment.",
+    "valuation_warning": "Convertible notes due in 2031 had a $1.47B carrying value. Their eventual impact on per-share earnings is uncertain.",
+    "cash_flow": {
+      "period": "9M 2026",
+      "operating_m": 166.579,
+      "capex_m": 8.803
+    },
+    "research_rank": 2,
+    "selection": "Speculative research shortlist",
+    "market_size_status": "No independently verified forecast for the 2036 addressable market. The sales threshold tests feasibility.",
+    "required_revenue_b_no_dilution": 18.55670544,
+    "implied_market_b_at_20pct_share": 113.10260192423179
+  },
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000704532",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=ONTO",
+  "score_history": [],
+  "events": [],
+  "news": [
+    {
+      "publisher": "TechInsights",
+      "date": "2026-12-15",
+      "url": "https://www.techinsights.com/blog/panel-level-packaging-carbon-footprint-ai",
+      "access": "Public packaging analysis, latest relevant article reviewed",
+      "signal": "A 600 mm panel holds 81 large AI packages versus 12 on a 300 mm wafer in this example. Warping can damage many packages at once, increasing the value of early inspection.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "ONTO",
+        "KLAC"
+      ]
+    }
+  ]
+}

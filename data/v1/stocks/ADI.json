@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ADI",
+  "company": "Analog Devices",
+  "cik": "0000006281",
+  "sector": "analog",
+  "score": 79,
+  "url": "https://investai-three.vercel.app/stocks/adi",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/ADI.json",
+  "latest_period": "Q4 2026",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 367.15,
+    "previous_close": 362.86,
+    "change_percent": 1.18,
+    "forward_pe": 21.64,
+    "trailing_pe": 35.96,
+    "source_url": "https://stockanalysis.com/stocks/adi/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/adi/",
+    "analyst_annual_sales_m": 18840,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/adi/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      350.09,
+      339.26,
+      338.2,
+      345.51,
+      327.89,
+      338.61,
+      326.83,
+      323.19,
+      339.24,
+      362.86,
+      367.15
+    ],
+    "adjusted_close": [
+      348.99,
+      339.26,
+      338.2,
+      345.51,
+      327.89,
+      338.61,
+      326.83,
+      323.19,
+      339.24,
+      362.86,
+      367.15
+    ],
+    "volume": [
+      4085394,
+      4001425,
+      3475642,
+      4084365,
+      4552302,
+      4840943,
+      3656097,
+      3300702,
+      5481831,
+      5220839,
+      11482658
+    ],
+    "source_url": "https://stockanalysis.com/stocks/adi/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/adi/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q4 2026",
+        "ending": "Oct '26",
+        "revenue_m": 4373,
+        "growth_pct": 42.17,
+        "operating_income_m": 1863,
+        "net_income_m": 1650,
+        "eps": 3.39,
+        "operating_margin_pct": 42.602
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Aug '26",
+        "revenue_m": 4022,
+        "growth_pct": 39.63,
+        "operating_income_m": 1589,
+        "net_income_m": 1340,
+        "eps": 2.74,
+        "operating_margin_pct": 39.508
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "May '26",
+        "revenue_m": 3623,
+        "growth_pct": 37.25,
+        "operating_income_m": 1380,
+        "net_income_m": 1176,
+        "eps": 2.4,
+        "operating_margin_pct": 38.09
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Jan '26",
+        "revenue_m": 3160,
+        "growth_pct": 30.42,
+        "operating_income_m": 1045,
+        "net_income_m": 830.83,
+        "eps": 1.69,
+        "operating_margin_pct": 33.07
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/adi/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2026",
+      "ending": "Oct '26",
+      "operations_m": 6186,
+      "capex_m": 732.91,
+      "net_income_m": 4997,
+      "cash_after_capex_m": 5453.09
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/adi/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 40.44,
+      "FY 2025": 50.8,
+      "FY 2024": 68.46,
+      "FY 2023": 24.14,
+      "FY 2022": 27.11
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 18840,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/adi/forecast/",
+    "note": null,
+    "previous_sales_m": 18840,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "ADI",
+    "company": "Analog Devices",
+    "previous_score": 79,
+    "score": 79,
+    "change": 0,
+    "factor_changes": {},
+    "meets_score_threshold": false,
+    "fresh_entry": false,
+    "headline": "Inventory and collections slowed",
+    "score_rationale": "Industrial revenue rose 55% and contributed half of sales. Inventory days rose from 133 to 138 and collection days from 46 to 49 over the year. Two distributors accounted for 42% of FY26 sales.",
+    "cash_quality": "Cash after investment exceeded annual earnings by 9%. The Q1 midpoint implies only 0.6% more sales than Q4, a 40.3% operating margin and an 11.2% decline in GAAP earnings per share to $3.02.",
+    "upgrade_test": "Look for Q1 sales at or above $4.4B and inventory and collections moving back toward 133 and 46 days.",
+    "downside_test": "If sales fall below $4.25B while channel inventory rises, shipments may be running ahead of end demand.",
+    "latest_quarter": {
+      "period": "Q4 FY26",
+      "end": "2026-10-31",
+      "currency": "$",
+      "revenue_m": 4373.42,
+      "sales_growth_yoy_percent": 42.2,
+      "operating_margin_percent": 42.7,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 4400,
+      "currency": "$",
+      "change_vs_quarter_percent": 0.608,
+      "estimate_currency": "$",
+      "fiscal_year": 2027,
+      "analyst_annual_sales_m": 18840,
+      "reported_fiscal_ytd_m": 0,
+      "quarters_after_guided_quarter": 3,
+      "required_quarterly_average_m": 4813.3333,
+      "required_average_vs_guidance_percent": 9.394,
+      "interpretation": "To reach the FY27 sales estimate of $18.84B, Q2 through Q4 would need to average $4.81B per quarter, 9.4% above the midpoint for the coming quarter."
+    },
+    "cash_flow": {
+      "period": "FY26",
+      "currency": "$",
+      "operating_cash_m": 6185.545,
+      "capital_spending_m": 732.91,
+      "cash_after_capex_m": 5452.635,
+      "net_income_m": 4997.425,
+      "operating_cash_to_profit_percent": 123.77,
+      "after_capex_to_profit_percent": 109.11,
+      "comparability_note": "Investment uses reported net additions to property, plant and equipment."
+    },
+    "valuation": {
+      "reference_close": 367.15,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 35.96,
+      "forward_pe": 21.64,
+      "pe_at_20pct_estimate_cut": 27.05,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/adi-20260801.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+      "Price history": "https://stockanalysis.com/stocks/adi/history/",
+      "Quote": "https://stockanalysis.com/stocks/adi/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/adi/forecast/"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000006281",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=ADI",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 12,
+        "supply_chain_moat_and_diffusion": 15,
+        "valuation_and_reaction_gap": 10,
+        "financial_quality_and_positioning_risk": 12,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 79
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 12,
+        "supply_chain_moat_and_diffusion": 15,
+        "valuation_and_reaction_gap": 10,
+        "financial_quality_and_positioning_risk": 12,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 79
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 12,
+        "supply_chain_moat_and_diffusion": 15,
+        "valuation_and_reaction_gap": 10,
+        "financial_quality_and_positioning_risk": 12,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 79
+      }
+    }
+  ],
+  "events": [],
+  "news": [],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

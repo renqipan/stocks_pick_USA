@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare archived watchlist observations with SOXX and SPY. Historical entries are research references and do not establish trades.">
+  <title>Research history · SiliconScope</title>
+  <link rel="icon" href="/assets/silicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script>
+    try { if (localStorage.getItem('silicon-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+  </script>
+  <script defer src="/catalog.js"></script>
+  <script defer src="/site.js"></script>
+  <link rel="canonical" href="https://investai-three.vercel.app/history">
+  <link rel="alternate" type="application/rss+xml" title="SiliconScope research" href="/feed.xml">
+  <link rel="alternate" type="application/json" title="Research data" href="/data/v1/history.json">
+  <meta property="og:title" content="Research history · SiliconScope">
+  <meta property="og:description" content="Compare archived watchlist observations with SOXX and SPY. Historical entries are research references and do not establish trades.">
+  <meta property="og:url" content="https://investai-three.vercel.app/history">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://investai-three.vercel.app/history", "name": "Research history", "description": "Compare archived watchlist observations with SOXX and SPY. Historical entries are research references and do not establish trades.", "dateModified": "2026-12-20T09:53:00+08:00"}</script>
+</head>
+<body>
+  <!-- Icons from Lucide. License in assets/lucide-license.txt -->
+  <svg aria-hidden="true" class="library" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-ArrowDownRight" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
+    <symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-Cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-Cpu" viewBox="0 0 24 24"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+    <symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-Gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+    <symbol id="i-Landmark" viewBox="0 0 24 24"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></symbol>
+    <symbol id="i-Layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+    <symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+    <symbol id="i-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-Server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+    <symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-Zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  </svg>
+  <a href="#content" class="skip">Skip to report</a>
+  <header class="header">
+    <div class="shell bar">
+      <a href="/" class="brand"><img src="/assets/silicon.svg" width="32" height="32" alt="">SiliconScope</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="/">Overview</a><a href="/#today">Stock screen</a><a href="/stocks">Companies</a><a href="/sectors">Sectors</a>
+        <div class="more">
+          <button id="more-button" aria-controls="more-links" aria-expanded="false">Research <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"></use></svg></button>
+          <div id="more-links"><a href="/rankings">Rankings</a><a aria-current="page" href="/history">History</a><a href="/#prices">Markets</a><a href="/#capital">Capital flow</a><a href="/#scores">Conviction scores</a><a href="/#news">News &amp; research</a><a href="/#chain">Supply chain</a><a href="/#longterm">10x research</a><a href="/methodology">Methodology</a><a href="/data">Data &amp; API</a></div>
+        </div>
+      </nav>
+      <div class="actions">
+        <button class="search-open" aria-label="Search report" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><span>Search</span><kbd>⌘ K</kbd></button>
+        <button id="theme" aria-label="Switch theme" class="icon-button"><svg class="icon" aria-hidden="true"><use href="#i-Sun"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-Moon"></use></svg></button>
+        <button id="menu" aria-label="Toggle navigation" class="icon-button" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-Menu"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="content" tabindex="-1" class="shell library-page">
+<header class="lib-head">
+    <div class="edition"><span><i></i>Dated archive</span><time datetime="2026-12-20">December 20, 2026</time></div>
+    <div class="lib-row"><h1>Research history</h1></div>
+    <p>Compare archived watchlist observations with SOXX and SPY. Historical entries are research references and do not establish trades.</p></header><style>
+#decision-history { margin-bottom: 38px; font-variant-numeric: tabular-nums; }
+#decision-history section { margin-top: 32px; }
+#decision-history h2 { margin-bottom: 12px; }
+#decision-history p { max-width: 870px; }
+#decision-history .hist-links { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; }
+#decision-history .hist-filters { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0; }
+#decision-history label { flex: 1 1 140px; min-width: 0; color: var(--mute); font-size: 12px; }
+#decision-history select, #decision-history button {
+  display: block; margin: 4px 0 0; padding: 10px 12px; color: var(--ink); background: var(--panel);
+  font: 500 14px/1.4 Inter, sans-serif; border: 1px solid var(--line); border-radius: 9px; cursor: pointer;
+}
+#decision-history select { width: 100%; min-height: 42px; }
+#decision-history button { margin: 12px auto 18px; }
+#decision-history :is(button,select):hover { border-color: var(--accent); }
+#decision-history .hist-stats { display: grid; grid-template-columns: repeat(3,1fr); padding: 20px 0; }
+#decision-history .hist-stats div { color: var(--body); font-size: 13px; padding: 0 22px; }
+#decision-history .hist-stats div + div { border-left: 1px solid var(--line); }
+#decision-history .hist-stats strong { display: block; margin-top: 5px; color: var(--ink); font-size: clamp(20px, 2vw, 27px); line-height: 1.2; letter-spacing: -.04em; }
+#decision-history .hist-caption, #decision-history td small { color: var(--mute); font-size: 13px; }
+#decision-history .hist-caption { margin: 16px 0 0; }
+#decision-history td small { display: block; margin-top: 3px; font-weight: 430; }
+#decision-history td a { font-weight: 600; }
+#decision-history .hist-positive { color: var(--green); }
+#decision-history .hist-negative { color: var(--red); }
+#decision-history .hist-method { padding: 17px 20px; margin-top: 18px; }
+#decision-history .hist-method p { margin-top: 10px; font-size: 14px; }
+#decision-history summary { color: var(--ink); font-weight: 550; }
+#decision-history summary:hover { color: var(--accent); }
+@media (min-width:821px) {
+  #decision-history :is(th,td) { padding: 14px clamp(10px,1.6vw,20px); }
+  #decision-history #comparisons :is(th,td):nth-child(n+3) { text-align: right; }
+  #decision-history #decisions td:nth-child(3) { width: 27%; }
+  #decision-history #decisions td:nth-child(4) { width: 12%; }
+}
+@media (max-width:820px) {
+  #decision-history .table-wrap { border: 0; background: none; border-radius: 0; }
+  #decision-history tr { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px 10px; }
+  #decision-history tr td { padding: 0; margin: 0; border: 0; }
+  #decision-history tr td:first-child { grid-column: 1/-1; display: flex; align-items: baseline; gap: 10px; }
+  #decision-history #comparisons tr td:nth-child(-n+3) { grid-column: 1/-1; }
+  #decision-history #comparisons tr td:nth-child(-n+3) small { display: inline; margin-left: 8px; }
+  #decision-history tr td small { font-size: 12px; }
+  #decision-history .hist-stats div { padding: 0 10px; font-size: 12px; }
+  #decision-history .hist-stats { padding: 14px 0; }
+}
+@media (max-width:660px) {
+  #decision-history .hist-filters { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #decision-history .hist-stats { align-items: end; }
+  #decision-history select { padding-inline: 7px; font-size: 13px; }
+  #decision-history #comparisons tr td:first-child { justify-content: space-between; }
+  #decision-history #comparisons tr td:nth-child(2) small { display: block; margin-left: 0; }
+}
+@media (max-width:380px) {
+  #decision-history #comparisons tr td:nth-child(3) small { display: block; margin-left: 0; }
+  #decision-history .hist-stats div { padding-inline: 7px; }
+}
+</style>
+<div id="decision-history">
+<p class="hist-links"><a href="#comparisons">Return comparisons</a><a href="#decisions">Review archive</a><a href="/data/v1/history.json">History JSON</a></p>
+<section id="comparisons" aria-labelledby="hist-return-title">
+<h2 id="hist-return-title">Watchlist returns</h2>
+<p>How did each stock move after its review? Compare split-adjusted price changes through 2026-12-18 with the semiconductor sector and the S&amp;P 500. These are reference returns. No trades are assumed.</p>
+<div class="hist-filters" hidden><label>Horizon<select id="perf-window"><option value="1w">1 week</option><option value="1m">1 month</option><option value="3m">3 months</option><option value="6m">6 months</option><option value="12m">12 months</option></select></label><label>Stock<select id="perf-ticker"><option value="">All stocks</option><option value="AMAT">AMAT</option><option value="ASML">ASML</option><option value="AVGO">AVGO</option><option value="CRDO">CRDO</option><option value="FORM">FORM</option><option value="KLAC">KLAC</option><option value="LRCX">LRCX</option><option value="MU">MU</option><option value="NVDA">NVDA</option><option value="ONTO">ONTO</option><option value="TSM">TSM</option></select></label><label>Watchlist<select id="perf-list"><option value="">All lists</option><option value="Short term">Short term</option><option value="2–3 years">2–3 years</option><option value="10× research">10× research</option><option value="Buy watchlist">Buy watchlist</option></select></label><label>Sort by<select id="perf-sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="stock">Best return</option><option value="worst">Worst return</option><option value="vsSOXX">Best vs. SOXX</option><option value="vsSPY">Best vs. SPY</option></select></label></div>
+<div class="hist-stats panel" hidden aria-live="polite">
+<div>Complete windows<strong id="perf-n"></strong></div>
+<div>Beat SOXX<strong id="perf-soxx"></strong></div>
+<div>Beat SPY<strong id="perf-spy"></strong></div>
+</div>
+<noscript><p>Showing all completed one-week comparisons. Other horizons are available in the history JSON.</p></noscript>
+<p id="perf-caption" class="hist-caption" role="status"></p>
+<div class="table-wrap"><table aria-label="Watchlist returns and differences from benchmarks">
+<thead><tr><th>Stock / list</th><th>Review / window</th><th>Stock / USD closes</th><th>SOXX / stock lead</th><th>SPY / stock lead</th></tr></thead>
+<tbody><tr data-day="2026-12-20" data-symbol="AMAT" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-20<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-20" data-symbol="TSM" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/TSM/history/">TSM</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-20<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-20" data-symbol="LRCX" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/LRCX/history/">LRCX</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-20<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-20" data-symbol="AMAT" data-group="2–3 years" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>2–3 years</small></td>
+<td data-label="Review and window">2026-12-20<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-20" data-symbol="CRDO" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/CRDO/history/">CRDO</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-20<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-20" data-symbol="ONTO" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/ONTO/history/">ONTO</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-20<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-20" data-symbol="FORM" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/FORM/history/">FORM</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-20<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-17" data-symbol="AMAT" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-17<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-17" data-symbol="TSM" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/TSM/history/">TSM</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-17<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-17" data-symbol="LRCX" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/LRCX/history/">LRCX</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-17<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-17" data-symbol="AMAT" data-group="2–3 years" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>2–3 years</small></td>
+<td data-label="Review and window">2026-12-17<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-17" data-symbol="CRDO" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/CRDO/history/">CRDO</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-17<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-17" data-symbol="ONTO" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/ONTO/history/">ONTO</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-17<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-17" data-symbol="FORM" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/FORM/history/">FORM</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-17<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-15" data-symbol="TSM" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/TSM/history/">TSM</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-15<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-15" data-symbol="AMAT" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-15<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-15" data-symbol="LRCX" data-group="Short term" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/LRCX/history/">LRCX</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-15<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-15" data-symbol="TSM" data-group="2–3 years" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/TSM/history/">TSM</a><small>2–3 years</small></td>
+<td data-label="Review and window">2026-12-15<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-15" data-symbol="AMAT" data-group="2–3 years" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>2–3 years</small></td>
+<td data-label="Review and window">2026-12-15<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-15" data-symbol="CRDO" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/CRDO/history/">CRDO</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-15<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-15" data-symbol="ONTO" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/ONTO/history/">ONTO</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-15<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-15" data-symbol="FORM" data-group="10× research" data-periods="{&quot;1w&quot;:&quot;pending&quot;,&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}" hidden>
+<td><a href="https://finance.yahoo.com/quote/FORM/history/">FORM</a><small>10× research</small></td>
+<td data-label="Review and window">2026-12-15<small></small></td>
+<td data-label="Stock"><strong></strong><small></small></td>
+<td data-label="SOXX"><span></span><small></small></td>
+<td data-label="SPY"><span></span><small></small></td>
+</tr><tr data-day="2026-12-10" data-symbol="TSM" data-group="Short term" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-12-11 → 2026-12-18&quot;,&quot;quotes&quot;:&quot;$330.97 → $355.06&quot;,&quot;stock&quot;:7.2786,&quot;soxx&quot;:11.2075,&quot;spy&quot;:3.1335,&quot;vsSOXX&quot;:-3.9289,&quot;vsSPY&quot;:4.1451},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/TSM/history/">TSM</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-10<small>2026-12-11 → 2026-12-18</small></td>
+<td data-label="Stock"><strong>+7.28%</strong><small>$330.97 → $355.06</small></td>
+<td data-label="SOXX"><span>+11.21%</span><small>-3.93 pp</small></td>
+<td data-label="SPY"><span>+3.13%</span><small>+4.15 pp</small></td>
+</tr><tr data-day="2026-12-10" data-symbol="LRCX" data-group="Short term" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-12-11 → 2026-12-18&quot;,&quot;quotes&quot;:&quot;$182.15 → $197.18&quot;,&quot;stock&quot;:8.2514,&quot;soxx&quot;:11.2075,&quot;spy&quot;:3.1335,&quot;vsSOXX&quot;:-2.956,&quot;vsSPY&quot;:5.118},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/LRCX/history/">LRCX</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-10<small>2026-12-11 → 2026-12-18</small></td>
+<td data-label="Stock"><strong>+8.25%</strong><small>$182.15 → $197.18</small></td>
+<td data-label="SOXX"><span>+11.21%</span><small>-2.96 pp</small></td>
+<td data-label="SPY"><span>+3.13%</span><small>+5.12 pp</small></td>
+</tr><tr data-day="2026-12-10" data-symbol="KLAC" data-group="Short term" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-12-11 → 2026-12-18&quot;,&quot;quotes&quot;:&quot;$142.10 → $152.82&quot;,&quot;stock&quot;:7.544,&quot;soxx&quot;:11.2075,&quot;spy&quot;:3.1335,&quot;vsSOXX&quot;:-3.6635,&quot;vsSPY&quot;:4.4105},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-10<small>2026-12-11 → 2026-12-18</small></td>
+<td data-label="Stock"><strong>+7.54%</strong><small>$142.10 → $152.82</small></td>
+<td data-label="SOXX"><span>+11.21%</span><small>-3.66 pp</small></td>
+<td data-label="SPY"><span>+3.13%</span><small>+4.41 pp</small></td>
+</tr><tr data-day="2026-12-09" data-symbol="LRCX" data-group="Short term" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-12-10 → 2026-12-17&quot;,&quot;quotes&quot;:&quot;$177.87 → $199.65&quot;,&quot;stock&quot;:12.2449,&quot;soxx&quot;:15.5663,&quot;spy&quot;:2.2232,&quot;vsSOXX&quot;:-3.3214,&quot;vsSPY&quot;:10.0217},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/LRCX/history/">LRCX</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-09<small>2026-12-10 → 2026-12-17</small></td>
+<td data-label="Stock"><strong>+12.24%</strong><small>$177.87 → $199.65</small></td>
+<td data-label="SOXX"><span>+15.57%</span><small>-3.32 pp</small></td>
+<td data-label="SPY"><span>+2.22%</span><small>+10.02 pp</small></td>
+</tr><tr data-day="2026-12-09" data-symbol="TSM" data-group="Short term" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-12-10 → 2026-12-17&quot;,&quot;quotes&quot;:&quot;$324.26 → $357.07&quot;,&quot;stock&quot;:10.1184,&quot;soxx&quot;:15.5663,&quot;spy&quot;:2.2232,&quot;vsSOXX&quot;:-5.4478,&quot;vsSPY&quot;:7.8953},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/TSM/history/">TSM</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-09<small>2026-12-10 → 2026-12-17</small></td>
+<td data-label="Stock"><strong>+10.12%</strong><small>$324.26 → $357.07</small></td>
+<td data-label="SOXX"><span>+15.57%</span><small>-5.45 pp</small></td>
+<td data-label="SPY"><span>+2.22%</span><small>+7.90 pp</small></td>
+</tr><tr data-day="2026-12-09" data-symbol="KLAC" data-group="Short term" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-12-10 → 2026-12-17&quot;,&quot;quotes&quot;:&quot;$136.25 → $151.30&quot;,&quot;stock&quot;:11.0459,&quot;soxx&quot;:15.5663,&quot;spy&quot;:2.2232,&quot;vsSOXX&quot;:-4.5204,&quot;vsSPY&quot;:8.8227},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Short term</small></td>
+<td data-label="Review and window">2026-12-09<small>2026-12-10 → 2026-12-17</small></td>
+<td data-label="Stock"><strong>+11.05%</strong><small>$136.25 → $151.30</small></td>
+<td data-label="SOXX"><span>+15.57%</span><small>-4.52 pp</small></td>
+<td data-label="SPY"><span>+2.22%</span><small>+8.82 pp</small></td>
+</tr><tr data-day="2026-11-23" data-symbol="TSM" data-group="2–3 years" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-11-24 → 2026-12-01&quot;,&quot;quotes&quot;:&quot;$349.20 → $378.32&quot;,&quot;stock&quot;:8.3391,&quot;soxx&quot;:12.6263,&quot;spy&quot;:2.8201,&quot;vsSOXX&quot;:-4.2873,&quot;vsSPY&quot;:5.519},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/TSM/history/">TSM</a><small>2–3 years</small></td>
+<td data-label="Review and window">2026-11-23<small>2026-11-24 → 2026-12-01</small></td>
+<td data-label="Stock"><strong>+8.34%</strong><small>$349.20 → $378.32</small></td>
+<td data-label="SOXX"><span>+12.63%</span><small>-4.29 pp</small></td>
+<td data-label="SPY"><span>+2.82%</span><small>+5.52 pp</small></td>
+</tr><tr data-day="2026-11-23" data-symbol="ASML" data-group="2–3 years" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-11-24 → 2026-12-01&quot;,&quot;quotes&quot;:&quot;$1,336.06 → $1,332.50&quot;,&quot;stock&quot;:-0.2665,&quot;soxx&quot;:12.6263,&quot;spy&quot;:2.8201,&quot;vsSOXX&quot;:-12.8928,&quot;vsSPY&quot;:-3.0865},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/ASML/history/">ASML</a><small>2–3 years</small></td>
+<td data-label="Review and window">2026-11-23<small>2026-11-24 → 2026-12-01</small></td>
+<td data-label="Stock"><strong>-0.27%</strong><small>$1,336.06 → $1,332.50</small></td>
+<td data-label="SOXX"><span>+12.63%</span><small>-12.89 pp</small></td>
+<td data-label="SPY"><span>+2.82%</span><small>-3.09 pp</small></td>
+</tr><tr data-day="2026-11-23" data-symbol="MU" data-group="2–3 years" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-11-24 → 2026-12-01&quot;,&quot;quotes&quot;:&quot;$629.79 → $731.58&quot;,&quot;stock&quot;:16.1625,&quot;soxx&quot;:12.6263,&quot;spy&quot;:2.8201,&quot;vsSOXX&quot;:3.5362,&quot;vsSPY&quot;:13.3425},&quot;1m&quot;:&quot;pending&quot;,&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>2–3 years</small></td>
+<td data-label="Review and window">2026-11-23<small>2026-11-24 → 2026-12-01</small></td>
+<td data-label="Stock"><strong>+16.16%</strong><small>$629.79 → $731.58</small></td>
+<td data-label="SOXX"><span>+12.63%</span><small>+3.54 pp</small></td>
+<td data-label="SPY"><span>+2.82%</span><small>+13.34 pp</small></td>
+</tr><tr data-day="2026-10-27" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-10-28 → 2026-11-04&quot;,&quot;quotes&quot;:&quot;$983.23 → $795.23&quot;,&quot;stock&quot;:-19.1207,&quot;soxx&quot;:-13.7027,&quot;spy&quot;:-0.7121,&quot;vsSOXX&quot;:-5.4179,&quot;vsSPY&quot;:-18.4085},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-10-28 → 2026-11-30&quot;,&quot;quotes&quot;:&quot;$983.23 → $690.46&quot;,&quot;stock&quot;:-29.7763,&quot;soxx&quot;:-20.7323,&quot;spy&quot;:-5.1003,&quot;vsSOXX&quot;:-9.0441,&quot;vsSPY&quot;:-24.6761},&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-10-27<small>2026-10-28 → 2026-11-04</small></td>
+<td data-label="Stock"><strong>-19.12%</strong><small>$983.23 → $795.23</small></td>
+<td data-label="SOXX"><span>-13.70%</span><small>-5.42 pp</small></td>
+<td data-label="SPY"><span>-0.71%</span><small>-18.41 pp</small></td>
+</tr><tr data-day="2026-10-27" data-symbol="ASML" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-10-28 → 2026-11-04&quot;,&quot;quotes&quot;:&quot;$1,662.85 → $1,496.30&quot;,&quot;stock&quot;:-10.0159,&quot;soxx&quot;:-13.7027,&quot;spy&quot;:-0.7121,&quot;vsSOXX&quot;:3.6868,&quot;vsSPY&quot;:-9.3038},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-10-28 → 2026-11-30&quot;,&quot;quotes&quot;:&quot;$1,662.85 → $1,316.13&quot;,&quot;stock&quot;:-20.8509,&quot;soxx&quot;:-20.7323,&quot;spy&quot;:-5.1003,&quot;vsSOXX&quot;:-0.1187,&quot;vsSPY&quot;:-15.7507},&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/ASML/history/">ASML</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-10-27<small>2026-10-28 → 2026-11-04</small></td>
+<td data-label="Stock"><strong>-10.02%</strong><small>$1,662.85 → $1,496.30</small></td>
+<td data-label="SOXX"><span>-13.70%</span><small>+3.69 pp</small></td>
+<td data-label="SPY"><span>-0.71%</span><small>-9.30 pp</small></td>
+</tr><tr data-day="2026-10-27" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-10-28 → 2026-11-04&quot;,&quot;quotes&quot;:&quot;$215.38 → $200.13&quot;,&quot;stock&quot;:-7.0805,&quot;soxx&quot;:-13.7027,&quot;spy&quot;:-0.7121,&quot;vsSOXX&quot;:6.6222,&quot;vsSPY&quot;:-6.3684},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-10-28 → 2026-11-30&quot;,&quot;quotes&quot;:&quot;$215.38 → $152.55&quot;,&quot;stock&quot;:-29.1717,&quot;soxx&quot;:-20.7323,&quot;spy&quot;:-5.1003,&quot;vsSOXX&quot;:-8.4394,&quot;vsSPY&quot;:-24.0714},&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-10-27<small>2026-10-28 → 2026-11-04</small></td>
+<td data-label="Stock"><strong>-7.08%</strong><small>$215.38 → $200.13</small></td>
+<td data-label="SOXX"><span>-13.70%</span><small>+6.62 pp</small></td>
+<td data-label="SPY"><span>-0.71%</span><small>-6.37 pp</small></td>
+</tr><tr data-day="2026-10-27" data-symbol="LRCX" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-10-28 → 2026-11-04&quot;,&quot;quotes&quot;:&quot;$253.82 → $221.43&quot;,&quot;stock&quot;:-12.761,&quot;soxx&quot;:-13.7027,&quot;spy&quot;:-0.7121,&quot;vsSOXX&quot;:0.9417,&quot;vsSPY&quot;:-12.0489},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-10-28 → 2026-11-30&quot;,&quot;quotes&quot;:&quot;$253.82 → $198.08&quot;,&quot;stock&quot;:-21.9604,&quot;soxx&quot;:-20.7323,&quot;spy&quot;:-5.1003,&quot;vsSOXX&quot;:-1.2282,&quot;vsSPY&quot;:-16.8602},&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/LRCX/history/">LRCX</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-10-27<small>2026-10-28 → 2026-11-04</small></td>
+<td data-label="Stock"><strong>-12.76%</strong><small>$253.82 → $221.43</small></td>
+<td data-label="SOXX"><span>-13.70%</span><small>+0.94 pp</small></td>
+<td data-label="SPY"><span>-0.71%</span><small>-12.05 pp</small></td>
+</tr><tr data-day="2026-10-15" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-10-16 → 2026-10-23&quot;,&quot;quotes&quot;:&quot;$878.84 → $877.55&quot;,&quot;stock&quot;:-0.1468,&quot;soxx&quot;:-3.0767,&quot;spy&quot;:-0.4297,&quot;vsSOXX&quot;:2.93,&quot;vsSPY&quot;:0.283},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-10-16 → 2026-11-16&quot;,&quot;quotes&quot;:&quot;$878.84 → $719.02&quot;,&quot;stock&quot;:-18.1853,&quot;soxx&quot;:-14.1311,&quot;spy&quot;:-3.0527,&quot;vsSOXX&quot;:-4.0542,&quot;vsSPY&quot;:-15.1326},&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-10-15<small>2026-10-16 → 2026-10-23</small></td>
+<td data-label="Stock"><strong>-0.15%</strong><small>$878.84 → $877.55</small></td>
+<td data-label="SOXX"><span>-3.08%</span><small>+2.93 pp</small></td>
+<td data-label="SPY"><span>-0.43%</span><small>+0.28 pp</small></td>
+</tr><tr data-day="2026-10-15" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-10-16 → 2026-10-23&quot;,&quot;quotes&quot;:&quot;$328.75 → $321.68&quot;,&quot;stock&quot;:-2.1506,&quot;soxx&quot;:-3.0767,&quot;spy&quot;:-0.4297,&quot;vsSOXX&quot;:0.9262,&quot;vsSPY&quot;:-1.7208},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-10-16 → 2026-11-16&quot;,&quot;quotes&quot;:&quot;$328.75 → $333.40&quot;,&quot;stock&quot;:1.4144,&quot;soxx&quot;:-14.1311,&quot;spy&quot;:-3.0527,&quot;vsSOXX&quot;:15.5455,&quot;vsSPY&quot;:4.4672},&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-10-15<small>2026-10-16 → 2026-10-23</small></td>
+<td data-label="Stock"><strong>-2.15%</strong><small>$328.75 → $321.68</small></td>
+<td data-label="SOXX"><span>-3.08%</span><small>+0.93 pp</small></td>
+<td data-label="SPY"><span>-0.43%</span><small>-1.72 pp</small></td>
+</tr><tr data-day="2026-10-15" data-symbol="ASML" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-10-16 → 2026-10-23&quot;,&quot;quotes&quot;:&quot;$1,641.52 → $1,571.80&quot;,&quot;stock&quot;:-4.2473,&quot;soxx&quot;:-3.0767,&quot;spy&quot;:-0.4297,&quot;vsSOXX&quot;:-1.1705,&quot;vsSPY&quot;:-3.8175},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-10-16 → 2026-11-16&quot;,&quot;quotes&quot;:&quot;$1,641.52 → $1,406.79&quot;,&quot;stock&quot;:-14.2996,&quot;soxx&quot;:-14.1311,&quot;spy&quot;:-3.0527,&quot;vsSOXX&quot;:-0.1685,&quot;vsSPY&quot;:-11.2468},&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/ASML/history/">ASML</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-10-15<small>2026-10-16 → 2026-10-23</small></td>
+<td data-label="Stock"><strong>-4.25%</strong><small>$1,641.52 → $1,571.80</small></td>
+<td data-label="SOXX"><span>-3.08%</span><small>-1.17 pp</small></td>
+<td data-label="SPY"><span>-0.43%</span><small>-3.82 pp</small></td>
+</tr><tr data-day="2026-10-15" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-10-16 → 2026-10-23&quot;,&quot;quotes&quot;:&quot;$214.13 → $210.96&quot;,&quot;stock&quot;:-1.4804,&quot;soxx&quot;:-3.0767,&quot;spy&quot;:-0.4297,&quot;vsSOXX&quot;:1.5963,&quot;vsSPY&quot;:-1.0507},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-10-16 → 2026-11-16&quot;,&quot;quotes&quot;:&quot;$214.13 → $156.14&quot;,&quot;stock&quot;:-27.0817,&quot;soxx&quot;:-14.1311,&quot;spy&quot;:-3.0527,&quot;vsSOXX&quot;:-12.9506,&quot;vsSPY&quot;:-24.0289},&quot;3m&quot;:&quot;pending&quot;,&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-10-15<small>2026-10-16 → 2026-10-23</small></td>
+<td data-label="Stock"><strong>-1.48%</strong><small>$214.13 → $210.96</small></td>
+<td data-label="SOXX"><span>-3.08%</span><small>+1.60 pp</small></td>
+<td data-label="SPY"><span>-0.43%</span><small>-1.05 pp</small></td>
+</tr><tr data-day="2026-09-04" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-09-15&quot;,&quot;quotes&quot;:&quot;$368.56 → $339.27&quot;,&quot;stock&quot;:-7.9471,&quot;soxx&quot;:-5.5925,&quot;spy&quot;:-1.1189,&quot;vsSOXX&quot;:-2.3547,&quot;vsSPY&quot;:-6.8283},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-10-08&quot;,&quot;quotes&quot;:&quot;$368.56 → $360.14&quot;,&quot;stock&quot;:-2.2846,&quot;soxx&quot;:6.6031,&quot;spy&quot;:1.0405,&quot;vsSOXX&quot;:-8.8876,&quot;vsSPY&quot;:-3.3251},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$368.56 → $312.04&quot;,&quot;stock&quot;:-15.3354,&quot;soxx&quot;:-25.6515,&quot;spy&quot;:-5.4311,&quot;vsSOXX&quot;:10.3161,&quot;vsSPY&quot;:-9.9043},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-09-04<small>2026-09-08 → 2026-09-15</small></td>
+<td data-label="Stock"><strong>-7.95%</strong><small>$368.56 → $339.27</small></td>
+<td data-label="SOXX"><span>-5.59%</span><small>-2.35 pp</small></td>
+<td data-label="SPY"><span>-1.12%</span><small>-6.83 pp</small></td>
+</tr><tr data-day="2026-09-04" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-09-15&quot;,&quot;quotes&quot;:&quot;$225.73 → $212.17&quot;,&quot;stock&quot;:-6.0072,&quot;soxx&quot;:-5.5925,&quot;spy&quot;:-1.1189,&quot;vsSOXX&quot;:-0.4147,&quot;vsSPY&quot;:-4.8883},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-10-08&quot;,&quot;quotes&quot;:&quot;$225.73 → $230.48&quot;,&quot;stock&quot;:2.1043,&quot;soxx&quot;:6.6031,&quot;spy&quot;:1.0405,&quot;vsSOXX&quot;:-4.4988,&quot;vsSPY&quot;:1.0638},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$225.73 → $129.86&quot;,&quot;stock&quot;:-42.4711,&quot;soxx&quot;:-25.6515,&quot;spy&quot;:-5.4311,&quot;vsSOXX&quot;:-16.8196,&quot;vsSPY&quot;:-37.04},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-09-04<small>2026-09-08 → 2026-09-15</small></td>
+<td data-label="Stock"><strong>-6.01%</strong><small>$225.73 → $212.17</small></td>
+<td data-label="SOXX"><span>-5.59%</span><small>-0.41 pp</small></td>
+<td data-label="SPY"><span>-1.12%</span><small>-4.89 pp</small></td>
+</tr><tr data-day="2026-09-04" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-09-15&quot;,&quot;quotes&quot;:&quot;$188.98 → $168.02&quot;,&quot;stock&quot;:-11.0911,&quot;soxx&quot;:-5.5925,&quot;spy&quot;:-1.1189,&quot;vsSOXX&quot;:-5.4987,&quot;vsSPY&quot;:-9.9723},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-10-08&quot;,&quot;quotes&quot;:&quot;$188.98 → $196.72&quot;,&quot;stock&quot;:4.0957,&quot;soxx&quot;:6.6031,&quot;spy&quot;:1.0405,&quot;vsSOXX&quot;:-2.5074,&quot;vsSPY&quot;:3.0551},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$188.98 → $139.71&quot;,&quot;stock&quot;:-26.0715,&quot;soxx&quot;:-25.6515,&quot;spy&quot;:-5.4311,&quot;vsSOXX&quot;:-0.42,&quot;vsSPY&quot;:-20.6404},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-09-04<small>2026-09-08 → 2026-09-15</small></td>
+<td data-label="Stock"><strong>-11.09%</strong><small>$188.98 → $168.02</small></td>
+<td data-label="SOXX"><span>-5.59%</span><small>-5.50 pp</small></td>
+<td data-label="SPY"><span>-1.12%</span><small>-9.97 pp</small></td>
+</tr><tr data-day="2026-09-04" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-09-15&quot;,&quot;quotes&quot;:&quot;$1,000.26 → $927.60&quot;,&quot;stock&quot;:-7.2641,&quot;soxx&quot;:-5.5925,&quot;spy&quot;:-1.1189,&quot;vsSOXX&quot;:-1.6717,&quot;vsSPY&quot;:-6.1453},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-10-08&quot;,&quot;quotes&quot;:&quot;$1,000.26 → $1,035.84&quot;,&quot;stock&quot;:3.5571,&quot;soxx&quot;:6.6031,&quot;spy&quot;:1.0405,&quot;vsSOXX&quot;:-3.046,&quot;vsSPY&quot;:2.5166},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-09-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$1,000.26 → $665.15&quot;,&quot;stock&quot;:-33.5023,&quot;soxx&quot;:-25.6515,&quot;spy&quot;:-5.4311,&quot;vsSOXX&quot;:-7.8508,&quot;vsSPY&quot;:-28.0712},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-09-04<small>2026-09-08 → 2026-09-15</small></td>
+<td data-label="Stock"><strong>-7.26%</strong><small>$1,000.26 → $927.60</small></td>
+<td data-label="SOXX"><span>-5.59%</span><small>-1.67 pp</small></td>
+<td data-label="SPY"><span>-1.12%</span><small>-6.15 pp</small></td>
+</tr><tr data-day="2026-08-28" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-08-31 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$220.78 → $225.73&quot;,&quot;stock&quot;:2.2421,&quot;soxx&quot;:3.393,&quot;spy&quot;:-0.1421,&quot;vsSOXX&quot;:-1.151,&quot;vsSPY&quot;:2.3842},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-08-31 → 2026-09-30&quot;,&quot;quotes&quot;:&quot;$220.78 → $228.38&quot;,&quot;stock&quot;:3.4423,&quot;soxx&quot;:11.2709,&quot;spy&quot;:-0.5762,&quot;vsSOXX&quot;:-7.8286,&quot;vsSPY&quot;:4.0186},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-08-31 → 2026-11-30&quot;,&quot;quotes&quot;:&quot;$220.78 → $152.55&quot;,&quot;stock&quot;:-30.9041,&quot;soxx&quot;:-19.0431,&quot;spy&quot;:-4.4495,&quot;vsSOXX&quot;:-11.8609,&quot;vsSPY&quot;:-26.4546},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-08-28<small>2026-08-31 → 2026-09-08</small></td>
+<td data-label="Stock"><strong>+2.24%</strong><small>$220.78 → $225.73</small></td>
+<td data-label="SOXX"><span>+3.39%</span><small>-1.15 pp</small></td>
+<td data-label="SPY"><span>-0.14%</span><small>+2.38 pp</small></td>
+</tr><tr data-day="2026-08-28" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-08-31 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$175.45 → $188.98&quot;,&quot;stock&quot;:7.7116,&quot;soxx&quot;:3.393,&quot;spy&quot;:-0.1421,&quot;vsSOXX&quot;:4.3186,&quot;vsSPY&quot;:7.8537},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-08-31 → 2026-09-30&quot;,&quot;quotes&quot;:&quot;$175.45 → $194.93&quot;,&quot;stock&quot;:11.1029,&quot;soxx&quot;:11.2709,&quot;spy&quot;:-0.5762,&quot;vsSOXX&quot;:-0.168,&quot;vsSPY&quot;:11.6791},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-08-31 → 2026-11-30&quot;,&quot;quotes&quot;:&quot;$175.45 → $145.97&quot;,&quot;stock&quot;:-16.8025,&quot;soxx&quot;:-19.0431,&quot;spy&quot;:-4.4495,&quot;vsSOXX&quot;:2.2406,&quot;vsSPY&quot;:-12.353},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-08-28<small>2026-08-31 → 2026-09-08</small></td>
+<td data-label="Stock"><strong>+7.71%</strong><small>$175.45 → $188.98</small></td>
+<td data-label="SOXX"><span>+3.39%</span><small>+4.32 pp</small></td>
+<td data-label="SPY"><span>-0.14%</span><small>+7.85 pp</small></td>
+</tr><tr data-day="2026-08-24" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-08-25 → 2026-09-01&quot;,&quot;quotes&quot;:&quot;$356.74 → $369.68&quot;,&quot;stock&quot;:3.6273,&quot;soxx&quot;:-2.6729,&quot;spy&quot;:-0.5392,&quot;vsSOXX&quot;:6.3002,&quot;vsSPY&quot;:4.1665},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-08-25 → 2026-09-25&quot;,&quot;quotes&quot;:&quot;$356.74 → $352.81&quot;,&quot;stock&quot;:-1.1016,&quot;soxx&quot;:11.4036,&quot;spy&quot;:0.7103,&quot;vsSOXX&quot;:-12.5052,&quot;vsSPY&quot;:-1.8119},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-08-25 → 2026-11-25&quot;,&quot;quotes&quot;:&quot;$356.74 → $300.86&quot;,&quot;stock&quot;:-15.6641,&quot;soxx&quot;:-25.3108,&quot;spy&quot;:-6.425,&quot;vsSOXX&quot;:9.6467,&quot;vsSPY&quot;:-9.239},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-08-24<small>2026-08-25 → 2026-09-01</small></td>
+<td data-label="Stock"><strong>+3.63%</strong><small>$356.74 → $369.68</small></td>
+<td data-label="SOXX"><span>-2.67%</span><small>+6.30 pp</small></td>
+<td data-label="SPY"><span>-0.54%</span><small>+4.17 pp</small></td>
+</tr><tr data-day="2026-08-24" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-08-25 → 2026-09-01&quot;,&quot;quotes&quot;:&quot;$183.34 → $170.89&quot;,&quot;stock&quot;:-6.7907,&quot;soxx&quot;:-2.6729,&quot;spy&quot;:-0.5392,&quot;vsSOXX&quot;:-4.1178,&quot;vsSPY&quot;:-6.2514},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-08-25 → 2026-09-25&quot;,&quot;quotes&quot;:&quot;$183.34 → $187.92&quot;,&quot;stock&quot;:2.4981,&quot;soxx&quot;:11.4036,&quot;spy&quot;:0.7103,&quot;vsSOXX&quot;:-8.9055,&quot;vsSPY&quot;:1.7878},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-08-25 → 2026-11-25&quot;,&quot;quotes&quot;:&quot;$183.34 → $134.20&quot;,&quot;stock&quot;:-26.8027,&quot;soxx&quot;:-25.3108,&quot;spy&quot;:-6.425,&quot;vsSOXX&quot;:-1.4919,&quot;vsSPY&quot;:-20.3776},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-08-24<small>2026-08-25 → 2026-09-01</small></td>
+<td data-label="Stock"><strong>-6.79%</strong><small>$183.34 → $170.89</small></td>
+<td data-label="SOXX"><span>-2.67%</span><small>-4.12 pp</small></td>
+<td data-label="SPY"><span>-0.54%</span><small>-6.25 pp</small></td>
+</tr><tr data-day="2026-06-24" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-07-02&quot;,&quot;quotes&quot;:&quot;$195.74 → $194.83&quot;,&quot;stock&quot;:-0.4649,&quot;soxx&quot;:-9.4194,&quot;spy&quot;:1.4272,&quot;vsSOXX&quot;:8.9545,&quot;vsSPY&quot;:-1.8921},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-07-27&quot;,&quot;quotes&quot;:&quot;$195.74 → $196.51&quot;,&quot;stock&quot;:0.3934,&quot;soxx&quot;:-17.428,&quot;spy&quot;:0.6523,&quot;vsSOXX&quot;:17.8214,&quot;vsSPY&quot;:-0.2589},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-09-25&quot;,&quot;quotes&quot;:&quot;$195.74 → $225.07&quot;,&quot;stock&quot;:14.9842,&quot;soxx&quot;:-8.4021,&quot;spy&quot;:5.0456,&quot;vsSOXX&quot;:23.3863,&quot;vsSPY&quot;:9.9385},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-24<small>2026-06-25 → 2026-07-02</small></td>
+<td data-label="Stock"><strong>-0.46%</strong><small>$195.74 → $194.83</small></td>
+<td data-label="SOXX"><span>-9.42%</span><small>+8.95 pp</small></td>
+<td data-label="SPY"><span>+1.43%</span><small>-1.89 pp</small></td>
+</tr><tr data-day="2026-06-24" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-07-02&quot;,&quot;quotes&quot;:&quot;$378.91 → $360.45&quot;,&quot;stock&quot;:-4.8719,&quot;soxx&quot;:-9.4194,&quot;spy&quot;:1.4272,&quot;vsSOXX&quot;:4.5475,&quot;vsSPY&quot;:-6.2991},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-07-27&quot;,&quot;quotes&quot;:&quot;$378.91 → $383.22&quot;,&quot;stock&quot;:1.1375,&quot;soxx&quot;:-17.428,&quot;spy&quot;:0.6523,&quot;vsSOXX&quot;:18.5655,&quot;vsSPY&quot;:0.4852},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-09-25&quot;,&quot;quotes&quot;:&quot;$378.91 → $352.81&quot;,&quot;stock&quot;:-6.8882,&quot;soxx&quot;:-8.4021,&quot;spy&quot;:5.0456,&quot;vsSOXX&quot;:1.5139,&quot;vsSPY&quot;:-11.9338},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-24<small>2026-06-25 → 2026-07-02</small></td>
+<td data-label="Stock"><strong>-4.87%</strong><small>$378.91 → $360.45</small></td>
+<td data-label="SOXX"><span>-9.42%</span><small>+4.55 pp</small></td>
+<td data-label="SPY"><span>+1.43%</span><small>-6.30 pp</small></td>
+</tr><tr data-day="2026-06-24" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-07-02&quot;,&quot;quotes&quot;:&quot;$258.80 → $235.55&quot;,&quot;stock&quot;:-8.9838,&quot;soxx&quot;:-9.4194,&quot;spy&quot;:1.4272,&quot;vsSOXX&quot;:0.4356,&quot;vsSPY&quot;:-10.411},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-07-27&quot;,&quot;quotes&quot;:&quot;$258.80 → $203.36&quot;,&quot;stock&quot;:-21.4219,&quot;soxx&quot;:-17.428,&quot;spy&quot;:0.6523,&quot;vsSOXX&quot;:-3.9939,&quot;vsSPY&quot;:-22.0743},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-25 → 2026-09-25&quot;,&quot;quotes&quot;:&quot;$258.80 → $187.92&quot;,&quot;stock&quot;:-27.3879,&quot;soxx&quot;:-8.4021,&quot;spy&quot;:5.0456,&quot;vsSOXX&quot;:-18.9858,&quot;vsSPY&quot;:-32.4336},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-24<small>2026-06-25 → 2026-07-02</small></td>
+<td data-label="Stock"><strong>-8.98%</strong><small>$258.80 → $235.55</small></td>
+<td data-label="SOXX"><span>-9.42%</span><small>+0.44 pp</small></td>
+<td data-label="SPY"><span>+1.43%</span><small>-10.41 pp</small></td>
+</tr><tr data-day="2026-06-18" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-06-29&quot;,&quot;quotes&quot;:&quot;$208.65 → $194.97&quot;,&quot;stock&quot;:-6.5564,&quot;soxx&quot;:-6.2105,&quot;spy&quot;:-0.4554,&quot;vsSOXX&quot;:-0.3459,&quot;vsSPY&quot;:-6.101},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-07-22&quot;,&quot;quotes&quot;:&quot;$208.65 → $212.06&quot;,&quot;stock&quot;:1.6343,&quot;soxx&quot;:-15.1919,&quot;spy&quot;:0.4057,&quot;vsSOXX&quot;:16.8262,&quot;vsSPY&quot;:1.2286},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-09-22&quot;,&quot;quotes&quot;:&quot;$208.65 → $228.87&quot;,&quot;stock&quot;:9.6909,&quot;soxx&quot;:-12.5538,&quot;spy&quot;:3.8945,&quot;vsSOXX&quot;:22.2447,&quot;vsSPY&quot;:5.7964},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-18<small>2026-06-22 → 2026-06-29</small></td>
+<td data-label="Stock"><strong>-6.56%</strong><small>$208.65 → $194.97</small></td>
+<td data-label="SOXX"><span>-6.21%</span><small>-0.35 pp</small></td>
+<td data-label="SPY"><span>-0.46%</span><small>-6.10 pp</small></td>
+</tr><tr data-day="2026-06-18" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-06-29&quot;,&quot;quotes&quot;:&quot;$1,211.38 → $1,145.28&quot;,&quot;stock&quot;:-5.4566,&quot;soxx&quot;:-6.2105,&quot;spy&quot;:-0.4554,&quot;vsSOXX&quot;:0.7539,&quot;vsSPY&quot;:-5.0012},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-07-22&quot;,&quot;quotes&quot;:&quot;$1,211.38 → $959.48&quot;,&quot;stock&quot;:-20.7945,&quot;soxx&quot;:-15.1919,&quot;spy&quot;:0.4057,&quot;vsSOXX&quot;:-5.6026,&quot;vsSPY&quot;:-21.2002},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-09-22&quot;,&quot;quotes&quot;:&quot;$1,211.38 → $1,096.16&quot;,&quot;stock&quot;:-9.5115,&quot;soxx&quot;:-12.5538,&quot;spy&quot;:3.8945,&quot;vsSOXX&quot;:3.0423,&quot;vsSPY&quot;:-13.4059},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-18<small>2026-06-22 → 2026-06-29</small></td>
+<td data-label="Stock"><strong>-5.46%</strong><small>$1,211.38 → $1,145.28</small></td>
+<td data-label="SOXX"><span>-6.21%</span><small>+0.75 pp</small></td>
+<td data-label="SPY"><span>-0.46%</span><small>-5.00 pp</small></td>
+</tr><tr data-day="2026-06-18" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-06-29&quot;,&quot;quotes&quot;:&quot;$269.16 → $278.39&quot;,&quot;stock&quot;:3.4292,&quot;soxx&quot;:-6.2105,&quot;spy&quot;:-0.4554,&quot;vsSOXX&quot;:9.6397,&quot;vsSPY&quot;:3.8846},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-07-22&quot;,&quot;quotes&quot;:&quot;$269.16 → $214.69&quot;,&quot;stock&quot;:-20.237,&quot;soxx&quot;:-15.1919,&quot;spy&quot;:0.4057,&quot;vsSOXX&quot;:-5.0451,&quot;vsSPY&quot;:-20.6427},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-22 → 2026-09-22&quot;,&quot;quotes&quot;:&quot;$269.16 → $188.32&quot;,&quot;stock&quot;:-30.0342,&quot;soxx&quot;:-12.5538,&quot;spy&quot;:3.8945,&quot;vsSOXX&quot;:-17.4804,&quot;vsSPY&quot;:-33.9286},&quot;6m&quot;:&quot;pending&quot;,&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-18<small>2026-06-22 → 2026-06-29</small></td>
+<td data-label="Stock"><strong>+3.43%</strong><small>$269.16 → $278.39</small></td>
+<td data-label="SOXX"><span>-6.21%</span><small>+9.64 pp</small></td>
+<td data-label="SPY"><span>-0.46%</span><small>+3.88 pp</small></td>
+</tr><tr data-day="2026-06-05" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-06-15&quot;,&quot;quotes&quot;:&quot;$208.64 → $212.45&quot;,&quot;stock&quot;:1.8261,&quot;soxx&quot;:9.9748,&quot;spy&quot;:2.1117,&quot;vsSOXX&quot;:-8.1487,&quot;vsSPY&quot;:-0.2856},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-07-08&quot;,&quot;quotes&quot;:&quot;$208.64 → $204.12&quot;,&quot;stock&quot;:-2.1664,&quot;soxx&quot;:-1.6485,&quot;spy&quot;:0.836,&quot;vsSOXX&quot;:-0.5179,&quot;vsSPY&quot;:-3.0024},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$208.64 → $225.73&quot;,&quot;stock&quot;:8.1911,&quot;soxx&quot;:-7.5336,&quot;spy&quot;:3.6173,&quot;vsSOXX&quot;:15.7247,&quot;vsSPY&quot;:4.5738},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$208.64 → $129.86&quot;,&quot;stock&quot;:-37.7588,&quot;soxx&quot;:-31.2526,&quot;spy&quot;:-2.0102,&quot;vsSOXX&quot;:-6.5062,&quot;vsSPY&quot;:-35.7486},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-05<small>2026-06-08 → 2026-06-15</small></td>
+<td data-label="Stock"><strong>+1.83%</strong><small>$208.64 → $212.45</small></td>
+<td data-label="SOXX"><span>+9.97%</span><small>-8.15 pp</small></td>
+<td data-label="SPY"><span>+2.11%</span><small>-0.29 pp</small></td>
+</tr><tr data-day="2026-06-05" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-06-15&quot;,&quot;quotes&quot;:&quot;$396.60 → $393.94&quot;,&quot;stock&quot;:-0.6707,&quot;soxx&quot;:9.9748,&quot;spy&quot;:2.1117,&quot;vsSOXX&quot;:-10.6455,&quot;vsSPY&quot;:-2.7824},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-07-08&quot;,&quot;quotes&quot;:&quot;$396.60 → $388.69&quot;,&quot;stock&quot;:-1.9945,&quot;soxx&quot;:-1.6485,&quot;spy&quot;:0.836,&quot;vsSOXX&quot;:-0.346,&quot;vsSPY&quot;:-2.8305},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$396.60 → $368.56&quot;,&quot;stock&quot;:-7.0701,&quot;soxx&quot;:-7.5336,&quot;spy&quot;:3.6173,&quot;vsSOXX&quot;:0.4635,&quot;vsSPY&quot;:-10.6874},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$396.60 → $312.04&quot;,&quot;stock&quot;:-21.3212,&quot;soxx&quot;:-31.2526,&quot;spy&quot;:-2.0102,&quot;vsSOXX&quot;:9.9314,&quot;vsSPY&quot;:-19.311},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-05<small>2026-06-08 → 2026-06-15</small></td>
+<td data-label="Stock"><strong>-0.67%</strong><small>$396.60 → $393.94</small></td>
+<td data-label="SOXX"><span>+9.97%</span><small>-10.65 pp</small></td>
+<td data-label="SPY"><span>+2.11%</span><small>-2.78 pp</small></td>
+</tr><tr data-day="2026-06-05" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-06-15&quot;,&quot;quotes&quot;:&quot;$949.28 → $1,087.99&quot;,&quot;stock&quot;:14.6121,&quot;soxx&quot;:9.9748,&quot;spy&quot;:2.1117,&quot;vsSOXX&quot;:4.6373,&quot;vsSPY&quot;:12.5004},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-07-08&quot;,&quot;quotes&quot;:&quot;$949.28 → $948.80&quot;,&quot;stock&quot;:-0.0506,&quot;soxx&quot;:-1.6485,&quot;spy&quot;:0.836,&quot;vsSOXX&quot;:1.5979,&quot;vsSPY&quot;:-0.8866},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$949.28 → $1,000.26&quot;,&quot;stock&quot;:5.3704,&quot;soxx&quot;:-7.5336,&quot;spy&quot;:3.6173,&quot;vsSOXX&quot;:12.904,&quot;vsSPY&quot;:1.7531},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$949.28 → $665.15&quot;,&quot;stock&quot;:-29.9311,&quot;soxx&quot;:-31.2526,&quot;spy&quot;:-2.0102,&quot;vsSOXX&quot;:1.3215,&quot;vsSPY&quot;:-27.9209},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-05<small>2026-06-08 → 2026-06-15</small></td>
+<td data-label="Stock"><strong>+14.61%</strong><small>$949.28 → $1,087.99</small></td>
+<td data-label="SOXX"><span>+9.97%</span><small>+4.64 pp</small></td>
+<td data-label="SPY"><span>+2.11%</span><small>+12.50 pp</small></td>
+</tr><tr data-day="2026-06-05" data-symbol="AMAT" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-06-15&quot;,&quot;quotes&quot;:&quot;$492.17 → $585.78&quot;,&quot;stock&quot;:19.0199,&quot;soxx&quot;:9.9748,&quot;spy&quot;:2.1117,&quot;vsSOXX&quot;:9.0451,&quot;vsSPY&quot;:16.9082},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-07-08&quot;,&quot;quotes&quot;:&quot;$492.17 → $570.50&quot;,&quot;stock&quot;:15.9152,&quot;soxx&quot;:-1.6485,&quot;spy&quot;:0.836,&quot;vsSOXX&quot;:17.5637,&quot;vsSPY&quot;:15.0792},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$492.17 → $472.79&quot;,&quot;stock&quot;:-3.9377,&quot;soxx&quot;:-7.5336,&quot;spy&quot;:3.6173,&quot;vsSOXX&quot;:3.5959,&quot;vsSPY&quot;:-7.555},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$492.17 → $316.38&quot;,&quot;stock&quot;:-35.7173,&quot;soxx&quot;:-31.2526,&quot;spy&quot;:-2.0102,&quot;vsSOXX&quot;:-4.4647,&quot;vsSPY&quot;:-33.7071},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-05<small>2026-06-08 → 2026-06-15</small></td>
+<td data-label="Stock"><strong>+19.02%</strong><small>$492.17 → $585.78</small></td>
+<td data-label="SOXX"><span>+9.97%</span><small>+9.05 pp</small></td>
+<td data-label="SPY"><span>+2.11%</span><small>+16.91 pp</small></td>
+</tr><tr data-day="2026-06-05" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-06-15&quot;,&quot;quotes&quot;:&quot;$210.81 → $256.42&quot;,&quot;stock&quot;:21.6356,&quot;soxx&quot;:9.9748,&quot;spy&quot;:2.1117,&quot;vsSOXX&quot;:11.6608,&quot;vsSPY&quot;:19.5239},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-07-08&quot;,&quot;quotes&quot;:&quot;$210.81 → $221.18&quot;,&quot;stock&quot;:4.9191,&quot;soxx&quot;:-1.6485,&quot;spy&quot;:0.836,&quot;vsSOXX&quot;:6.5676,&quot;vsSPY&quot;:4.0831},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$210.81 → $188.98&quot;,&quot;stock&quot;:-10.3553,&quot;soxx&quot;:-7.5336,&quot;spy&quot;:3.6173,&quot;vsSOXX&quot;:-2.8217,&quot;vsSPY&quot;:-13.9726},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-08 → 2026-12-08&quot;,&quot;quotes&quot;:&quot;$210.81 → $139.71&quot;,&quot;stock&quot;:-33.7271,&quot;soxx&quot;:-31.2526,&quot;spy&quot;:-2.0102,&quot;vsSOXX&quot;:-2.4744,&quot;vsSPY&quot;:-31.7168},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-05<small>2026-06-08 → 2026-06-15</small></td>
+<td data-label="Stock"><strong>+21.64%</strong><small>$210.81 → $256.42</small></td>
+<td data-label="SOXX"><span>+9.97%</span><small>+11.66 pp</small></td>
+<td data-label="SPY"><span>+2.11%</span><small>+19.52 pp</small></td>
+</tr><tr data-day="2026-06-04" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-06-12&quot;,&quot;quotes&quot;:&quot;$205.10 → $205.19&quot;,&quot;stock&quot;:0.0439,&quot;soxx&quot;:10.4658,&quot;spy&quot;:0.5695,&quot;vsSOXX&quot;:-10.4219,&quot;vsSPY&quot;:-0.5256},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$205.10 → $195.55&quot;,&quot;stock&quot;:-4.6563,&quot;soxx&quot;:7.7368,&quot;spy&quot;:1.8616,&quot;vsSOXX&quot;:-12.393,&quot;vsSPY&quot;:-6.5178},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$205.10 → $225.73&quot;,&quot;stock&quot;:10.0585,&quot;soxx&quot;:-2.1065,&quot;spy&quot;:3.8519,&quot;vsSOXX&quot;:12.165,&quot;vsSPY&quot;:6.2066},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-12-07&quot;,&quot;quotes&quot;:&quot;$205.10 → $130.87&quot;,&quot;stock&quot;:-36.1921,&quot;soxx&quot;:-26.7119,&quot;spy&quot;:-2.2249,&quot;vsSOXX&quot;:-9.4802,&quot;vsSPY&quot;:-33.9672},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-04<small>2026-06-05 → 2026-06-12</small></td>
+<td data-label="Stock"><strong>+0.04%</strong><small>$205.10 → $205.19</small></td>
+<td data-label="SOXX"><span>+10.47%</span><small>-10.42 pp</small></td>
+<td data-label="SPY"><span>+0.57%</span><small>-0.53 pp</small></td>
+</tr><tr data-day="2026-06-04" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-06-12&quot;,&quot;quotes&quot;:&quot;$385.73 → $382.07&quot;,&quot;stock&quot;:-0.9489,&quot;soxx&quot;:10.4658,&quot;spy&quot;:0.5695,&quot;vsSOXX&quot;:-11.4146,&quot;vsSPY&quot;:-1.5183},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$385.73 → $373.90&quot;,&quot;stock&quot;:-3.0669,&quot;soxx&quot;:7.7368,&quot;spy&quot;:1.8616,&quot;vsSOXX&quot;:-10.8037,&quot;vsSPY&quot;:-4.9285},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$385.73 → $368.56&quot;,&quot;stock&quot;:-4.4513,&quot;soxx&quot;:-2.1065,&quot;spy&quot;:3.8519,&quot;vsSOXX&quot;:-2.3448,&quot;vsSPY&quot;:-8.3032},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-12-07&quot;,&quot;quotes&quot;:&quot;$385.73 → $310.22&quot;,&quot;stock&quot;:-19.5759,&quot;soxx&quot;:-26.7119,&quot;spy&quot;:-2.2249,&quot;vsSOXX&quot;:7.136,&quot;vsSPY&quot;:-17.3509},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-04<small>2026-06-05 → 2026-06-12</small></td>
+<td data-label="Stock"><strong>-0.95%</strong><small>$385.73 → $382.07</small></td>
+<td data-label="SOXX"><span>+10.47%</span><small>-11.41 pp</small></td>
+<td data-label="SPY"><span>+0.57%</span><small>-1.52 pp</small></td>
+</tr><tr data-day="2026-06-04" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-06-12&quot;,&quot;quotes&quot;:&quot;$864.01 → $981.61&quot;,&quot;stock&quot;:13.611,&quot;soxx&quot;:10.4658,&quot;spy&quot;:0.5695,&quot;vsSOXX&quot;:3.1452,&quot;vsSPY&quot;:13.0415},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$864.01 → $984.75&quot;,&quot;stock&quot;:13.9744,&quot;soxx&quot;:7.7368,&quot;spy&quot;:1.8616,&quot;vsSOXX&quot;:6.2376,&quot;vsSPY&quot;:12.1128},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$864.01 → $1,000.26&quot;,&quot;stock&quot;:15.7695,&quot;soxx&quot;:-2.1065,&quot;spy&quot;:3.8519,&quot;vsSOXX&quot;:17.876,&quot;vsSPY&quot;:11.9176},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-12-07&quot;,&quot;quotes&quot;:&quot;$864.01 → $678.12&quot;,&quot;stock&quot;:-21.5148,&quot;soxx&quot;:-26.7119,&quot;spy&quot;:-2.2249,&quot;vsSOXX&quot;:5.1971,&quot;vsSPY&quot;:-19.2899},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-04<small>2026-06-05 → 2026-06-12</small></td>
+<td data-label="Stock"><strong>+13.61%</strong><small>$864.01 → $981.61</small></td>
+<td data-label="SOXX"><span>+10.47%</span><small>+3.15 pp</small></td>
+<td data-label="SPY"><span>+0.57%</span><small>+13.04 pp</small></td>
+</tr><tr data-day="2026-06-04" data-symbol="AMAT" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-06-12&quot;,&quot;quotes&quot;:&quot;$453.01 → $567.25&quot;,&quot;stock&quot;:25.218,&quot;soxx&quot;:10.4658,&quot;spy&quot;:0.5695,&quot;vsSOXX&quot;:14.7522,&quot;vsSPY&quot;:24.6485},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$453.01 → $592.79&quot;,&quot;stock&quot;:30.8558,&quot;soxx&quot;:7.7368,&quot;spy&quot;:1.8616,&quot;vsSOXX&quot;:23.1191,&quot;vsSPY&quot;:28.9943},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$453.01 → $472.79&quot;,&quot;stock&quot;:4.3663,&quot;soxx&quot;:-2.1065,&quot;spy&quot;:3.8519,&quot;vsSOXX&quot;:6.4728,&quot;vsSPY&quot;:0.5144},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-12-07&quot;,&quot;quotes&quot;:&quot;$453.01 → $312.06&quot;,&quot;stock&quot;:-31.1141,&quot;soxx&quot;:-26.7119,&quot;spy&quot;:-2.2249,&quot;vsSOXX&quot;:-4.4022,&quot;vsSPY&quot;:-28.8892},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-04<small>2026-06-05 → 2026-06-12</small></td>
+<td data-label="Stock"><strong>+25.22%</strong><small>$453.01 → $567.25</small></td>
+<td data-label="SOXX"><span>+10.47%</span><small>+14.75 pp</small></td>
+<td data-label="SPY"><span>+0.57%</span><small>+24.65 pp</small></td>
+</tr><tr data-day="2026-06-04" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-06-12&quot;,&quot;quotes&quot;:&quot;$192.92 → $254.54&quot;,&quot;stock&quot;:31.9407,&quot;soxx&quot;:10.4658,&quot;spy&quot;:0.5695,&quot;vsSOXX&quot;:21.4749,&quot;vsSPY&quot;:31.3712},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$192.92 → $233.31&quot;,&quot;stock&quot;:20.9361,&quot;soxx&quot;:7.7368,&quot;spy&quot;:1.8616,&quot;vsSOXX&quot;:13.1994,&quot;vsSPY&quot;:19.0746},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-09-08&quot;,&quot;quotes&quot;:&quot;$192.92 → $188.98&quot;,&quot;stock&quot;:-2.0423,&quot;soxx&quot;:-2.1065,&quot;spy&quot;:3.8519,&quot;vsSOXX&quot;:0.0642,&quot;vsSPY&quot;:-5.8942},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-05 → 2026-12-07&quot;,&quot;quotes&quot;:&quot;$192.92 → $140.18&quot;,&quot;stock&quot;:-27.3378,&quot;soxx&quot;:-26.7119,&quot;spy&quot;:-2.2249,&quot;vsSOXX&quot;:-0.6259,&quot;vsSPY&quot;:-25.1128},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-04<small>2026-06-05 → 2026-06-12</small></td>
+<td data-label="Stock"><strong>+31.94%</strong><small>$192.92 → $254.54</small></td>
+<td data-label="SOXX"><span>+10.47%</span><small>+21.47 pp</small></td>
+<td data-label="SPY"><span>+0.57%</span><small>+31.37 pp</small></td>
+</tr><tr data-day="2026-06-03" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-06-11&quot;,&quot;quotes&quot;:&quot;$218.66 → $204.87&quot;,&quot;stock&quot;:-6.3066,&quot;soxx&quot;:-2.6231,&quot;spy&quot;:-2.5532,&quot;vsSOXX&quot;:-3.6835,&quot;vsSPY&quot;:-3.7534},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$218.66 → $195.55&quot;,&quot;stock&quot;:-10.5689,&quot;soxx&quot;:-3.519,&quot;spy&quot;:-0.7674,&quot;vsSOXX&quot;:-7.0499,&quot;vsSPY&quot;:-9.8015},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-09-04&quot;,&quot;quotes&quot;:&quot;$218.66 → $230.36&quot;,&quot;stock&quot;:5.3508,&quot;soxx&quot;:-13.7474,&quot;spy&quot;:1.7303,&quot;vsSOXX&quot;:19.0982,&quot;vsSPY&quot;:3.6205},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-12-04&quot;,&quot;quotes&quot;:&quot;$218.66 → $138.81&quot;,&quot;stock&quot;:-36.5179,&quot;soxx&quot;:-31.5116,&quot;spy&quot;:-3.8318,&quot;vsSOXX&quot;:-5.0063,&quot;vsSPY&quot;:-32.6861},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-03<small>2026-06-04 → 2026-06-11</small></td>
+<td data-label="Stock"><strong>-6.31%</strong><small>$218.66 → $204.87</small></td>
+<td data-label="SOXX"><span>-2.62%</span><small>-3.68 pp</small></td>
+<td data-label="SPY"><span>-2.55%</span><small>-3.75 pp</small></td>
+</tr><tr data-day="2026-06-03" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-06-11&quot;,&quot;quotes&quot;:&quot;$418.91 → $385.57&quot;,&quot;stock&quot;:-7.9588,&quot;soxx&quot;:-2.6231,&quot;spy&quot;:-2.5532,&quot;vsSOXX&quot;:-5.3357,&quot;vsSPY&quot;:-5.4056},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$418.91 → $373.90&quot;,&quot;stock&quot;:-10.7446,&quot;soxx&quot;:-3.519,&quot;spy&quot;:-0.7674,&quot;vsSOXX&quot;:-7.2256,&quot;vsSPY&quot;:-9.9771},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-09-04&quot;,&quot;quotes&quot;:&quot;$418.91 → $357.90&quot;,&quot;stock&quot;:-14.564,&quot;soxx&quot;:-13.7474,&quot;spy&quot;:1.7303,&quot;vsSOXX&quot;:-0.8165,&quot;vsSPY&quot;:-16.2943},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-12-04&quot;,&quot;quotes&quot;:&quot;$418.91 → $317.18&quot;,&quot;stock&quot;:-24.2845,&quot;soxx&quot;:-31.5116,&quot;spy&quot;:-3.8318,&quot;vsSOXX&quot;:7.2272,&quot;vsSPY&quot;:-20.4527},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-03<small>2026-06-04 → 2026-06-11</small></td>
+<td data-label="Stock"><strong>-7.96%</strong><small>$418.91 → $385.57</small></td>
+<td data-label="SOXX"><span>-2.62%</span><small>-5.34 pp</small></td>
+<td data-label="SPY"><span>-2.55%</span><small>-5.41 pp</small></td>
+</tr><tr data-day="2026-06-03" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-06-11&quot;,&quot;quotes&quot;:&quot;$996.00 → $995.87&quot;,&quot;stock&quot;:-0.0131,&quot;soxx&quot;:-2.6231,&quot;spy&quot;:-2.5532,&quot;vsSOXX&quot;:2.61,&quot;vsSPY&quot;:2.5401},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$996.00 → $984.75&quot;,&quot;stock&quot;:-1.1295,&quot;soxx&quot;:-3.519,&quot;spy&quot;:-0.7674,&quot;vsSOXX&quot;:2.3895,&quot;vsSPY&quot;:-0.3621},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-09-04&quot;,&quot;quotes&quot;:&quot;$996.00 → $1,016.59&quot;,&quot;stock&quot;:2.0673,&quot;soxx&quot;:-13.7474,&quot;spy&quot;:1.7303,&quot;vsSOXX&quot;:15.8147,&quot;vsSPY&quot;:0.337},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-12-04&quot;,&quot;quotes&quot;:&quot;$996.00 → $727.08&quot;,&quot;stock&quot;:-27.0,&quot;soxx&quot;:-31.5116,&quot;spy&quot;:-3.8318,&quot;vsSOXX&quot;:4.5116,&quot;vsSPY&quot;:-23.1682},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-03<small>2026-06-04 → 2026-06-11</small></td>
+<td data-label="Stock"><strong>-0.01%</strong><small>$996.00 → $995.87</small></td>
+<td data-label="SOXX"><span>-2.62%</span><small>+2.61 pp</small></td>
+<td data-label="SPY"><span>-2.55%</span><small>+2.54 pp</small></td>
+</tr><tr data-day="2026-06-03" data-symbol="AMAT" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-06-11&quot;,&quot;quotes&quot;:&quot;$501.70 → $552.64&quot;,&quot;stock&quot;:10.1535,&quot;soxx&quot;:-2.6231,&quot;spy&quot;:-2.5532,&quot;vsSOXX&quot;:12.7765,&quot;vsSPY&quot;:12.7067},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$501.70 → $592.79&quot;,&quot;stock&quot;:18.1563,&quot;soxx&quot;:-3.519,&quot;spy&quot;:-0.7674,&quot;vsSOXX&quot;:21.6753,&quot;vsSPY&quot;:18.9237},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-09-04&quot;,&quot;quotes&quot;:&quot;$501.70 → $454.71&quot;,&quot;stock&quot;:-9.3662,&quot;soxx&quot;:-13.7474,&quot;spy&quot;:1.7303,&quot;vsSOXX&quot;:4.3813,&quot;vsSPY&quot;:-11.0965},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-12-04&quot;,&quot;quotes&quot;:&quot;$501.70 → $321.60&quot;,&quot;stock&quot;:-35.8979,&quot;soxx&quot;:-31.5116,&quot;spy&quot;:-3.8318,&quot;vsSOXX&quot;:-4.3863,&quot;vsSPY&quot;:-32.0662},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-03<small>2026-06-04 → 2026-06-11</small></td>
+<td data-label="Stock"><strong>+10.15%</strong><small>$501.70 → $552.64</small></td>
+<td data-label="SOXX"><span>-2.62%</span><small>+12.78 pp</small></td>
+<td data-label="SPY"><span>-2.55%</span><small>+12.71 pp</small></td>
+</tr><tr data-day="2026-06-03" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-06-11&quot;,&quot;quotes&quot;:&quot;$213.11 → $241.16&quot;,&quot;stock&quot;:13.1622,&quot;soxx&quot;:-2.6231,&quot;spy&quot;:-2.5532,&quot;vsSOXX&quot;:15.7853,&quot;vsSPY&quot;:15.7154},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$213.11 → $233.31&quot;,&quot;stock&quot;:9.4787,&quot;soxx&quot;:-3.519,&quot;spy&quot;:-0.7674,&quot;vsSOXX&quot;:12.9977,&quot;vsSPY&quot;:10.2461},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-09-04&quot;,&quot;quotes&quot;:&quot;$213.11 → $185.60&quot;,&quot;stock&quot;:-12.9088,&quot;soxx&quot;:-13.7474,&quot;spy&quot;:1.7303,&quot;vsSOXX&quot;:0.8386,&quot;vsSPY&quot;:-14.6391},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-04 → 2026-12-04&quot;,&quot;quotes&quot;:&quot;$213.11 → $145.65&quot;,&quot;stock&quot;:-31.655,&quot;soxx&quot;:-31.5116,&quot;spy&quot;:-3.8318,&quot;vsSOXX&quot;:-0.1434,&quot;vsSPY&quot;:-27.8232},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-03<small>2026-06-04 → 2026-06-11</small></td>
+<td data-label="Stock"><strong>+13.16%</strong><small>$213.11 → $241.16</small></td>
+<td data-label="SOXX"><span>-2.62%</span><small>+15.79 pp</small></td>
+<td data-label="SPY"><span>-2.55%</span><small>+15.72 pp</small></td>
+</tr><tr data-day="2026-06-02" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-06-10&quot;,&quot;quotes&quot;:&quot;$214.75 → $200.42&quot;,&quot;stock&quot;:-6.6729,&quot;soxx&quot;:-12.0499,&quot;spy&quot;:-3.8197,&quot;vsSOXX&quot;:5.377,&quot;vsSPY&quot;:-2.8531},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$214.75 → $195.55&quot;,&quot;stock&quot;:-8.9406,&quot;soxx&quot;:-5.5499,&quot;spy&quot;:-0.3924,&quot;vsSOXX&quot;:-3.3908,&quot;vsSPY&quot;:-8.5482},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-09-03&quot;,&quot;quotes&quot;:&quot;$214.75 → $228.45&quot;,&quot;stock&quot;:6.3795,&quot;soxx&quot;:-18.433,&quot;spy&quot;:2.5098,&quot;vsSOXX&quot;:24.8125,&quot;vsSPY&quot;:3.8697},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-12-03&quot;,&quot;quotes&quot;:&quot;$214.75 → $150.57&quot;,&quot;stock&quot;:-29.8859,&quot;soxx&quot;:-28.2269,&quot;spy&quot;:-1.9967,&quot;vsSOXX&quot;:-1.659,&quot;vsSPY&quot;:-27.8892},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-02<small>2026-06-03 → 2026-06-10</small></td>
+<td data-label="Stock"><strong>-6.67%</strong><small>$214.75 → $200.42</small></td>
+<td data-label="SOXX"><span>-12.05%</span><small>+5.38 pp</small></td>
+<td data-label="SPY"><span>-3.82%</span><small>-2.85 pp</small></td>
+</tr><tr data-day="2026-06-02" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-06-10&quot;,&quot;quotes&quot;:&quot;$479.23 → $372.10&quot;,&quot;stock&quot;:-22.3546,&quot;soxx&quot;:-12.0499,&quot;spy&quot;:-3.8197,&quot;vsSOXX&quot;:-10.3047,&quot;vsSPY&quot;:-18.5349},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$479.23 → $373.90&quot;,&quot;stock&quot;:-21.979,&quot;soxx&quot;:-5.5499,&quot;spy&quot;:-0.3924,&quot;vsSOXX&quot;:-16.4291,&quot;vsSPY&quot;:-21.5866},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-09-03&quot;,&quot;quotes&quot;:&quot;$479.23 → $357.16&quot;,&quot;stock&quot;:-25.4721,&quot;soxx&quot;:-18.433,&quot;spy&quot;:2.5098,&quot;vsSOXX&quot;:-7.0391,&quot;vsSPY&quot;:-27.9819},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-12-03&quot;,&quot;quotes&quot;:&quot;$479.23 → $344.08&quot;,&quot;stock&quot;:-28.2015,&quot;soxx&quot;:-28.2269,&quot;spy&quot;:-1.9967,&quot;vsSOXX&quot;:0.0254,&quot;vsSPY&quot;:-26.2048},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-02<small>2026-06-03 → 2026-06-10</small></td>
+<td data-label="Stock"><strong>-22.35%</strong><small>$479.23 → $372.10</small></td>
+<td data-label="SOXX"><span>-12.05%</span><small>-10.30 pp</small></td>
+<td data-label="SPY"><span>-3.82%</span><small>-18.53 pp</small></td>
+</tr><tr data-day="2026-06-02" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-06-10&quot;,&quot;quotes&quot;:&quot;$1,079.57 → $891.88&quot;,&quot;stock&quot;:-17.3856,&quot;soxx&quot;:-12.0499,&quot;spy&quot;:-3.8197,&quot;vsSOXX&quot;:-5.3357,&quot;vsSPY&quot;:-13.5659},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$1,079.57 → $984.75&quot;,&quot;stock&quot;:-8.7831,&quot;soxx&quot;:-5.5499,&quot;spy&quot;:-0.3924,&quot;vsSOXX&quot;:-3.2333,&quot;vsSPY&quot;:-8.3907},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-09-03&quot;,&quot;quotes&quot;:&quot;$1,079.57 → $958.16&quot;,&quot;stock&quot;:-11.2461,&quot;soxx&quot;:-18.433,&quot;spy&quot;:2.5098,&quot;vsSOXX&quot;:7.1868,&quot;vsSPY&quot;:-13.756},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-12-03&quot;,&quot;quotes&quot;:&quot;$1,079.57 → $761.10&quot;,&quot;stock&quot;:-29.4997,&quot;soxx&quot;:-28.2269,&quot;spy&quot;:-1.9967,&quot;vsSOXX&quot;:-1.2728,&quot;vsSPY&quot;:-27.503},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-02<small>2026-06-03 → 2026-06-10</small></td>
+<td data-label="Stock"><strong>-17.39%</strong><small>$1,079.57 → $891.88</small></td>
+<td data-label="SOXX"><span>-12.05%</span><small>-5.34 pp</small></td>
+<td data-label="SPY"><span>-3.82%</span><small>-13.57 pp</small></td>
+</tr><tr data-day="2026-06-02" data-symbol="AMAT" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-06-10&quot;,&quot;quotes&quot;:&quot;$500.77 → $497.01&quot;,&quot;stock&quot;:-0.7508,&quot;soxx&quot;:-12.0499,&quot;spy&quot;:-3.8197,&quot;vsSOXX&quot;:11.2991,&quot;vsSPY&quot;:3.0689},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$500.77 → $592.79&quot;,&quot;stock&quot;:18.3757,&quot;soxx&quot;:-5.5499,&quot;spy&quot;:-0.3924,&quot;vsSOXX&quot;:23.9256,&quot;vsSPY&quot;:18.7681},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-09-03&quot;,&quot;quotes&quot;:&quot;$500.77 → $435.91&quot;,&quot;stock&quot;:-12.9521,&quot;soxx&quot;:-18.433,&quot;spy&quot;:2.5098,&quot;vsSOXX&quot;:5.4809,&quot;vsSPY&quot;:-15.4619},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-12-03&quot;,&quot;quotes&quot;:&quot;$500.77 → $344.08&quot;,&quot;stock&quot;:-31.2898,&quot;soxx&quot;:-28.2269,&quot;spy&quot;:-1.9967,&quot;vsSOXX&quot;:-3.0629,&quot;vsSPY&quot;:-29.2931},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-02<small>2026-06-03 → 2026-06-10</small></td>
+<td data-label="Stock"><strong>-0.75%</strong><small>$500.77 → $497.01</small></td>
+<td data-label="SOXX"><span>-12.05%</span><small>+11.30 pp</small></td>
+<td data-label="SPY"><span>-3.82%</span><small>+3.07 pp</small></td>
+</tr><tr data-day="2026-06-02" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-06-10&quot;,&quot;quotes&quot;:&quot;$212.51 → $213.56&quot;,&quot;stock&quot;:0.4941,&quot;soxx&quot;:-12.0499,&quot;spy&quot;:-3.8197,&quot;vsSOXX&quot;:12.544,&quot;vsSPY&quot;:4.3138},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-07-06&quot;,&quot;quotes&quot;:&quot;$212.51 → $233.31&quot;,&quot;stock&quot;:9.7878,&quot;soxx&quot;:-5.5499,&quot;spy&quot;:-0.3924,&quot;vsSOXX&quot;:15.3376,&quot;vsSPY&quot;:10.1802},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-09-03&quot;,&quot;quotes&quot;:&quot;$212.51 → $172.94&quot;,&quot;stock&quot;:-18.6203,&quot;soxx&quot;:-18.433,&quot;spy&quot;:2.5098,&quot;vsSOXX&quot;:-0.1873,&quot;vsSPY&quot;:-21.1301},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-03 → 2026-12-03&quot;,&quot;quotes&quot;:&quot;$212.51 → $154.29&quot;,&quot;stock&quot;:-27.3964,&quot;soxx&quot;:-28.2269,&quot;spy&quot;:-1.9967,&quot;vsSOXX&quot;:0.8305,&quot;vsSPY&quot;:-25.3996},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-02<small>2026-06-03 → 2026-06-10</small></td>
+<td data-label="Stock"><strong>+0.49%</strong><small>$212.51 → $213.56</small></td>
+<td data-label="SOXX"><span>-12.05%</span><small>+12.54 pp</small></td>
+<td data-label="SPY"><span>-3.82%</span><small>+4.31 pp</small></td>
+</tr><tr data-day="2026-06-01" data-symbol="NVDA" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-06-09&quot;,&quot;quotes&quot;:&quot;$222.82 → $208.19&quot;,&quot;stock&quot;:-6.5658,&quot;soxx&quot;:-7.0858,&quot;spy&quot;:-2.9648,&quot;vsSOXX&quot;:0.52,&quot;vsSPY&quot;:-3.601},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-07-02&quot;,&quot;quotes&quot;:&quot;$222.82 → $194.83&quot;,&quot;stock&quot;:-12.5617,&quot;soxx&quot;:-6.3966,&quot;spy&quot;:-1.9472,&quot;vsSOXX&quot;:-6.1651,&quot;vsSPY&quot;:-10.6146},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-09-02&quot;,&quot;quotes&quot;:&quot;$222.82 → $224.41&quot;,&quot;stock&quot;:0.7136,&quot;soxx&quot;:-17.1171,&quot;spy&quot;:0.7359,&quot;vsSOXX&quot;:17.8307,&quot;vsSPY&quot;:-0.0224},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-12-02&quot;,&quot;quotes&quot;:&quot;$222.82 → $151.72&quot;,&quot;stock&quot;:-31.9092,&quot;soxx&quot;:-30.0045,&quot;spy&quot;:-2.7265,&quot;vsSOXX&quot;:-1.9047,&quot;vsSPY&quot;:-29.1826},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-01<small>2026-06-02 → 2026-06-09</small></td>
+<td data-label="Stock"><strong>-6.57%</strong><small>$222.82 → $208.19</small></td>
+<td data-label="SOXX"><span>-7.09%</span><small>+0.52 pp</small></td>
+<td data-label="SPY"><span>-2.96%</span><small>-3.60 pp</small></td>
+</tr><tr data-day="2026-06-01" data-symbol="AVGO" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-06-09&quot;,&quot;quotes&quot;:&quot;$481.57 → $392.16&quot;,&quot;stock&quot;:-18.5664,&quot;soxx&quot;:-7.0858,&quot;spy&quot;:-2.9648,&quot;vsSOXX&quot;:-11.4805,&quot;vsSPY&quot;:-15.6015},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-07-02&quot;,&quot;quotes&quot;:&quot;$481.57 → $360.45&quot;,&quot;stock&quot;:-25.1511,&quot;soxx&quot;:-6.3966,&quot;spy&quot;:-1.9472,&quot;vsSOXX&quot;:-18.7545,&quot;vsSPY&quot;:-23.2039},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-09-02&quot;,&quot;quotes&quot;:&quot;$481.57 → $367.24&quot;,&quot;stock&quot;:-23.7411,&quot;soxx&quot;:-17.1171,&quot;spy&quot;:0.7359,&quot;vsSOXX&quot;:-6.624,&quot;vsSPY&quot;:-24.477},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-12-02&quot;,&quot;quotes&quot;:&quot;$481.57 → $340.36&quot;,&quot;stock&quot;:-29.3228,&quot;soxx&quot;:-30.0045,&quot;spy&quot;:-2.7265,&quot;vsSOXX&quot;:0.6816,&quot;vsSPY&quot;:-26.5963},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AVGO/history/">AVGO</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-01<small>2026-06-02 → 2026-06-09</small></td>
+<td data-label="Stock"><strong>-18.57%</strong><small>$481.57 → $392.16</small></td>
+<td data-label="SOXX"><span>-7.09%</span><small>-11.48 pp</small></td>
+<td data-label="SPY"><span>-2.96%</span><small>-15.60 pp</small></td>
+</tr><tr data-day="2026-06-01" data-symbol="MU" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-06-09&quot;,&quot;quotes&quot;:&quot;$1,064.10 → $935.89&quot;,&quot;stock&quot;:-12.0487,&quot;soxx&quot;:-7.0858,&quot;spy&quot;:-2.9648,&quot;vsSOXX&quot;:-4.9628,&quot;vsSPY&quot;:-9.0838},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-07-02&quot;,&quot;quotes&quot;:&quot;$1,064.10 → $975.56&quot;,&quot;stock&quot;:-8.3206,&quot;soxx&quot;:-6.3966,&quot;spy&quot;:-1.9472,&quot;vsSOXX&quot;:-1.9241,&quot;vsSPY&quot;:-6.3735},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-09-02&quot;,&quot;quotes&quot;:&quot;$1,064.10 → $956.08&quot;,&quot;stock&quot;:-10.1513,&quot;soxx&quot;:-17.1171,&quot;spy&quot;:0.7359,&quot;vsSOXX&quot;:6.9658,&quot;vsSPY&quot;:-10.8872},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-12-02&quot;,&quot;quotes&quot;:&quot;$1,064.10 → $719.51&quot;,&quot;stock&quot;:-32.3832,&quot;soxx&quot;:-30.0045,&quot;spy&quot;:-2.7265,&quot;vsSOXX&quot;:-2.3788,&quot;vsSPY&quot;:-29.6567},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/MU/history/">MU</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-01<small>2026-06-02 → 2026-06-09</small></td>
+<td data-label="Stock"><strong>-12.05%</strong><small>$1,064.10 → $935.89</small></td>
+<td data-label="SOXX"><span>-7.09%</span><small>-4.96 pp</small></td>
+<td data-label="SPY"><span>-2.96%</span><small>-9.08 pp</small></td>
+</tr><tr data-day="2026-06-01" data-symbol="AMAT" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-06-09&quot;,&quot;quotes&quot;:&quot;$490.05 → $499.21&quot;,&quot;stock&quot;:1.8692,&quot;soxx&quot;:-7.0858,&quot;spy&quot;:-2.9648,&quot;vsSOXX&quot;:8.955,&quot;vsSPY&quot;:4.834},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-07-02&quot;,&quot;quotes&quot;:&quot;$490.05 → $603.04&quot;,&quot;stock&quot;:23.0568,&quot;soxx&quot;:-6.3966,&quot;spy&quot;:-1.9472,&quot;vsSOXX&quot;:29.4534,&quot;vsSPY&quot;:25.004},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-09-02&quot;,&quot;quotes&quot;:&quot;$490.05 → $438.46&quot;,&quot;stock&quot;:-10.5275,&quot;soxx&quot;:-17.1171,&quot;spy&quot;:0.7359,&quot;vsSOXX&quot;:6.5896,&quot;vsSPY&quot;:-11.2634},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-12-02&quot;,&quot;quotes&quot;:&quot;$490.05 → $331.23&quot;,&quot;stock&quot;:-32.4089,&quot;soxx&quot;:-30.0045,&quot;spy&quot;:-2.7265,&quot;vsSOXX&quot;:-2.4045,&quot;vsSPY&quot;:-29.6824},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/AMAT/history/">AMAT</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-01<small>2026-06-02 → 2026-06-09</small></td>
+<td data-label="Stock"><strong>+1.87%</strong><small>$490.05 → $499.21</small></td>
+<td data-label="SOXX"><span>-7.09%</span><small>+8.96 pp</small></td>
+<td data-label="SPY"><span>-2.96%</span><small>+4.83 pp</small></td>
+</tr><tr data-day="2026-06-01" data-symbol="KLAC" data-group="Buy watchlist" data-periods="{&quot;1w&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-06-09&quot;,&quot;quotes&quot;:&quot;$204.52 → $213.94&quot;,&quot;stock&quot;:4.6059,&quot;soxx&quot;:-7.0858,&quot;spy&quot;:-2.9648,&quot;vsSOXX&quot;:11.6917,&quot;vsSPY&quot;:7.5707},&quot;1m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-07-02&quot;,&quot;quotes&quot;:&quot;$204.52 → $235.55&quot;,&quot;stock&quot;:15.1721,&quot;soxx&quot;:-6.3966,&quot;spy&quot;:-1.9472,&quot;vsSOXX&quot;:21.5687,&quot;vsSPY&quot;:17.1193},&quot;3m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-09-02&quot;,&quot;quotes&quot;:&quot;$204.52 → $172.26&quot;,&quot;stock&quot;:-15.7735,&quot;soxx&quot;:-17.1171,&quot;spy&quot;:0.7359,&quot;vsSOXX&quot;:1.3436,&quot;vsSPY&quot;:-16.5095},&quot;6m&quot;:{&quot;period&quot;:&quot;2026-06-02 → 2026-12-02&quot;,&quot;quotes&quot;:&quot;$204.52 → $146.96&quot;,&quot;stock&quot;:-28.1439,&quot;soxx&quot;:-30.0045,&quot;spy&quot;:-2.7265,&quot;vsSOXX&quot;:1.8605,&quot;vsSPY&quot;:-25.4174},&quot;12m&quot;:&quot;pending&quot;}">
+<td><a href="https://finance.yahoo.com/quote/KLAC/history/">KLAC</a><small>Buy watchlist</small></td>
+<td data-label="Review and window">2026-06-01<small>2026-06-02 → 2026-06-09</small></td>
+<td data-label="Stock"><strong>+4.61%</strong><small>$204.52 → $213.94</small></td>
+<td data-label="SOXX"><span>-7.09%</span><small>+11.69 pp</small></td>
+<td data-label="SPY"><span>-2.96%</span><small>+7.57 pp</small></td>
+</tr></tbody></table></div>
+<button type="button" class="hist-more" hidden></button>
+<details class="hist-method panel"><summary>How to read the comparisons</summary>
+<p>Each stock starts at the first US close strictly after its watchlist date. A week is seven calendar days. Month periods use the same date in the target month or its last day. If markets are closed, we use the next session. The stock and both funds must have prices on the same two dates.</p>
+<p>The number below each fund is the stock’s return minus the fund’s return in percentage points (pp). A positive difference means the stock did better, even when both fell. We exclude dividends, fees and taxes.</p>
+<p>Each named row in the <a href="/best_buy_watchlist_history.csv">watchlist log</a> counts once, including repeat appearances and conditional ideas. Windows can overlap. Counts describe those rows and cannot be read as portfolio performance. We exclude no-buy rows, incomplete windows and dates without a log entry. The <a href="https://github.com/renqipan/stocks_pick_USA/blob/c76bb96905a511ebecfb46e6830ba611ca0ed4cd/market_feed.json">November 23 two-to-three-year list</a> remains in the log even though a later revision that day removed it.</p>
+<p>Stock links open Yahoo Finance price histories. We use the Close column for each stock, <a href="https://finance.yahoo.com/quote/SOXX/history/">SOXX</a> and <a href="https://finance.yahoo.com/quote/SPY/history/">SPY</a>. This accounts for the <a href="https://www.sec.gov/Archives/edgar/data/319201/000119312526212093/d116682d8k.htm">KLA 10-for-1 split</a> and <a href="https://www.ishares.com/us/literature/sai/sai-ishares-trust-3-31.pdf#page=3">SOXX 3-for-1 split</a>. Original log quotes are kept separately.</p>
+</details>
+</section>
+<section id="decisions" aria-labelledby="hist-review-title">
+<h2 id="hist-review-title">Review archive</h2>
+<p>Across 27 review dates, 13 ended with no fresh buys. Each row shows the day’s last review. Select a stock to follow its score or expand a score to see the full ranking. Version links run from earliest to latest.</p>
+<div class="hist-filters" hidden><label>Conviction<select id="rev-ticker"><option value="">Top score</option><option value="ADI">ADI</option><option value="ALAB">ALAB</option><option value="AMAT">AMAT</option><option value="AMD">AMD</option><option value="ASML">ASML</option><option value="AVGO">AVGO</option><option value="CAMT">CAMT</option><option value="CRDO">CRDO</option><option value="FORM">FORM</option><option value="KLAC">KLAC</option><option value="LRCX">LRCX</option><option value="MRVL">MRVL</option><option value="MU">MU</option><option value="NVDA">NVDA</option><option value="PDFS">PDFS</option><option value="TSM">TSM</option><option value="VRT">VRT</option></select></label><label>Buy watchlist<select id="rev-list"><option value="">All reviews</option><option value="empty">No fresh buys</option><option value="listed">Stocks listed</option></select></label><label>Sort by<select id="rev-sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="highest">Highest score</option></select></label></div>
+<p id="rev-caption" class="hist-caption" role="status"></p>
+<div class="table-wrap"><table aria-label="Daily reviews and conviction scores">
+<thead><tr><th>Review date</th><th>Buy watchlist</th><th>Conviction</th><th>Risk / 100</th><th>Versions</th></tr></thead>
+<tbody><tr data-day="2026-12-20" data-status="empty" data-scores="{&quot;AMAT&quot;:86,&quot;TSM&quot;:87,&quot;LRCX&quot;:84,&quot;KLAC&quot;:84,&quot;ASML&quot;:82,&quot;AVGO&quot;:81,&quot;ADI&quot;:79,&quot;MU&quot;:80,&quot;CRDO&quot;:74,&quot;MRVL&quot;:73,&quot;AMD&quot;:73,&quot;NVDA&quot;:70}">
+<td>2026-12-20</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>TSM  87</summary><small>TSM 87 · AMAT 86 · LRCX 84 · KLAC 84 · ASML 82 · AVGO 81 · MU 80 · ADI 79 · CRDO 74 · MRVL 73 · AMD 73 · NVDA 70</small></details></td>
+<td data-label="Risk">74</td>
+<td data-label="Versions"><a href="/market_feed.json" aria-label="2026-12-20 review version 1">Feed</a></td></tr><tr data-day="2026-12-17" data-status="empty" data-scores="{&quot;AMAT&quot;:87,&quot;TSM&quot;:87,&quot;LRCX&quot;:85,&quot;KLAC&quot;:84,&quot;ASML&quot;:82,&quot;AVGO&quot;:81,&quot;ADI&quot;:79,&quot;MU&quot;:78,&quot;CRDO&quot;:74,&quot;MRVL&quot;:73,&quot;AMD&quot;:73,&quot;NVDA&quot;:70}">
+<td>2026-12-17</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>AMAT · TSM  87</summary><small>AMAT 87 · TSM 87 · LRCX 85 · KLAC 84 · ASML 82 · AVGO 81 · ADI 79 · MU 78 · CRDO 74 · MRVL 73 · AMD 73 · NVDA 70</small></details></td>
+<td data-label="Risk">74</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/158fa2a7c86a08cba59b2b5f64fc4ba1415c363d/market_feed.json" aria-label="2026-12-17 review version 1">Feed</a></td></tr><tr data-day="2026-12-15" data-status="empty" data-scores="{&quot;TSM&quot;:88,&quot;AMAT&quot;:87,&quot;LRCX&quot;:86,&quot;KLAC&quot;:84,&quot;ASML&quot;:82,&quot;AVGO&quot;:81,&quot;ADI&quot;:79,&quot;MU&quot;:77,&quot;CRDO&quot;:75,&quot;AMD&quot;:74,&quot;MRVL&quot;:73,&quot;NVDA&quot;:70}">
+<td>2026-12-15</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>TSM  88</summary><small>TSM 88 · AMAT 87 · LRCX 86 · KLAC 84 · ASML 82 · AVGO 81 · ADI 79 · MU 77 · CRDO 75 · AMD 74 · MRVL 73 · NVDA 70</small></details></td>
+<td data-label="Risk">86</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/abfe55024ddfba34788aa2a23cd0e3288ff4d211/market_feed.json" aria-label="2026-12-15 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/1ad8d881fc7f91eebc028b2f01a4e136d5440454/market_feed.json" aria-label="2026-12-15 review version 2">v2</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/9a9f3801561f993386a19cd7dece9cd42904a0df/market_feed.json" aria-label="2026-12-15 review version 3">v3</a></td></tr><tr data-day="2026-12-10" data-status="empty" data-scores="{&quot;LRCX&quot;:86,&quot;TSM&quot;:87,&quot;KLAC&quot;:83,&quot;ASML&quot;:82,&quot;ADI&quot;:80,&quot;AMAT&quot;:79,&quot;MU&quot;:77,&quot;AVGO&quot;:82,&quot;MRVL&quot;:73,&quot;CRDO&quot;:72,&quot;NVDA&quot;:70}">
+<td>2026-12-10</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>TSM  87</summary><small>TSM 87 · LRCX 86 · KLAC 83 · ASML 82 · AVGO 82 · ADI 80 · AMAT 79 · MU 77 · MRVL 73 · CRDO 72 · NVDA 70</small></details></td>
+<td data-label="Risk">84</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/0d65c5d768c8ffa8b17dec4b247d461465cfcd0c/market_feed.json" aria-label="2026-12-10 review version 1">Feed</a></td></tr><tr data-day="2026-12-09" data-status="empty" data-scores="{&quot;LRCX&quot;:86,&quot;TSM&quot;:86,&quot;KLAC&quot;:83,&quot;ASML&quot;:82,&quot;ADI&quot;:80,&quot;AMAT&quot;:79,&quot;MU&quot;:78,&quot;AVGO&quot;:77,&quot;MRVL&quot;:73,&quot;CRDO&quot;:72,&quot;NVDA&quot;:68}">
+<td>2026-12-09</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>LRCX · TSM  86</summary><small>LRCX 86 · TSM 86 · KLAC 83 · ASML 82 · ADI 80 · AMAT 79 · MU 78 · AVGO 77 · MRVL 73 · CRDO 72 · NVDA 68</small></details></td>
+<td data-label="Risk">88</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/b9025845a66b5633241d77ca4c88fcf6578ad332/market_feed.json" aria-label="2026-12-09 review version 1">Feed</a></td></tr><tr data-day="2026-11-23" data-status="empty" data-scores="{&quot;ASML&quot;:86,&quot;LRCX&quot;:84,&quot;KLAC&quot;:83,&quot;FORM&quot;:81,&quot;MU&quot;:80,&quot;AVGO&quot;:78,&quot;CRDO&quot;:77,&quot;PDFS&quot;:74,&quot;MRVL&quot;:72,&quot;NVDA&quot;:69}">
+<td>2026-11-23</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>ASML  86</summary><small>ASML 86 · LRCX 84 · KLAC 83 · FORM 81 · MU 80 · AVGO 78 · CRDO 77 · PDFS 74 · MRVL 72 · NVDA 69</small></details></td>
+<td data-label="Risk">90</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/b958d1c2fec2a98c12e5aba6e6872fafbe70d7d8/market_feed.json" aria-label="2026-11-23 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/50e737036ba37dbc0d238737acb7db56339f538f/market_feed.json" aria-label="2026-11-23 review version 2">v2</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/c76bb96905a511ebecfb46e6830ba611ca0ed4cd/market_feed.json" aria-label="2026-11-23 review version 3">v3</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/9f53aff90aa7b1a7df3c73f39ec4371d34343f8d/market_feed.json" aria-label="2026-11-23 review version 4">v4</a></td></tr><tr data-day="2026-10-27" data-status="listed" data-scores="{&quot;MU&quot;:86,&quot;ASML&quot;:86,&quot;NVDA&quot;:84,&quot;LRCX&quot;:83,&quot;AVGO&quot;:80,&quot;CRDO&quot;:79,&quot;MRVL&quot;:79,&quot;KLAC&quot;:78,&quot;FORM&quot;:73,&quot;PDFS&quot;:69}">
+<td>2026-10-27</td>
+<td data-label="Buy watchlist">MU, ASML, NVDA, LRCX<small>Conditional only</small></td>
+<td data-label="Conviction"><details><summary>MU · ASML  86</summary><small>MU 86 · ASML 86 · NVDA 84 · LRCX 83 · AVGO 80 · CRDO 79 · MRVL 79 · KLAC 78 · FORM 73 · PDFS 69</small></details></td>
+<td data-label="Risk">82</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/273491e3d49888fc280f10ca44079514b242c83c/market_feed.json" aria-label="2026-10-27 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/80dce15383babcfebdc40e6a51e78f40da024aa6/market_feed.json" aria-label="2026-10-27 review version 2">v2</a></td></tr><tr data-day="2026-10-15" data-status="listed" data-scores="{&quot;MU&quot;:86,&quot;AVGO&quot;:86,&quot;ASML&quot;:85,&quot;NVDA&quot;:83,&quot;KLAC&quot;:78,&quot;CRDO&quot;:77,&quot;MRVL&quot;:78,&quot;FORM&quot;:72,&quot;PDFS&quot;:69}">
+<td>2026-10-15</td>
+<td data-label="Buy watchlist">MU, AVGO, ASML, NVDA</td>
+<td data-label="Conviction"><details><summary>MU · AVGO  86</summary><small>MU 86 · AVGO 86 · ASML 85 · NVDA 83 · KLAC 78 · MRVL 78 · CRDO 77 · FORM 72 · PDFS 69</small></details></td>
+<td data-label="Risk">82</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/74b236e900e451654f1685c2847234eccb3dc18e/market_feed.json" aria-label="2026-10-15 review version 1">Feed</a></td></tr><tr data-day="2026-09-04" data-status="listed" data-scores="{&quot;AVGO&quot;:88,&quot;NVDA&quot;:84,&quot;MU&quot;:85,&quot;KLAC&quot;:83,&quot;LRCX&quot;:81,&quot;AMAT&quot;:80,&quot;CRDO&quot;:79,&quot;FORM&quot;:78,&quot;MRVL&quot;:75,&quot;PDFS&quot;:76}">
+<td>2026-09-04</td>
+<td data-label="Buy watchlist">AVGO, MU, NVDA, KLAC</td>
+<td data-label="Conviction"><details><summary>AVGO  88</summary><small>AVGO 88 · MU 85 · NVDA 84 · KLAC 83 · LRCX 81 · AMAT 80 · CRDO 79 · FORM 78 · PDFS 76 · MRVL 75</small></details></td>
+<td data-label="Risk">76</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/983b77592f3d5a6625cc60213708dc867d3aecb9/market_feed.json" aria-label="2026-09-04 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/5be48e1dff34747fb0c6678633562743cf3cf4d0/market_feed.json" aria-label="2026-09-04 review version 2">v2</a></td></tr><tr data-day="2026-08-28" data-status="listed" data-scores="{&quot;NVDA&quot;:86,&quot;KLAC&quot;:83,&quot;AVGO&quot;:81,&quot;LRCX&quot;:79,&quot;AMAT&quot;:78,&quot;FORM&quot;:78,&quot;MU&quot;:78,&quot;MRVL&quot;:78,&quot;PDFS&quot;:76,&quot;CRDO&quot;:73}">
+<td>2026-08-28</td>
+<td data-label="Buy watchlist">NVDA, KLAC</td>
+<td data-label="Conviction"><details><summary>NVDA  86</summary><small>NVDA 86 · KLAC 83 · AVGO 81 · LRCX 79 · AMAT 78 · FORM 78 · MU 78 · MRVL 78 · PDFS 76 · CRDO 73</small></details></td>
+<td data-label="Risk">72</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/b395ecda53b48c93b078d459ec267dc3922eec03/market_feed.json" aria-label="2026-08-28 review version 1">Feed</a></td></tr><tr data-day="2026-08-24" data-status="listed" data-scores="{&quot;AVGO&quot;:84,&quot;KLAC&quot;:83,&quot;LRCX&quot;:79,&quot;AMAT&quot;:78,&quot;FORM&quot;:78,&quot;NVDA&quot;:77,&quot;MU&quot;:76,&quot;PDFS&quot;:76,&quot;CRDO&quot;:73,&quot;MRVL&quot;:72}">
+<td>2026-08-24</td>
+<td data-label="Buy watchlist">AVGO, KLAC</td>
+<td data-label="Conviction"><details><summary>AVGO  84</summary><small>AVGO 84 · KLAC 83 · LRCX 79 · AMAT 78 · FORM 78 · NVDA 77 · MU 76 · PDFS 76 · CRDO 73 · MRVL 72</small></details></td>
+<td data-label="Risk">86</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/16234097a9c5ffe137242e32b5982a46c6266b71/market_feed.json" aria-label="2026-08-24 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/d5db832d9c4855ac49a716f98e1fa187ab19d2ec/market_feed.json" aria-label="2026-08-24 review version 2">v2</a></td></tr><tr data-day="2026-07-30" data-status="empty" data-scores="{&quot;NVDA&quot;:75,&quot;AVGO&quot;:74,&quot;MU&quot;:72,&quot;KLAC&quot;:72,&quot;AMAT&quot;:71,&quot;VRT&quot;:69,&quot;LRCX&quot;:79,&quot;FORM&quot;:79,&quot;PDFS&quot;:66,&quot;CAMT&quot;:68}">
+<td>2026-07-30</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>LRCX · FORM  79</summary><small>LRCX 79 · FORM 79 · NVDA 75 · AVGO 74 · MU 72 · KLAC 72 · AMAT 71 · VRT 69 · CAMT 68 · PDFS 66</small></details></td>
+<td data-label="Risk">98</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/df4dbaf7d6dd66dd341ba4cecfb9ef4cbd05452f/market_feed.json" aria-label="2026-07-30 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/1fdd419bc170ecedfe9b1073bfbac888695d2848/market_feed.json" aria-label="2026-07-30 review version 2">v2</a></td></tr><tr data-day="2026-07-14" data-status="empty" data-scores="{&quot;NVDA&quot;:76,&quot;AVGO&quot;:75,&quot;MU&quot;:74,&quot;KLAC&quot;:74,&quot;AMAT&quot;:73,&quot;VRT&quot;:72,&quot;FORM&quot;:72,&quot;PDFS&quot;:68,&quot;CAMT&quot;:68}">
+<td>2026-07-14</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>NVDA  76</summary><small>NVDA 76 · AVGO 75 · MU 74 · KLAC 74 · AMAT 73 · VRT 72 · FORM 72 · PDFS 68 · CAMT 68</small></details></td>
+<td data-label="Risk">96</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/0adf026ef94a79dfd4ef199f6936c4ceb4cd877e/market_feed.json" aria-label="2026-07-14 review version 1">Feed</a></td></tr><tr data-day="2026-07-10" data-status="empty" data-scores="{&quot;NVDA&quot;:78,&quot;AVGO&quot;:77,&quot;MU&quot;:77,&quot;KLAC&quot;:76,&quot;AMAT&quot;:75,&quot;VRT&quot;:74,&quot;FORM&quot;:74,&quot;PDFS&quot;:69,&quot;CAMT&quot;:68}">
+<td>2026-07-10</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>NVDA  78</summary><small>NVDA 78 · AVGO 77 · MU 77 · KLAC 76 · AMAT 75 · VRT 74 · FORM 74 · PDFS 69 · CAMT 68</small></details></td>
+<td data-label="Risk">94</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/dd71aa4094d21bde88b4cc2feacb45bf3b74f79f/market_feed.json" aria-label="2026-07-10 review version 1">Feed</a></td></tr><tr data-day="2026-06-26" data-status="empty" data-scores="{&quot;NVDA&quot;:79,&quot;AVGO&quot;:78,&quot;MU&quot;:79,&quot;KLAC&quot;:77,&quot;AMAT&quot;:76,&quot;FORM&quot;:73,&quot;MRVL&quot;:70,&quot;CRDO&quot;:66,&quot;ALAB&quot;:67}">
+<td>2026-06-26</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>NVDA · MU  79</summary><small>NVDA 79 · MU 79 · AVGO 78 · KLAC 77 · AMAT 76 · FORM 73 · MRVL 70 · ALAB 67 · CRDO 66</small></details></td>
+<td data-label="Risk">91</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/186279dd0c581f1370e5eec67014efa911d92a45/market_feed.json" aria-label="2026-06-26 review version 1">Feed</a></td></tr><tr data-day="2026-06-24" data-status="listed" data-scores="{&quot;NVDA&quot;:87,&quot;AVGO&quot;:82,&quot;KLAC&quot;:82,&quot;AMAT&quot;:79,&quot;MU&quot;:78,&quot;MRVL&quot;:72,&quot;CRDO&quot;:70,&quot;ALAB&quot;:69}">
+<td>2026-06-24</td>
+<td data-label="Buy watchlist">NVDA, AVGO, KLAC</td>
+<td data-label="Conviction"><details><summary>NVDA  87</summary><small>NVDA 87 · AVGO 82 · KLAC 82 · AMAT 79 · MU 78 · MRVL 72 · CRDO 70 · ALAB 69</small></details></td>
+<td data-label="Risk">84</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/57d8cb6f9fd958157972241ac05924bbde12ff09/market_feed.json" aria-label="2026-06-24 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/6d066492af462dbdf8110d825b83e93aa6c02ca0/market_feed.json" aria-label="2026-06-24 review version 2">v2</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/d2cefd4864e3ef00dcc379e663750a726efd8d49/market_feed.json" aria-label="2026-06-24 review version 3">v3</a></td></tr><tr data-day="2026-06-18" data-status="listed" data-scores="{&quot;NVDA&quot;:86,&quot;MU&quot;:82,&quot;KLAC&quot;:81,&quot;AVGO&quot;:79,&quot;AMAT&quot;:78,&quot;MRVL&quot;:73,&quot;CRDO&quot;:72,&quot;ALAB&quot;:71}">
+<td>2026-06-18</td>
+<td data-label="Buy watchlist">NVDA, MU, KLAC</td>
+<td data-label="Conviction"><details><summary>NVDA  86</summary><small>NVDA 86 · MU 82 · KLAC 81 · AVGO 79 · AMAT 78 · MRVL 73 · CRDO 72 · ALAB 71</small></details></td>
+<td data-label="Risk">88</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/3d1b2672f2e4c715d7a01cc40b698ddaef07ce93/market_feed.json" aria-label="2026-06-18 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/34ad95e6f8ad75fd461faafbbcefda257ad2a0e0/market_feed.json" aria-label="2026-06-18 review version 2">v2</a></td></tr><tr data-day="2026-06-11" data-status="empty" data-scores="{&quot;NVDA&quot;:80,&quot;AVGO&quot;:78,&quot;AMAT&quot;:75,&quot;KLAC&quot;:75,&quot;MU&quot;:76,&quot;CRDO&quot;:68,&quot;ALAB&quot;:67,&quot;MRVL&quot;:69}">
+<td>2026-06-11</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>NVDA  80</summary><small>NVDA 80 · AVGO 78 · MU 76 · AMAT 75 · KLAC 75 · MRVL 69 · CRDO 68 · ALAB 67</small></details></td>
+<td data-label="Risk">91</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/9b2984a5545161b68d599eb34d5e5c465150d5f1/market_feed.json" aria-label="2026-06-11 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/b203b8c94028c3ebb14423a558bda0841d6d9e64/market_feed.json" aria-label="2026-06-11 review version 2">v2</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/1a379e0a93c8644826ec790ae31b49a77b3d4c64/market_feed.json" aria-label="2026-06-11 review version 3">v3</a></td></tr><tr data-day="2026-06-10" data-status="empty" data-scores="{&quot;NVDA&quot;:79,&quot;AVGO&quot;:78,&quot;AMAT&quot;:76,&quot;KLAC&quot;:76,&quot;MU&quot;:74,&quot;CRDO&quot;:71,&quot;MRVL&quot;:70}">
+<td>2026-06-10</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>NVDA  79</summary><small>NVDA 79 · AVGO 78 · AMAT 76 · KLAC 76 · MU 74 · CRDO 71 · MRVL 70</small></details></td>
+<td data-label="Risk">88</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/ae9885ee9ecbdf15e3757ac9930b1df6a8cd5e82/market_feed.json" aria-label="2026-06-10 review version 1">Feed</a></td></tr><tr data-day="2026-06-08" data-status="empty" data-scores="{&quot;NVDA&quot;:79,&quot;AVGO&quot;:78,&quot;AMAT&quot;:76,&quot;KLAC&quot;:76,&quot;MU&quot;:74,&quot;CRDO&quot;:71,&quot;MRVL&quot;:70}">
+<td>2026-06-08</td>
+<td data-label="Buy watchlist">No fresh buys</td>
+<td data-label="Conviction"><details><summary>NVDA  79</summary><small>NVDA 79 · AVGO 78 · AMAT 76 · KLAC 76 · MU 74 · CRDO 71 · MRVL 70</small></details></td>
+<td data-label="Risk">88</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/c75b46285643b5202611f587fde5aa0a02ddedcd/market_feed.json" aria-label="2026-06-08 review version 1">Feed</a></td></tr><tr data-day="2026-06-05" data-status="listed" data-scores="{}">
+<td>2026-06-05</td>
+<td data-label="Buy watchlist">NVDA, AVGO, MU, AMAT, KLAC</td>
+<td data-label="Conviction"><span>Unscored</span></td>
+<td data-label="Risk">—</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/7c506aaae401373c646c7f24659aa99997454995/market_feed.json" aria-label="2026-06-05 review version 1">Feed</a></td></tr><tr data-day="2026-06-04" data-status="listed" data-scores="{}">
+<td>2026-06-04</td>
+<td data-label="Buy watchlist">NVDA, AVGO, MU, AMAT, KLAC</td>
+<td data-label="Conviction"><span>Unscored</span></td>
+<td data-label="Risk">—</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/59e183602131fc664bf22094ca317b5afc8f5ee5/market_feed.json" aria-label="2026-06-04 review version 1">Feed</a></td></tr><tr data-day="2026-06-03" data-status="listed" data-scores="{}">
+<td>2026-06-03</td>
+<td data-label="Buy watchlist">NVDA, AVGO, MU, AMAT, KLAC</td>
+<td data-label="Conviction"><span>Unscored</span></td>
+<td data-label="Risk">—</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/9b8cfaeb0517804be8cdd4cd2bf728507a5eff70/market_feed.json" aria-label="2026-06-03 review version 1">Feed</a></td></tr><tr data-day="2026-06-02" data-status="listed" data-scores="{}">
+<td>2026-06-02</td>
+<td data-label="Buy watchlist">NVDA, AVGO, MU, AMAT, KLAC</td>
+<td data-label="Conviction"><span>Unscored</span></td>
+<td data-label="Risk">—</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/b08db58d61ccf39fc10d278ed3200bfb0936ca59/market_feed.json" aria-label="2026-06-02 review version 1">v1</a> · <a href="https://github.com/renqipan/stocks_pick_USA/blob/c570fc2bee27a073f58ef0a1404b06fa9dadbc33/market_feed.json" aria-label="2026-06-02 review version 2">v2</a></td></tr><tr data-day="2026-06-01" data-status="listed" data-scores="{}">
+<td>2026-06-01</td>
+<td data-label="Buy watchlist">NVDA, AVGO, MU, AMAT, KLAC</td>
+<td data-label="Conviction"><span>Unscored</span></td>
+<td data-label="Risk">—</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/aff1657a3929d4154db39f3a84714c8305226cd0/market_feed.json" aria-label="2026-06-01 review version 1">Feed</a></td></tr><tr data-day="2026-05-29" data-status="listed" data-scores="{}">
+<td>2026-05-29</td>
+<td data-label="Buy watchlist">NVDA, AVGO, MU, AMAT, KLAC</td>
+<td data-label="Conviction"><span>Unscored</span></td>
+<td data-label="Risk">—</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/609e393d16722036ae8211fa0089734377827619/market_feed.json" aria-label="2026-05-29 review version 1">Feed</a></td></tr><tr data-day="2026-05-28" data-status="listed" data-scores="{}">
+<td>2026-05-28</td>
+<td data-label="Buy watchlist">NVDA, AVGO, MU, AMAT, KLAC</td>
+<td data-label="Conviction"><span>Unscored</span></td>
+<td data-label="Risk">—</td>
+<td data-label="Versions"><a href="https://github.com/renqipan/stocks_pick_USA/blob/5f9552c08df4b2adb34a1a3b509d451c268473e8/market_feed.json" aria-label="2026-05-28 review version 1">Feed</a></td></tr></tbody></table></div>
+<button type="button" class="hist-more" hidden></button>
+<p class="hist-caption">Higher risk scores indicate more market risk. The scoring model changed over time. Unscored reviews predate the model. A listing can carry conditions and does not establish that an entry signal fired.</p>
+</section>
+</div><script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const value = id => byId(id).value;
+  const count = (n, noun) => n + ' ' + noun + (n === 1 ? '' : 's');
+  const signed = n => (n >= 0 ? '+' : '') + n.toFixed(2);
+  function color(node, n, suffix) {
+    node.textContent = signed(n) + suffix;
+    node.className = n > 0 ? 'hist-positive' : n < 0 ? 'hist-negative' : '';
+  }
+  function updateReturn(row, data) {
+    const cells = row.cells;
+    cells[1].querySelector('small').textContent = data.period;
+    color(cells[2].firstElementChild, data.stock, '%');
+    cells[2].lastElementChild.textContent = data.quotes;
+    cells[3].firstElementChild.textContent = signed(data.soxx) + '%';
+    cells[4].firstElementChild.textContent = signed(data.spy) + '%';
+    color(cells[3].lastElementChild, data.vsSOXX, ' pp');
+    color(cells[4].lastElementChild, data.vsSPY, ' pp');
+  }
+  function setup(id, prefix) {
+    const section = byId(id);
+    const perf = prefix === 'perf';
+    const body = section.querySelector('tbody');
+    const more = section.querySelector('button');
+    const caption = byId(prefix + '-caption');
+    const controls = section.querySelector('.hist-filters');
+    const rows = Array.from(body.rows, row => {
+      const d = row.dataset;
+      const info = JSON.parse(perf ? d.periods : d.scores);
+      const score = !perf && row.cells[2].querySelector('summary');
+      return {row, info, d, score, title:score ? score.textContent : ''};
+    });
+    const limit = 8;
+    let all = false;
+    function display() {
+      const symbol = value(prefix + '-ticker');
+      const group = value(prefix + '-list');
+      const sort = value(prefix + '-sort');
+      const windowKey = value('perf-window');
+      let pending = 0, missing = 0;
+      const matches = [];
+      for (const item of rows) {
+        const {row, d, info, score, title} = item;
+        row.hidden = true;
+        if (perf) {
+          if ((symbol && d.symbol !== symbol) || (group && d.group !== group)) continue;
+          const data = info[windowKey];
+          if (data === 'pending') { pending++; continue; }
+          if (typeof data !== 'object') { missing++; continue; }
+          updateReturn(row, data);
+          item.rank = sort === 'worst' ? -data.stock : data[sort];
+        } else {
+          if ((symbol && !(symbol in info)) || (group && d.status !== group)) continue;
+          item.rank = symbol ? info[symbol] : Math.max(-1, ...Object.values(info));
+          if (score) score.textContent = symbol ? symbol + '  ' + item.rank : title;
+        }
+        matches.push(item);
+      }
+      matches.sort((a, b) => {
+        const dateOrder = b.d.day.localeCompare(a.d.day);
+        if (sort === 'old') return -dateOrder;
+        if (sort === 'new') return dateOrder;
+        return b.rank - a.rank || dateOrder;
+      });
+      const n = matches.length;
+      const shown = all ? n : Math.min(limit, n);
+      for (const {row} of matches.slice(0, shown)) {
+        row.hidden = false;
+        body.append(row);
+      }
+      section.querySelector('.table-wrap').hidden = !n;
+      more.hidden = n <= limit;
+      more.textContent = all ? 'Show fewer' : 'Show all ' + n + (perf ? ' comparisons' : ' reviews');
+      more.setAttribute('aria-expanded', String(all));
+      let message = n ? 'Showing ' + shown + ' of ' + count(n, perf ? 'comparison' : 'review') : 'No matching reviews';
+      if (perf) {
+        if (!n) message = 'No complete windows';
+        byId('perf-n').textContent = n;
+        for (const fund of ['SOXX','SPY']) {
+          const wins = matches.filter(item => item.info[windowKey]['vs' + fund] > 0).length;
+          byId('perf-' + fund.toLowerCase()).textContent = n ? wins + ' / ' + n : '—';
+        }
+        if (pending) message += ' · ' + pending + ' pending';
+        if (missing) message += ' · ' + missing + ' missing prices';
+        if (n) message += ' · pp = stock return minus fund return in percentage points';
+      }
+      caption.textContent = message;
+    }
+    controls.addEventListener('change', () => { all = false; display(); });
+    more.addEventListener('click', () => {
+      all = !all;
+      display();
+      if (!all) section.scrollIntoView({block:'start'});
+    });
+    display();
+    controls.hidden = false;
+    if (perf) section.querySelector('.hist-stats').hidden = false;
+  }
+  setup('comparisons', 'perf');
+  setup('decisions', 'rev');
+})();
+</script>
+</main>
+  <footer class="shell footer">
+    <div class="credits">
+      <a href="/" class="brand"><img src="/assets/silicon.svg" width="24" height="24" alt="">SiliconScope</a>
+      <span>December 20, 2026 · Shanghai &nbsp; / &nbsp; U.S. close December 18</span>
+      <a href="/history">History</a><a href="/methodology">Methodology</a><a href="/data">Data &amp; API</a><a href="/feed.xml">RSS</a>
+    </div>
+    <div class="disclaimer">
+<strong>Educational information only. Not financial advice.</strong>
+        The dashboard is a research artifact based on public sources and SEC filings available during this run. Scores are ordinal research judgments, not calibrated probabilities, price targets, or backtested alpha. Point-in-time consensus history, transaction costs, walk-forward validation, and similar-event samples are required before treating the framework as a quantitative trading strategy. It does not consider personal risk tolerance, tax status, liquidity needs, or portfolio concentration. Verify all data before trading.
+      </div>
+  </footer>
+  <dialog id="search-dialog" aria-label="Search the report">
+    <div class="search-bar"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><input type="search" id="query" aria-label="Search" placeholder="Search stocks and research" autocomplete="off" autofocus>
+      <button class="icon-button close" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+    </div>
+    <div class="results"></div>
+  </dialog>
+</body>
+</html>

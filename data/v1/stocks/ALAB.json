@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ALAB",
+  "company": "Astera Labs",
+  "cik": "0001736297",
+  "sector": "connectivity",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/alab",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/ALAB.json",
+  "latest_period": "Q3 2026",
+  "coverage": "ten_year",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 240.62,
+    "previous_close": 237.81,
+    "change_percent": 1.18,
+    "forward_pe": 34.88,
+    "trailing_pe": 94.96,
+    "source_url": "https://stockanalysis.com/stocks/alab/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/alab/",
+    "analyst_annual_sales_m": 2030,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/alab/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      201.43,
+      186.61,
+      181.2,
+      192.18,
+      179.5,
+      187.07,
+      184.34,
+      187.8,
+      207.41,
+      237.81,
+      240.62
+    ],
+    "adjusted_close": [
+      201.43,
+      186.61,
+      181.2,
+      192.18,
+      179.5,
+      187.07,
+      184.34,
+      187.8,
+      207.41,
+      237.81,
+      240.62
+    ],
+    "volume": [
+      5820522,
+      4195921,
+      3772750,
+      3374460,
+      3894640,
+      3777797,
+      4339119,
+      2973094,
+      4772120,
+      5912236,
+      5492251
+    ],
+    "source_url": "https://stockanalysis.com/stocks/alab/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/alab/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 584.9,
+        "growth_pct": 153.67,
+        "operating_income_m": 179.06,
+        "net_income_m": 182.94,
+        "eps": 0.99,
+        "operating_margin_pct": 30.614
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 392.4,
+        "growth_pct": 104.46,
+        "operating_income_m": 89.25,
+        "net_income_m": 153.09,
+        "eps": 0.83,
+        "operating_margin_pct": 22.745
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 308.36,
+        "growth_pct": 93.4,
+        "operating_income_m": 61.83,
+        "net_income_m": 80.31,
+        "eps": 0.44,
+        "operating_margin_pct": 20.051
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 270.58,
+        "growth_pct": 91.77,
+        "operating_income_m": 66.96,
+        "net_income_m": 44.98,
+        "eps": 0.25,
+        "operating_margin_pct": 24.747
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/alab/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 436.74,
+      "capex_m": 92.05,
+      "net_income_m": 461.32,
+      "cash_after_capex_m": 344.69
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/alab/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 128.23
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 2030,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/alab/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": {
+    "ticker": "ALAB",
+    "company": "Astera Labs",
+    "vertical": "Rack connectivity",
+    "reference_price": 240.62,
+    "reference_date": "2026-12-18",
+    "quote_url": "https://stockanalysis.com/stocks/alab/history/",
+    "quarter": "Q3 2026",
+    "quarterly_revenue_m": 584.899,
+    "quarterly_growth_percent": 154,
+    "quarterly_net_income_m": 182.944,
+    "quarterly_net_margin_percent": 31.277878744877317,
+    "quarterly_weighted_average_shares_m": 184.077,
+    "share_basis": "Diluted weighted average",
+    "subsequent_share_adjustment_m": 0,
+    "starting_shares_m": 184.077,
+    "assumed_terminal_diluted_shares_m": 224.38883584937494,
+    "assumed_terminal_net_margin": 0.2,
+    "terminal_pe": 25,
+    "baseline_revenue_b": 1.556243,
+    "baseline_basis": "Latest four reported quarters. FY sales plus current year to date less the prior-year period.",
+    "revenue_bridge_m": {
+      "annual": 852.525,
+      "current_ytd": 1285.66,
+      "prior_ytd": 581.942
+    },
+    "technology_thesis": "Scorpio switches became the largest product line as sales grew 154% in Q3.",
+    "milestones": [
+      "Check Q4 sales against $730M–$750M and monitor whether Orion wins multiple customers."
+    ],
+    "failure": "One direct buyer accounted for 53% of Q3 sales. The valuation also requires unusually large future sales.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/q326exhibit991.htm",
+      "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm",
+      "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm"
+    ],
+    "filing_links": {
+      "Results": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/q326exhibit991.htm",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm"
+    },
+    "ten_x_share_price": 2406.2,
+    "required_eps": 96.24799999999999,
+    "required_net_income_b": 21.59697667283064,
+    "required_revenue_b": 107.98488336415319,
+    "required_revenue_cagr_percent": 52.80182991021996,
+    "required_revenue_b_at_20_pe": 134.98110420519149,
+    "scenarios": [
+      {
+        "label": "Slower growth",
+        "revenue_cagr_percent": 10.0,
+        "revenue_b": 4.036493547333408,
+        "net_margin": 0.12,
+        "annual_share_growth_percent": 3.0,
+        "diluted_shares_m": 247.384095360528,
+        "pe": 18,
+        "net_income_b": 0.4843792256800089,
+        "share_price": 35.24408490987944,
+        "price_multiple": 0.1464719678741561,
+        "annualized_price_return_percent": -17.476915646389923
+      },
+      {
+        "label": "Starting illustration",
+        "revenue_cagr_percent": 20.0,
+        "revenue_b": 9.635846465205038,
+        "net_margin": 0.2,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 224.38883584937494,
+        "pe": 25,
+        "net_income_b": 1.9271692930410078,
+        "share_price": 214.7131435646218,
+        "price_multiple": 0.8923329048483991,
+        "annualized_price_return_percent": -1.132696182982118
+      },
+      {
+        "label": "Higher growth",
+        "revenue_cagr_percent": 30.0,
+        "revenue_b": 21.45413129305634,
+        "net_margin": 0.25,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 224.38883584937494,
+        "pe": 30,
+        "net_income_b": 5.363532823264085,
+        "share_price": 717.0855184877985,
+        "price_multiple": 2.9801575866004426,
+        "annualized_price_return_percent": 11.538274833034802
+      }
+    ],
+    "selection": "Comparison only",
+    "decision": "Monitor",
+    "reason": "One direct buyer accounted for 53% of Q3 sales. The valuation also requires unusually large future sales.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/q326exhibit991.htm",
+    "market_size_status": "No independently verified forecast for the 2036 addressable market. The sales threshold tests feasibility.",
+    "required_revenue_b_no_dilution": 88.58521547999999,
+    "implied_market_b_at_20pct_share": 539.9244168207659
+  },
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001736297",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=ALAB",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

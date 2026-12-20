@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.0",
+  "ticker": "VICR",
+  "company": "Vicor",
+  "cik": "0000751978",
+  "sector": "analog",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/vicr",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/VICR.json",
+  "latest_period": "Q3 2026",
+  "coverage": "ten_year",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 145.01,
+    "previous_close": 146.65,
+    "change_percent": -1.12,
+    "forward_pe": 28.18,
+    "trailing_pe": 37.97,
+    "source_url": "https://stockanalysis.com/stocks/vicr/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/vicr/",
+    "analyst_annual_sales_m": 642.1,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/vicr/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      140.75,
+      131.81,
+      134,
+      132.81,
+      122.94,
+      127.33,
+      124.27,
+      126.79,
+      137.01,
+      146.65,
+      145.01
+    ],
+    "adjusted_close": [
+      140.75,
+      131.81,
+      134,
+      132.81,
+      122.94,
+      127.33,
+      124.27,
+      126.79,
+      137.01,
+      146.65,
+      145.01
+    ],
+    "volume": [
+      782677,
+      589325,
+      472871,
+      818252,
+      702023,
+      714111,
+      434190,
+      368176,
+      447755,
+      660484,
+      634564
+    ],
+    "source_url": "https://stockanalysis.com/stocks/vicr/history/"
+  },
+  "financials": {
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/vicr/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 96.07,
+      "capex_m": 45.24,
+      "net_income_m": 180.29,
+      "cash_after_capex_m": 50.83
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/vicr/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 41.28,
+      "FY 2024": 355.83,
+      "FY 2023": 37.27,
+      "FY 2022": 93.04,
+      "FY 2021": 98.15
+    },
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/vicr/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 197.11,
+        "growth_pct": 78.51,
+        "operating_income_m": 72.15,
+        "net_income_m": 63.32,
+        "eps": 1.33,
+        "operating_margin_pct": 36.604
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 143.35,
+        "growth_pct": 49.25,
+        "operating_income_m": 34.88,
+        "net_income_m": 49.77,
+        "eps": 1.04,
+        "operating_margin_pct": 24.332
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 112.97,
+        "growth_pct": 20.22,
+        "operating_income_m": 16.88,
+        "net_income_m": 20.66,
+        "eps": 0.45,
+        "operating_margin_pct": 14.942
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 107.26,
+        "growth_pct": 11.54,
+        "operating_income_m": 16.2,
+        "net_income_m": 46.53,
+        "eps": 1.01,
+        "operating_margin_pct": 15.103
+      }
+    ]
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 642.1,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/vicr/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": {
+    "ticker": "VICR",
+    "company": "Vicor",
+    "vertical": "Power delivery",
+    "reference_price": 145.01,
+    "reference_date": "2026-12-18",
+    "quote_url": "https://stockanalysis.com/stocks/vicr/history/",
+    "quarter": "Q3 2026",
+    "quarterly_revenue_m": 197.114,
+    "quarterly_growth_percent": 78.5,
+    "quarterly_net_income_m": 63.321,
+    "quarterly_net_margin_percent": 32.12405004210761,
+    "quarterly_weighted_average_shares_m": 47.609,
+    "share_basis": "Diluted weighted average",
+    "subsequent_share_adjustment_m": 0,
+    "starting_shares_m": 47.609,
+    "assumed_terminal_diluted_shares_m": 58.035105341530404,
+    "assumed_terminal_net_margin": 0.2,
+    "terminal_pe": 25,
+    "baseline_revenue_b": 0.560699,
+    "baseline_basis": "Latest four reported quarters. FY sales plus current year to date less the prior-year period.",
+    "revenue_bridge_m": {
+      "annual": 407.701,
+      "current_ytd": 453.435,
+      "prior_ytd": 300.437
+    },
+    "technology_thesis": "Vicor licensed vertical power delivery technology to a large cloud provider effective January 2027. The deal value is undisclosed.",
+    "milestones": [
+      "Track recurring royalties separately from product revenue and new licenses."
+    ],
+    "failure": "Royalties made up 33.8% of Q3 sales. A $43.6M tax benefit in late 2025 inflated four-quarter profit.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/751978/000119312526425697/d153882dex991.htm",
+      "https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm",
+      "https://www.sec.gov/Archives/edgar/data/751978/000119312526085102/vicr-20251231.htm",
+      "https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/",
+      "https://www.vicorpower.com/press-room/2026/vicor-announces-new-vpd-license"
+    ],
+    "filing_links": {
+      "Results": "https://www.sec.gov/Archives/edgar/data/751978/000119312526425697/d153882dex991.htm",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/751978/000119312526085102/vicr-20251231.htm",
+      "800V": "https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/",
+      "License": "https://www.vicorpower.com/press-room/2026/vicor-announces-new-vpd-license"
+    },
+    "ten_x_share_price": 1450.1,
+    "required_eps": 58.004,
+    "required_net_income_b": 3.3662682502301293,
+    "required_revenue_b": 16.831341251150647,
+    "required_revenue_cagr_percent": 40.52024372285137,
+    "required_revenue_b_at_20_pe": 21.03917656393831,
+    "scenarios": [
+      {
+        "label": "Slower growth",
+        "revenue_cagr_percent": 10.0,
+        "revenue_b": 1.454308803635611,
+        "net_margin": 0.12,
+        "annual_share_growth_percent": 3.0,
+        "diluted_shares_m": 63.98251490419432,
+        "pe": 18,
+        "net_income_b": 0.17451705643627333,
+        "share_price": 49.09633546847334,
+        "price_multiple": 0.33857206722621436,
+        "annualized_price_return_percent": -10.264329430447205
+      },
+      {
+        "label": "Starting illustration",
+        "revenue_cagr_percent": 20.0,
+        "revenue_b": 3.4717004203032555,
+        "net_margin": 0.2,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 58.035105341530404,
+        "pe": 25,
+        "net_income_b": 0.6943400840606512,
+        "share_price": 299.10348226928073,
+        "price_multiple": 2.0626403852788133,
+        "annualized_price_return_percent": 7.5083884093299025
+      },
+      {
+        "label": "Higher growth",
+        "revenue_cagr_percent": 30.0,
+        "revenue_b": 7.729711852124248,
+        "net_margin": 0.25,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 58.035105341530404,
+        "pe": 30,
+        "net_income_b": 1.932427963031062,
+        "share_price": 998.9270899013258,
+        "price_multiple": 6.888677262956526,
+        "annualized_price_return_percent": 21.286812831973336
+      }
+    ],
+    "four_quarter_net_income_m": 180.29,
+    "cash_flow": {
+      "period": "Last four quarters",
+      "operating_m": 96.072,
+      "capex_m": 45.243
+    },
+    "selection": "Comparison only",
+    "decision": "Monitor",
+    "reason": "Royalties made up 33.8% of Q3 sales. A $43.6M tax benefit in late 2025 inflated four-quarter profit.",
+    "source": "https://www.sec.gov/Archives/edgar/data/751978/000119312526425697/d153882dex991.htm",
+    "market_size_status": "No independently verified forecast for the 2036 addressable market. The sales threshold tests feasibility.",
+    "required_revenue_b_no_dilution": 13.80756218,
+    "implied_market_b_at_20pct_share": 84.15670625575324
+  },
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000751978",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=VICR",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

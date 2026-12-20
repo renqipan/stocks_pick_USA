@@ -19,5 +19,10 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/mcp.js": {
+      "includeFiles": "data/v1/**/*.json"
+    }
+  }
 }

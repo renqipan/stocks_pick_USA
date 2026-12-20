@@ -35,6 +35,26 @@ snapshot_date,watchlist_name,ticker,company,close
 2026-07-10,Best Buy Watchlist Today,NONE,No fresh buys,
 2026-07-14,Best Buy Watchlist Today,NONE,No fresh buys,
 2026-07-30,Best Buy Watchlist Today,NONE,No fresh buys,
+2026-08-24,Best Buy Watchlist Today,AVGO,Broadcom,368.45
+2026-08-24,Best Buy Watchlist Today,KLAC,KLA,183.99
+2026-08-28,Best Buy Watchlist Today,NVDA,NVIDIA,227.98
+2026-08-28,Best Buy Watchlist Today,KLAC,KLA,183.83
+2026-09-04,Best Buy Watchlist Today,AVGO,Broadcom,357.16
+2026-09-04,Best Buy Watchlist Today,NVDA,NVIDIA,228.45
+2026-09-04,Best Buy Watchlist Today,KLAC,KLA,172.94
+2026-09-04,Best Buy Watchlist Today,MU,Micron Technology,958.16
+2026-10-15,Best Buy Watchlist Today,MU,Micron Technology,914.13
+2026-10-15,Best Buy Watchlist Today,AVGO,Broadcom,346.25
+2026-10-15,Best Buy Watchlist Today,ASML,ASML Holding,1650.0
+2026-10-15,Best Buy Watchlist Today,NVDA,NVIDIA,221.3
+2026-10-27,Best Buy Watchlist Today,MU,Micron Technology,903.70
+2026-10-27,Best Buy Watchlist Today,ASML,ASML Holding,1590.90
+2026-10-27,Best Buy Watchlist Today,NVDA,NVIDIA,216.00
+2026-10-27,Best Buy Watchlist Today,LRCX,Lam Research,237.50
+2026-11-23,Best Buy Watchlist Today,NONE,No fresh buys,
+2026-11-23,Two- to Three-Year Investment Picks,TSM,Taiwan Semiconductor,318.71
+2026-11-23,Two- to Three-Year Investment Picks,ASML,ASML Holding,1266.22
+2026-11-23,Two- to Three-Year Investment Picks,MU,Micron Technology,594.51
 2026-12-09,Best Buy Watchlist Today,NONE,No fresh buys,
 2026-12-09,Short-Term Research Priorities,LRCX,Lam Research,188.97
 2026-12-09,Short-Term Research Priorities,TSM,Taiwan Semiconductor,337.64
@@ -43,3 +63,28 @@ snapshot_date,watchlist_name,ticker,company,close
 2026-12-10,Short-Term Research Priorities,TSM,Taiwan Semiconductor,341.43
 2026-12-10,Short-Term Research Priorities,LRCX,Lam Research,191.72
 2026-12-10,Short-Term Research Priorities,KLAC,KLA,143.60
+2026-12-15,Best Buy Watchlist Today,NONE,No fresh buys,
+2026-12-15,Short-Term Research Priorities,TSM,Taiwan Semiconductor,323.20
+2026-12-15,Short-Term Research Priorities,AMAT,Applied Materials,297.27
+2026-12-15,Short-Term Research Priorities,LRCX,Lam Research,174.49
+2026-12-15,2–3 Year Picks,TSM,Taiwan Semiconductor,323.20
+2026-12-15,2–3 Year Picks,AMAT,Applied Materials,297.27
+2026-12-15,Long-term 10x Research,CRDO,Credo Technology,83.70
+2026-12-15,Long-term 10x Research,ONTO,Onto Innovation,165.67
+2026-12-15,Long-term 10x Research,FORM,FormFactor,72.98
+2026-12-17,Best Buy Watchlist Today,NONE,No fresh buys,
+2026-12-17,Short-Term Research Priorities,AMAT,Applied Materials,304.90
+2026-12-17,Short-Term Research Priorities,TSM,Taiwan Semiconductor,333.40
+2026-12-17,Short-Term Research Priorities,LRCX,Lam Research,184.87
+2026-12-17,2–3 Year Picks,AMAT,Applied Materials,304.90
+2026-12-17,Long-term 10x Research,CRDO,Credo Technology,92.63
+2026-12-17,Long-term 10x Research,ONTO,Onto Innovation,175.66
+2026-12-17,Long-term 10x Research,FORM,FormFactor,77.47
+2026-12-20,Best Buy Watchlist Today,NONE,No fresh buys,
+2026-12-20,Short-Term Research Priorities,AMAT,Applied Materials,328.26
+2026-12-20,Short-Term Research Priorities,TSM,Taiwan Semiconductor,355.06
+2026-12-20,Short-Term Research Priorities,LRCX,Lam Research,197.18
+2026-12-20,2–3 Year Picks,AMAT,Applied Materials,328.26
+2026-12-20,Long-term 10x Research,CRDO,Credo Technology,102.41
+2026-12-20,Long-term 10x Research,ONTO,Onto Innovation,188.37
+2026-12-20,Long-term 10x Research,FORM,FormFactor,84.20

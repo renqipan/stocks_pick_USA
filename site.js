@@ -60,6 +60,7 @@ window.addEventListener('resize', markSection);
 
 // The links and all of the research remain usable as a single document without JS.
 function navigate() {
+  if (!pages.length) return;
   let target = document.getElementById(location.hash.slice(1)) || $('#top');
   if (target.matches('.score-view')) {
     showComparison(scoreControls.find(button => button.getAttribute('aria-controls') === target.id));
@@ -98,19 +99,28 @@ function showComparison(selected) {
     let count = 0;
     for (const row of view.querySelectorAll('tr[data-symbol]')) {
       row.hidden = (scoreFilter.value === 'high' && Number(row.dataset.score) < 82)
-        || (scoreFilter.value === 'moved' && Number(row.dataset.change) === 0);
+        || (scoreFilter.value === 'moved' && Number(row.dataset.change) === 0)
+        || (scoreFilter.value === 'evidence' && row.dataset.evidence !== 'yes');
       if (!row.hidden) count++;
     }
     $('.score-status').textContent = selected.textContent + ' for ' + count + ' stocks';
   }
 }
 for (const button of scoreControls) button.addEventListener('click', () => showComparison(button));
-scoreFilter.addEventListener('change', () => showComparison($('.view-switch [aria-pressed=true]')));
-showComparison(scoreControls[0]);
-$('.score-tools').hidden = false;
+if (scoreFilter) {
+  scoreFilter.addEventListener('change', () => showComparison($('.view-switch [aria-pressed=true]')));
+  showComparison(scoreControls[0]);
+  $('.score-tools').hidden = false;
+}
 
 // Report search uses the same text and tickers as the visible report.
-const catalog = [];
+const catalog = [...(window.researchCatalog || [])];
+const companies = new Map(catalog.filter(item => item.group === 'Company')
+  .map(item => [item.title.split(' · ')[0], item]));
+function symbols(term) {
+  const words = term.trim().toUpperCase().split(/(?:\s+VS\.?\s+|[,+/\s]+)/).filter(Boolean);
+  return words.every(t => companies.has(t)) ? [...new Set(words)] : [];
+}
 function entry(el, title, group, extra = '') {
   if (!el.id) el.id = 'item-' + catalog.length;
   catalog.push({title, group, hash: '#' + el.id,
@@ -150,8 +160,13 @@ function showResults() {
     if (labels.some(label => label.startsWith(term))) return 2;
     return Number(title.includes(term));
   };
-  const matching = term ? catalog.filter(item => item.terms.includes(term))
-    .sort((a,b) => relevance(b) - relevance(a)) : catalog.slice(0, pages.length);
+  const tokens = term.split(/\s+/);
+  const matching = term ? catalog.filter(item => tokens.every(word => item.terms.includes(word)))
+    .sort((a,b) => relevance(b) - relevance(a)) : catalog.filter(item =>
+      ['Earnings', 'Documentation','Directory', 'Sectors', 'Research', 'Section'].includes(item.group));
+  const compare = symbols(term);
+  if (compare.length > 1) matching.unshift({title: compare.join(' vs '), group: 'Compare',
+    hash: '/stocks?compare=' + compare.join(',')});
   results.replaceChildren();
   for (const item of matching) {
     const link = document.createElement('a');
@@ -161,14 +176,15 @@ function showResults() {
     label.textContent = item.group;
     link.append(item.title, label);
     link.addEventListener('click', e => {
-      e.preventDefault();
       search.close();
+      if (!item.hash.startsWith('#')) return;
+      e.preventDefault();
       if (location.hash === item.hash) navigate();
       else location.hash = item.hash;
     });
     results.append(link);
   }
-  if (!matching.length) results.textContent = 'No matches in this report.';
+  if (!matching.length) results.textContent = 'No matches. Try a company name, ticker or sector.';
   results.scrollTop = 0;
 }
 function openSearch() {
@@ -350,4 +366,107 @@ function setupTenYearModel(form) {
   calculate();
   new ResizeObserver(calculate).observe(chart);
 }
-setupTenYearModel($('#longterm .ten-model'));
+if ($('#longterm .ten-model')) setupTenYearModel($('#longterm .ten-model'));
+
+// A personal list stays on this device. Only explicit filters appear in shared URLs.
+const saved = new Set();
+try {
+  for (const ticker of JSON.parse(localStorage.getItem('scope-saved') || '[]')) {
+    if (companies.has(ticker)) saved.add(ticker);
+  }
+} catch {}
+const filters = $('#filters');
+function directory() {
+  if (!filters) return;
+  const term = $('#lookup').value.trim().toLowerCase();
+  const selected = symbols(term);
+  const industry = $('#industry').value;
+  const level = $('#level').value;
+  const onlySaved = $('#saved-only').getAttribute('aria-pressed') === 'true';
+  let count = 0;
+  for (const row of $$('#peers tr[data-ticker]')) {
+    const t = row.dataset.ticker;
+    const match = selected.length ? selected.includes(t) :
+      term.split(/\s+/).every(word => companies.get(t).terms.includes(word));
+    row.hidden = !match || (industry && row.dataset.industry !== industry)
+      || (level && (level === 'ten_year' ? !row.hasAttribute('data-ten') : row.dataset.level !== level))
+      || (onlySaved && !saved.has(t));
+    if (!row.hidden) count++;
+  }
+  $('#result-count').textContent = count ? count + (count === 1 ? ' company' : ' companies') +
+    (onlySaved ? ' · Saved in this browser' : '') : onlySaved && !saved.size ?
+    'Your list is empty. Turn off Saved and use + Save to add a company.' : 'No matching companies. Reset the filters to see all stocks.';
+  const params = new URLSearchParams();
+  if (term && !onlySaved) params.set(selected.length ? 'compare' : 'q', selected.length ? selected.join(',') : term);
+  if (industry) params.set('sector', industry);
+  if (level) params.set('coverage', level);
+  history.replaceState(null, '', location.pathname + (params.size ? '?' + params : ''));
+}
+for (const button of $$('[data-save]')) {
+  const t = button.dataset.save;
+  const reflect = () => {
+    button.textContent = saved.has(t) ? '✓ Saved' : '+ Save';
+    button.setAttribute('aria-pressed', String(saved.has(t)));
+    button.setAttribute('aria-label', (saved.has(t) ? 'Remove ' : 'Save ') + t);
+  };
+  reflect();
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    if (saved.has(t)) saved.delete(t);
+    else saved.add(t);
+    try { localStorage.setItem('scope-saved', JSON.stringify([...saved])); } catch {
+      button.title = 'Browser storage unavailable. Changes last until this page closes.';
+    }
+    reflect();
+    directory();
+  });
+}
+if (filters) {
+  const params = new URLSearchParams(location.search);
+  $('#lookup').value = params.get('compare')?.split(',').join(' vs ') || params.get('q') || '';
+  $('#industry').value = params.get('sector') || '';
+  $('#level').value = params.get('coverage') || '';
+  filters.addEventListener('input', directory);
+  $('#saved-only').addEventListener('click', e => {
+    e.currentTarget.setAttribute('aria-pressed', String(e.currentTarget.getAttribute('aria-pressed') !== 'true'));
+    directory();
+  });
+  $('#clear-filters').addEventListener('click', () => {
+    $('#lookup').value = $('#industry').value = $('#level').value = '';
+    $('#saved-only').setAttribute('aria-pressed', 'false');
+    directory();
+  });
+  filters.hidden = false;
+  directory();
+}
+
+for (const section of $$('[data-filings]')) {
+  const button = section.querySelector('button');
+  const box = section.querySelector('[aria-live]');
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    button.disabled = true;
+    box.textContent = 'Checking SEC submissions…';
+    try {
+      const response = await fetch('/api/filings?ticker=' + encodeURIComponent(section.dataset.filings),
+        {signal: AbortSignal.timeout(20000)});
+      if (!response.ok) throw new Error();
+      const {as_of, filings} = await response.json();
+      const list = document.createElement('ul');
+      for (const item of filings) {
+        if (new URL(item.url).origin !== 'https://www.sec.gov') continue;
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = item.url;
+        a.textContent = item.date + ' · ' + item.form + ' · ' + item.accession;
+        li.append(a);
+        if (Date.parse(item.accepted_at) > Date.parse(section.dataset.cutoff)) li.append(' · New since review');
+        list.append(li);
+      }
+      if (!list.childElementCount) throw new Error();
+      box.replaceChildren('SEC results as of ' + new Date(as_of).toLocaleString(), list);
+    } catch {
+      box.textContent = 'Filing check unavailable. Open EDGAR above for the latest documents.';
+    } finally { button.disabled = false; }
+  });
+}

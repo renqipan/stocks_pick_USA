@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "ticker": "TXN",
+  "company": "Texas Instruments",
+  "cik": "0000097476",
+  "sector": "analog",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/txn",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/TXN.json",
+  "latest_period": "Q3 2026",
+  "coverage": "comparison",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 299.9,
+    "previous_close": 290.88,
+    "change_percent": 3.1,
+    "forward_pe": 26.14,
+    "trailing_pe": 38.87,
+    "source_url": "https://stockanalysis.com/stocks/txn/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/txn/",
+    "analyst_annual_sales_m": 22420,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/txn/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      282.19,
+      274.31,
+      276.17,
+      284.52,
+      269.79,
+      275.85,
+      261.85,
+      259.04,
+      273.26,
+      290.88,
+      299.9
+    ],
+    "adjusted_close": [
+      282.19,
+      274.31,
+      276.17,
+      284.52,
+      269.79,
+      275.85,
+      261.85,
+      259.04,
+      273.26,
+      290.88,
+      299.9
+    ],
+    "volume": [
+      7014759,
+      6691283,
+      5422657,
+      5630441,
+      6892644,
+      7148154,
+      6763988,
+      6251527,
+      7900896,
+      8101743,
+      28977541
+    ],
+    "source_url": "https://stockanalysis.com/stocks/txn/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/txn/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 6055,
+        "growth_pct": 27.69,
+        "operating_income_m": 2879,
+        "net_income_m": 2411,
+        "eps": 2.62,
+        "operating_margin_pct": 47.547
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 5463,
+        "growth_pct": 22.82,
+        "operating_income_m": 2325,
+        "net_income_m": 1969,
+        "eps": 2.14,
+        "operating_margin_pct": 42.559
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 4825,
+        "growth_pct": 18.58,
+        "operating_income_m": 1825,
+        "net_income_m": 1536,
+        "eps": 1.68,
+        "operating_margin_pct": 37.824
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 4423,
+        "growth_pct": 10.38,
+        "operating_income_m": 1505,
+        "net_income_m": 1156,
+        "eps": 1.27,
+        "operating_margin_pct": 34.027
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/txn/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 9896,
+      "capex_m": 2578,
+      "net_income_m": 7113,
+      "cash_after_capex_m": 7318
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/txn/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 31.7,
+      "FY 2024": 35.82,
+      "FY 2023": 23.91,
+      "FY 2022": 17.22,
+      "FY 2021": 22.5
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 22420,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/txn/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000097476",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=TXN",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

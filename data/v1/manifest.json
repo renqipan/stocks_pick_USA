@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_date": "2026-12-18",
+  "formats": [
+    "text/html",
+    "application/json",
+    "application/rss+xml"
+  ],
+  "stocks": [
+    {
+      "ticker": "ACMR",
+      "company": "ACM Research",
+      "cik": "0001680062",
+      "sector": "equipment",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/acmr",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ACMR.json",
+      "latest_period": "Q3 2026",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "company": "Analog Devices",
+      "cik": "0000006281",
+      "sector": "analog",
+      "score": 79,
+      "url": "https://investai-three.vercel.app/stocks/adi",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ADI.json",
+      "latest_period": "Q4 2026",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "AEHR",
+      "company": "Aehr Test Systems",
+      "cik": "0001040470",
+      "sector": "test",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/aehr",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/AEHR.json",
+      "latest_period": "Q1 2027",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "ALAB",
+      "company": "Astera Labs",
+      "cik": "0001736297",
+      "sector": "connectivity",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/alab",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ALAB.json",
+      "latest_period": "Q3 2026",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "company": "Applied Materials",
+      "cik": "0000006951",
+      "sector": "equipment",
+      "score": 86,
+      "url": "https://investai-three.vercel.app/stocks/amat",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/AMAT.json",
+      "latest_period": "Q4 2026",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "cik": "0000002488",
+      "sector": "compute",
+      "score": 73,
+      "url": "https://investai-three.vercel.app/stocks/amd",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/AMD.json",
+      "latest_period": "Q3 2026",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "ASML",
+      "company": "ASML Holding",
+      "cik": "0000937966",
+      "sector": "equipment",
+      "score": 82,
+      "url": "https://investai-three.vercel.app/stocks/asml",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ASML.json",
+      "latest_period": "Q3 2026",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "cik": "0001730168",
+      "sector": "compute",
+      "score": 81,
+      "url": "https://investai-three.vercel.app/stocks/avgo",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/AVGO.json",
+      "latest_period": "Q4 2026",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "CAMT",
+      "company": "Camtek",
+      "cik": "0001109138",
+      "sector": "test",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/camt",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/CAMT.json",
+      "latest_period": "Q3 2026",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "company": "Coherent",
+      "cik": "0000820318",
+      "sector": "connectivity",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/cohr",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/COHR.json",
+      "latest_period": "Q1 2027",
+      "coverage": "comparison",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "CRDO",
+      "company": "Credo Technology",
+      "cik": "0001807794",
+      "sector": "connectivity",
+      "score": 74,
+      "url": "https://investai-three.vercel.app/stocks/crdo",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/CRDO.json",
+      "latest_period": "Q2 2027",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "FORM",
+      "company": "FormFactor",
+      "cik": "0001039399",
+      "sector": "test",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/form",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/FORM.json",
+      "latest_period": "Q3 2026",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "GFS",
+      "company": "GlobalFoundries",
+      "cik": "0001709048",
+      "sector": "foundry",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/gfs",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/GFS.json",
+      "latest_period": "Q3 2026",
+      "coverage": "comparison",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "company": "Intel",
+      "cik": "0000050863",
+      "sector": "foundry",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/intc",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/INTC.json",
+      "latest_period": "Q3 2026",
+      "coverage": "comparison",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "KLAC",
+      "company": "KLA",
+      "cik": "0000319201",
+      "sector": "equipment",
+      "score": 84,
+      "url": "https://investai-three.vercel.app/stocks/klac",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/KLAC.json",
+      "latest_period": "Q1 2027",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "cik": "0001633978",
+      "sector": "connectivity",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/lite",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/LITE.json",
+      "latest_period": "Q1 2027",
+      "coverage": "comparison",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "company": "Lam Research",
+      "cik": "0000707549",
+      "sector": "equipment",
+      "score": 84,
+      "url": "https://investai-three.vercel.app/stocks/lrcx",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/LRCX.json",
+      "latest_period": "Q1 2027",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "cik": "0001835632",
+      "sector": "compute",
+      "score": 73,
+      "url": "https://investai-three.vercel.app/stocks/mrvl",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/MRVL.json",
+      "latest_period": "Q3 2027",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "cik": "0000723125",
+      "sector": "memory",
+      "score": 80,
+      "url": "https://investai-three.vercel.app/stocks/mu",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/MU.json",
+      "latest_period": "Q1 2027",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "cik": "0001045810",
+      "sector": "compute",
+      "score": 70,
+      "url": "https://investai-three.vercel.app/stocks/nvda",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/NVDA.json",
+      "latest_period": "Q3 2027",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "NXPI",
+      "company": "NXP Semiconductors",
+      "cik": "0001413447",
+      "sector": "analog",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/nxpi",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/NXPI.json",
+      "latest_period": "Q3 2026",
+      "coverage": "comparison",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "ONTO",
+      "company": "Onto Innovation",
+      "cik": "0000704532",
+      "sector": "test",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/onto",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ONTO.json",
+      "latest_period": "Q3 2026",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "PDFS",
+      "company": "PDF Solutions",
+      "cik": "0001120914",
+      "sector": "test",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/pdfs",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/PDFS.json",
+      "latest_period": "Q3 2026",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "POET",
+      "company": "POET Technologies",
+      "cik": "0001437424",
+      "sector": "connectivity",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/poet",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/POET.json",
+      "latest_period": "Q3 2026",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance",
+        "historical_pe",
+        "forward_pe"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "company": "Qualcomm",
+      "cik": "0000804328",
+      "sector": "analog",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/qcom",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/QCOM.json",
+      "latest_period": "Q4 2026",
+      "coverage": "comparison",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "cik": "0002023554",
+      "sector": "memory",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/sndk",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/SNDK.json",
+      "latest_period": "Q1 2027",
+      "coverage": "comparison",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "company": "Taiwan Semiconductor Manufacturing",
+      "cik": "0001046179",
+      "sector": "foundry",
+      "score": 87,
+      "url": "https://investai-three.vercel.app/stocks/tsm",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/TSM.json",
+      "latest_period": "Q3 2026",
+      "coverage": "scored",
+      "missing": []
+    },
+    {
+      "ticker": "TXN",
+      "company": "Texas Instruments",
+      "cik": "0000097476",
+      "sector": "analog",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/txn",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/TXN.json",
+      "latest_period": "Q3 2026",
+      "coverage": "comparison",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    },
+    {
+      "ticker": "VICR",
+      "company": "Vicor",
+      "cik": "0000751978",
+      "sector": "analog",
+      "score": null,
+      "url": "https://investai-three.vercel.app/stocks/vicr",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/VICR.json",
+      "latest_period": "Q3 2026",
+      "coverage": "ten_year",
+      "missing": [
+        "conviction_score",
+        "reviewed_guidance"
+      ]
+    }
+  ],
+  "dictionary": "https://investai-three.vercel.app/data",
+  "mcp": "https://investai-three.vercel.app/api/mcp",
+  "feed": "https://investai-three.vercel.app/feed.xml",
+  "endpoints": {
+    "rankings": "https://investai-three.vercel.app/data/v1/rankings.json",
+    "history": "https://investai-three.vercel.app/data/v1/history.json",
+    "changes": "https://investai-three.vercel.app/data/v1/changes.json",
+    "schema": "https://investai-three.vercel.app/data/v1/stock.schema.json",
+    "micron_event": "https://investai-three.vercel.app/data/v1/events/MU/FY27Q1/r1.json"
+  },
+  "snapshots": [
+    "https://investai-three.vercel.app/data/v1/snapshots/2026-12-17.json",
+    "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json"
+  ],
+  "limitations": "US listings and ADRs. Peer coverage is selective. Estimate observations are intermittent. No real-time prices."
+}

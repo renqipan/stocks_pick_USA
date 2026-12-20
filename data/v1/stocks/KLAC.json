@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "ticker": "KLAC",
+  "company": "KLA",
+  "cik": "0000319201",
+  "sector": "equipment",
+  "score": 84,
+  "url": "https://investai-three.vercel.app/stocks/klac",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/KLAC.json",
+  "latest_period": "Q1 2027",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 152.82,
+    "previous_close": 151.3,
+    "change_percent": 1,
+    "forward_pe": 24.6,
+    "trailing_pe": 38.31,
+    "source_url": "https://stockanalysis.com/stocks/klac/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/klac/",
+    "analyst_annual_sales_m": 18880,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/klac/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      145.65,
+      140.18,
+      139.71,
+      143.6,
+      136.25,
+      142.1,
+      135.3,
+      132.71,
+      140.91,
+      151.3,
+      152.82
+    ],
+    "adjusted_close": [
+      145.65,
+      140.18,
+      139.71,
+      143.6,
+      136.25,
+      142.1,
+      135.3,
+      132.71,
+      140.91,
+      151.3,
+      152.82
+    ],
+    "volume": [
+      14381817,
+      10610308,
+      7816994,
+      8342375,
+      12172364,
+      9828109,
+      11741831,
+      11224939,
+      10742752,
+      12341942,
+      23365986
+    ],
+    "source_url": "https://stockanalysis.com/stocks/klac/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/klac/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Sep '26",
+        "revenue_m": 4136,
+        "growth_pct": 28.86,
+        "operating_income_m": 1862,
+        "net_income_m": 1549,
+        "eps": 1.18,
+        "operating_margin_pct": 45.019
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jun '26",
+        "revenue_m": 3658,
+        "growth_pct": 15.21,
+        "operating_income_m": 1554,
+        "net_income_m": 1363,
+        "eps": 1.04,
+        "operating_margin_pct": 42.482
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Mar '26",
+        "revenue_m": 3415,
+        "growth_pct": 11.49,
+        "operating_income_m": 1408,
+        "net_income_m": 1201,
+        "eps": 0.91,
+        "operating_margin_pct": 41.23
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Dec '25",
+        "revenue_m": 3297,
+        "growth_pct": 7.16,
+        "operating_income_m": 1362,
+        "net_income_m": 1146,
+        "eps": 0.87,
+        "operating_margin_pct": 41.31
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/klac/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 4512,
+      "capex_m": 474.81,
+      "net_income_m": 5258,
+      "cash_after_capex_m": 4037.19
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/klac/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 81.58,
+      "FY 2025": 29.16,
+      "FY 2024": 40.19,
+      "FY 2023": 19.65,
+      "FY 2022": 14.34
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 18880,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/klac/forecast/",
+    "note": null,
+    "previous_sales_m": 18880,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "KLAC",
+    "company": "KLA",
+    "previous_score": 84,
+    "score": 84,
+    "change": 0,
+    "factor_changes": {},
+    "meets_score_threshold": true,
+    "fresh_entry": false,
+    "headline": "Growth broadened outside China",
+    "score_rationale": "Subtracting reported China sales from total sales gives $2.71B elsewhere, up 39.5% versus 28.9% for the company. This broadens demand for inspection tools, though 24.60× forward earnings still prices in strong execution.",
+    "cash_quality": "Quarterly capex rose to $195M from $96M a year earlier. Cash after investment still covered 86% of profit. The 45% operating margin is calculated from revenue less cost of revenue, R&D and selling, general and administrative expenses.",
+    "upgrade_test": "Watch for sales near $4.70B, gross margin near 61.8% and further growth outside China.",
+    "downside_test": "Below $4.50B in sales or 60.8% gross margin, the premium to Lam and Applied would be harder to justify.",
+    "latest_quarter": {
+      "period": "Q1 FY27",
+      "end": "2026-09-30",
+      "currency": "$",
+      "revenue_m": 4136.015,
+      "sales_growth_yoy_percent": 28.9,
+      "operating_margin_percent": 45.0,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 4700,
+      "currency": "$",
+      "change_vs_quarter_percent": 13.636,
+      "estimate_currency": "$",
+      "fiscal_year": 2027,
+      "analyst_annual_sales_m": 18880,
+      "reported_fiscal_ytd_m": 4136.015,
+      "quarters_after_guided_quarter": 2,
+      "required_quarterly_average_m": 5021.9925,
+      "required_average_vs_guidance_percent": 6.851,
+      "interpretation": "To reach the FY27 sales estimate of $18.88B, Q3 and Q4 would need to average $5.02B per quarter, 6.9% above the midpoint for the coming quarter."
+    },
+    "cash_flow": {
+      "period": "Q1 FY27",
+      "currency": "$",
+      "operating_cash_m": 1530.939,
+      "capital_spending_m": 194.756,
+      "cash_after_capex_m": 1336.183,
+      "net_income_m": 1548.588,
+      "operating_cash_to_profit_percent": 98.86,
+      "after_capex_to_profit_percent": 86.28,
+      "comparability_note": ""
+    },
+    "valuation": {
+      "reference_close": 152.82,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 38.31,
+      "forward_pe": 24.6,
+      "pe_at_20pct_estimate_cut": 30.75,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      "Price history": "https://stockanalysis.com/stocks/klac/history/",
+      "Quote": "https://stockanalysis.com/stocks/klac/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/klac/forecast/",
+      "TSMC Texas": "https://pr.tsmc.com/english/news/3364",
+      "Samsung Texas": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000319201",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=KLAC",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 13,
+        "financial_quality_and_positioning_risk": 9,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 84
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 13,
+        "financial_quality_and_positioning_risk": 9,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 84
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 13,
+        "financial_quality_and_positioning_risk": 9,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 84
+      }
+    }
+  ],
+  "events": [],
+  "news": [
+    {
+      "publisher": "SEMI",
+      "date": "2026-12-17",
+      "url": "https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing",
+      "access": "Industry association statement",
+      "signal": "TSMC plans a $22.6B fab in Texas. Samsung’s additional $96B brings its US commitment to $133B. Follow delivery schedules to judge when equipment suppliers will recognize revenue.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "TSM",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "ASML"
+      ]
+    },
+    {
+      "publisher": "TechInsights",
+      "date": "2026-12-15",
+      "url": "https://www.techinsights.com/blog/panel-level-packaging-carbon-footprint-ai",
+      "access": "Public packaging analysis, latest relevant article reviewed",
+      "signal": "A 600 mm panel holds 81 large AI packages versus 12 on a 300 mm wafer in this example. Warping can damage many packages at once, increasing the value of early inspection.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "ONTO",
+        "KLAC"
+      ]
+    }
+  ],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

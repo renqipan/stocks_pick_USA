@@ -4,3 +4,4 @@
 node_modules/
 qa-*.png
 .vercel/
+__pycache__/

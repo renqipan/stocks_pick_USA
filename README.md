@@ -1,34 +1,33 @@
-# SiliconScope · Semiconductor Market Intelligence
+# SiliconScope
 
-Static website for US-listed AI data center and semiconductor market intelligence.
+[SiliconScope](https://investai-three.vercel.app/) covers selected U.S. semiconductor and infrastructure listings, including ADRs. The static HTML, RSS, sitemap, search catalog and JSON files are committed together. Vercel serves the generated files and two read-only Node functions.
 
-## Files
+## Preview and checks
 
-- `index.html` - dashboard, research sections and embedded historical closes.
-- `site.css` - layout, responsive tables and light/dark themes.
-- `site.js` - hash navigation, search, theme preference and index charts.
-- `assets/` - locally served artwork, fonts, logos and license files. See [asset notes](assets/README.md).
-- `market_feed.json` - structured research payload used by the dashboard process.
-- `vercel.json` - Vercel static deployment headers and routing configuration.
+Run from the project root with Python 3.10 or newer. The static build and tests use only the standard library.
 
-## Local Preview
-
-```bash
-python3 -m http.server 4173
+```sh
+python3 -B tools/build.py
+python3 -B tools/check_site.py
+python3 -B -m unittest tools.test_research
+python3 -B tools/serve.py
 ```
 
-Then open `http://127.0.0.1:4173/index.html`.
+Open [the local preview](http://127.0.0.1:4173/). The preview supports the same clean HTML links as production. Use Vercel for the live filing check and MCP service. The stock pages also link directly to EDGAR.
 
-## Updating the report
+## Updating a review
 
-The HTML contains the dated research snapshot and works without a build step. The JSON is a separate download. When changing dates, keep the overview, report sections, footer and JSON in sync. The four index links contain matching space-separated `data-dates` and `data-closes` lists in trading-day order. The small charts show the full interval. Their colors reflect the final session's change.
+1. Save the previous dated feed under `data/v1/snapshots/`. Set the new cutoff, review date, quote date, recent market events, rank decisions and weights in `market_feed.json`. Preserve the previous scores and their cutoff. Update the watchlist CSV with research observations, including empty entry decisions.
+2. Check primary releases against the periodic filing. Keep currencies, periods, per-share basis and account definitions explicit. Record material discrepancies on the affected financial row. Update `research/financials.json`, `research/prices.json` and the issuer registry. Keep the issuer allowlist in `api/filings.js` synchronized with the registry.
+3. Review the dated coverage in `tools/coverage.html`, the assumptions in `tools/longterm.html` and the editorial text and announcement ordering in `tools/build.py`. For a new event, add a source record in `research/events/`, an article, a versioned event path and a corresponding entry in the feed. Published event records and snapshots are immutable. Corrections use a new revision and a reference to the prior version with a reason for the change.
+4. Follow the [history refresh instructions](research/history/README.md) for split adjustments, benchmark prices and past review links. Run the checks above and review the rendered pages, including mobile and script-free navigation. Refresh dated test expectations only when the source evidence changes.
+5. Commit the inputs and generated public files together. Push to `main` for the connected Vercel deployment. Verify the deployment status, updated review date, clean URLs, JSON, RSS and both API functions.
 
-## Deploy To Vercel
+## Public interfaces
 
-This is a no-build static site. GitHub `main` is the production source of truth. Connect the repository to Vercel and use the project root as the output directory. `index.html` is the entry point and `vercel.json` supplies the static-site headers. Future production updates should be committed and pushed to GitHub for Vercel to deploy automatically.
+- [Company directory](https://investai-three.vercel.app/stocks), [sectors](https://investai-three.vercel.app/sectors), [rankings](https://investai-three.vercel.app/rankings) and [history](https://investai-three.vercel.app/history)
+- [Data dictionary](https://investai-three.vercel.app/data), [manifest](https://investai-three.vercel.app/data/v1/manifest.json) and [schema](data/v1/stock.schema.json)
+- [MCP client examples](tools/MCP.md) for the four read-only tools
+- `GET /api/filings?ticker=MU` checks recent SEC submissions. The function uses a 15-minute cache. Operators can set `SEC_USER_AGENT` to supply a contact address. New filings never change a published rating automatically.
 
-## Data Policy
-
-The current dashboard intentionally uses a US-listed universe only. China A-shares are excluded until source coverage and filing comparability meet the same confidence threshold.
-
-Educational information only. Not financial advice.
+User selections live in browser storage. Third-party data retains its original terms. See [asset notes](assets/README.md) for local fonts, logos and artwork.

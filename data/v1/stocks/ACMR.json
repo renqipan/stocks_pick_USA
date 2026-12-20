@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ACMR",
+  "company": "ACM Research",
+  "cik": "0001680062",
+  "sector": "equipment",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/acmr",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/ACMR.json",
+  "latest_period": "Q3 2026",
+  "coverage": "ten_year",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 41.53,
+    "previous_close": 41.39,
+    "change_percent": 0.34,
+    "forward_pe": 15.98,
+    "trailing_pe": 25.64,
+    "source_url": "https://stockanalysis.com/stocks/acmr/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/acmr/",
+    "analyst_annual_sales_m": 1250,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/acmr/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      41.62,
+      39.7,
+      39.47,
+      40.28,
+      37.81,
+      38.2,
+      36.35,
+      36.1,
+      38.47,
+      41.39,
+      41.53
+    ],
+    "adjusted_close": [
+      41.62,
+      39.7,
+      39.47,
+      40.28,
+      37.81,
+      38.2,
+      36.35,
+      36.1,
+      38.47,
+      41.39,
+      41.53
+    ],
+    "volume": [
+      1070249,
+      1320874,
+      887238,
+      821842,
+      766468,
+      1489035,
+      816174,
+      823365,
+      612343,
+      1165044,
+      1208210
+    ],
+    "source_url": "https://stockanalysis.com/stocks/acmr/history/"
+  },
+  "financials": {
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/acmr/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": -72.42,
+      "capex_m": 126.3,
+      "net_income_m": 115.88,
+      "cash_after_capex_m": -198.72
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/acmr/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 27.21,
+      "FY 2024": 9.13,
+      "FY 2023": 15.31,
+      "FY 2022": 11.68,
+      "FY 2021": 44.06
+    },
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/acmr/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 367.69,
+        "growth_pct": 36.6,
+        "operating_income_m": 55.53,
+        "net_income_m": 1.54,
+        "eps": 0.02,
+        "operating_margin_pct": 15.102
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 292.92,
+        "growth_pct": 36.01,
+        "operating_income_m": 49.74,
+        "net_income_m": 88.98,
+        "eps": 1.23,
+        "operating_margin_pct": 16.981
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 231.26,
+        "growth_pct": 34.19,
+        "operating_income_m": 36.18,
+        "net_income_m": 17.31,
+        "eps": 0.24,
+        "operating_margin_pct": 15.645
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 244.43,
+        "growth_pct": 9.38,
+        "operating_income_m": 23.04,
+        "net_income_m": 8.05,
+        "eps": 0.1,
+        "operating_margin_pct": 9.426
+      }
+    ]
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 1250,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/acmr/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": {
+    "ticker": "ACMR",
+    "company": "ACM Research",
+    "vertical": "Wafer processing",
+    "reference_price": 41.53,
+    "reference_date": "2026-12-18",
+    "quote_url": "https://stockanalysis.com/stocks/acmr/history/",
+    "quarter": "Q3 2026",
+    "quarterly_revenue_m": 367.687,
+    "quarterly_growth_percent": 36.6,
+    "quarterly_net_income_m": 1.544,
+    "quarterly_net_margin_percent": 0.4199223796326767,
+    "quarterly_weighted_average_shares_m": 73.62963,
+    "share_basis": "Diluted weighted average",
+    "subsequent_share_adjustment_m": 0,
+    "starting_shares_m": 73.62963,
+    "assumed_terminal_diluted_shares_m": 89.75410811627859,
+    "assumed_terminal_net_margin": 0.2,
+    "terminal_pe": 25,
+    "baseline_revenue_b": 1.136299,
+    "baseline_basis": "Latest four reported quarters. FY sales plus current year to date less the prior-year period.",
+    "revenue_bridge_m": {
+      "annual": 901.309,
+      "current_ytd": 891.869,
+      "prior_ytd": 656.879
+    },
+    "technology_thesis": "Cleaning and plating tools benefit from more complex manufacturing. This stock has the lowest required sales growth.",
+    "milestones": [
+      "Look for positive operating cash and revenue from additional regions. Four-quarter net margin was only 10.2%."
+    ],
+    "failure": "Operations used $106.3M in nine months. Two subsidiaries face U.S. export restrictions and nearly all revenue comes from mainland China.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1680062/000162828026070600/acmr-q32026xearningsreleas.htm",
+      "https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm",
+      "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm"
+    ],
+    "filing_links": {
+      "Results": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026070600/acmr-q32026xearningsreleas.htm",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm"
+    },
+    "ten_x_share_price": 415.3,
+    "required_eps": 16.612000000000002,
+    "required_net_income_b": 1.49099524402762,
+    "required_revenue_b": 7.454976220138099,
+    "required_revenue_cagr_percent": 20.696691023217404,
+    "required_revenue_b_at_20_pe": 9.318720275172623,
+    "scenarios": [
+      {
+        "label": "Slower growth",
+        "revenue_cagr_percent": 10.0,
+        "revenue_b": 2.9472669636691724,
+        "net_margin": 0.12,
+        "annual_share_growth_percent": 3.0,
+        "diluted_shares_m": 98.95206576204737,
+        "pe": 18,
+        "net_income_b": 0.3536720356403007,
+        "share_price": 64.33515654775852,
+        "price_multiple": 1.5491248867748257,
+        "annualized_price_return_percent": 4.474101088997062
+      },
+      {
+        "label": "Starting illustration",
+        "revenue_cagr_percent": 20.0,
+        "revenue_b": 7.035663905036695,
+        "net_margin": 0.2,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 89.75410811627859,
+        "pe": 25,
+        "net_income_b": 1.407132781007339,
+        "share_price": 391.9410516520216,
+        "price_multiple": 9.437540372068904,
+        "annualized_price_return_percent": 25.16585842957353
+      },
+      {
+        "label": "Higher growth",
+        "revenue_cagr_percent": 30.0,
+        "revenue_b": 15.664846642952691,
+        "net_margin": 0.25,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 89.75410811627859,
+        "pe": 30,
+        "net_income_b": 3.9162116607381727,
+        "share_price": 1308.9801936412628,
+        "price_multiple": 31.51890666123917,
+        "annualized_price_return_percent": 41.2072887419779
+      }
+    ],
+    "four_quarter_net_income_m": 115.884,
+    "cash_flow": {
+      "period": "9M 2026",
+      "operating_m": -106.339,
+      "capex_m": 112.485
+    },
+    "earnings_note": "Parent-attributable profit. Q3 included a $39.1M unrealized loss on short-term investments.",
+    "selection": "Comparison only",
+    "decision": "Monitor",
+    "reason": "Operations used $106.3M in nine months. Two subsidiaries face U.S. export restrictions and nearly all revenue comes from mainland China.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026070600/acmr-q32026xearningsreleas.htm",
+    "market_size_status": "No independently verified forecast for the 2036 addressable market. The sales threshold tests feasibility.",
+    "required_revenue_b_no_dilution": 6.1156770678,
+    "implied_market_b_at_20pct_share": 37.27488110069049
+  },
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001680062",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=ACMR",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

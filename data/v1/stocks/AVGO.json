@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AVGO",
+  "company": "Broadcom",
+  "cik": "0001730168",
+  "sector": "compute",
+  "score": 81,
+  "url": "https://investai-three.vercel.app/stocks/avgo",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/AVGO.json",
+  "latest_period": "Q4 2026",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 391.05,
+    "previous_close": 389.05,
+    "change_percent": 0.51,
+    "forward_pe": 19.8,
+    "trailing_pe": 42,
+    "source_url": "https://stockanalysis.com/stocks/avgo/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/avgo/",
+    "analyst_annual_sales_m": 179120,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/avgo/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      317.18,
+      310.22,
+      312.04,
+      316.37,
+      322.66,
+      350.8,
+      348.12,
+      349.95,
+      360.68,
+      389.05,
+      391.05
+    ],
+    "adjusted_close": [
+      317.18,
+      310.22,
+      312.04,
+      316.37,
+      322.66,
+      350.8,
+      348.12,
+      349.95,
+      360.68,
+      389.05,
+      391.05
+    ],
+    "volume": [
+      28288604,
+      22526725,
+      24124289,
+      37612723,
+      57158658,
+      59666364,
+      36493374,
+      32867453,
+      37809128,
+      42660457,
+      100311296
+    ],
+    "source_url": "https://stockanalysis.com/stocks/avgo/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/avgo/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q4 2026",
+        "ending": "Nov '26",
+        "revenue_m": 35442,
+        "growth_pct": 96.74,
+        "operating_income_m": 19504,
+        "net_income_m": 15719,
+        "eps": 3.22,
+        "operating_margin_pct": 55.031
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Aug '26",
+        "revenue_m": 29591,
+        "growth_pct": 85.5,
+        "operating_income_m": 16070,
+        "net_income_m": 13088,
+        "eps": 2.68,
+        "operating_margin_pct": 54.307
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "May '26",
+        "revenue_m": 22187,
+        "growth_pct": 47.87,
+        "operating_income_m": 10869,
+        "net_income_m": 9310,
+        "eps": 1.91,
+        "operating_margin_pct": 48.988
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Feb '26",
+        "revenue_m": 19311,
+        "growth_pct": 29.47,
+        "operating_income_m": 8679,
+        "net_income_m": 7349,
+        "eps": 1.5,
+        "operating_margin_pct": 44.943
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/avgo/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2026",
+      "ending": "Nov '26",
+      "operations_m": 47239,
+      "capex_m": 1958,
+      "net_income_m": 45466,
+      "cash_after_capex_m": 45281
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/avgo/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 34.24,
+      "FY 2025": 75.48,
+      "FY 2024": 133.83,
+      "FY 2023": 24.57,
+      "FY 2022": 17.07
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 179120,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/avgo/forecast/",
+    "note": null,
+    "previous_sales_m": 179120,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "previous_score": 81,
+    "score": 81,
+    "change": 0,
+    "factor_changes": {},
+    "meets_score_threshold": false,
+    "fresh_entry": false,
+    "headline": "Annual filing clarifies customer financing",
+    "score_rationale": "The December 17 review raised evidence quality and reduced financial quality by one point each after the 10-K disclosed additional customer guarantees. The five largest end customers generated roughly half of sales, up from 40% a year ago. No further score change.",
+    "cash_quality": "Broadcom reported $47.24B of annual operating cash. It sold $6.04B of receivables in FY26, including an implied $2.09B in Q4 versus $1.60B in Q3. Proceeds enter operating cash. Even so, outstanding receivables rose 45% sequentially to $19.91B while sales grew 20%.",
+    "upgrade_test": "Look for Q1 sales of $38.7B, slower receivables growth and continued cash collection without increased financing support.",
+    "downside_test": "Two separate AI rack guarantees have $43B and $29B caps. At November 1, maximum exposure was zero and $1.5B respectively. The $15.7B secured loan facility was undrawn. Actual payments depend on deployment and contract terms.",
+    "latest_quarter": {
+      "period": "Q4 FY26",
+      "end": "2026-11-01",
+      "currency": "$",
+      "revenue_m": 35442,
+      "sales_growth_yoy_percent": 96.7,
+      "operating_margin_percent": 54.8,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 38700,
+      "currency": "$",
+      "change_vs_quarter_percent": 9.192,
+      "estimate_currency": "$",
+      "fiscal_year": 2027,
+      "analyst_annual_sales_m": 179120,
+      "reported_fiscal_ytd_m": 0,
+      "quarters_after_guided_quarter": 3,
+      "required_quarterly_average_m": 46806.6667,
+      "required_average_vs_guidance_percent": 20.947,
+      "interpretation": "To reach the FY27 sales estimate of $179.12B, Q2 through Q4 would need to average $46.81B per quarter, 20.9% above the midpoint for the coming quarter."
+    },
+    "cash_flow": {
+      "period": "FY26",
+      "currency": "$",
+      "operating_cash_m": 47239,
+      "capital_spending_m": 1958,
+      "cash_after_capex_m": 45281,
+      "net_income_m": 45466,
+      "operating_cash_to_profit_percent": 103.9,
+      "after_capex_to_profit_percent": 99.59,
+      "comparability_note": ""
+    },
+    "valuation": {
+      "reference_close": 391.05,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 42,
+      "forward_pe": 19.8,
+      "pe_at_20pct_estimate_cut": 24.75,
+      "session": "regular_close"
+    },
+    "sources": {
+      "FY26 10-K": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "Q4 exhibit": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "August 10-Q": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+      "FY25 10-K": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+      "Lease 8-K": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+      "Earnings call": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
+      "Filing index": "https://investors.broadcom.com/financial-information/broadcom-inc-sec-filings",
+      "Price history": "https://stockanalysis.com/stocks/avgo/history/",
+      "Quote": "https://stockanalysis.com/stocks/avgo/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/avgo/forecast/"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001730168",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=AVGO",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 24,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 6,
+        "evidence_integrity_and_uncertainty": 7,
+        "total": 81
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 24,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 5,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 81
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 24,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 5,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 81
+      }
+    }
+  ],
+  "events": [],
+  "news": [],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

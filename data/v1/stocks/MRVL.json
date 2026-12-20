@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MRVL",
+  "company": "Marvell Technology",
+  "cik": "0001835632",
+  "sector": "compute",
+  "score": 73,
+  "url": "https://investai-three.vercel.app/stocks/mrvl",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/MRVL.json",
+  "latest_period": "Q3 2027",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 175.2,
+    "previous_close": 176.69,
+    "change_percent": -0.84,
+    "forward_pe": 23.29,
+    "trailing_pe": 109.72,
+    "source_url": "https://stockanalysis.com/stocks/mrvl/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/mrvl/",
+    "analyst_annual_sales_m": 12200,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/mrvl/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      151.91,
+      146.71,
+      146.79,
+      153.88,
+      145.17,
+      148.86,
+      147.51,
+      149.16,
+      159.15,
+      176.69,
+      175.2
+    ],
+    "adjusted_close": [
+      151.91,
+      146.71,
+      146.79,
+      153.88,
+      145.17,
+      148.86,
+      147.51,
+      149.16,
+      159.15,
+      176.69,
+      175.2
+    ],
+    "volume": [
+      29088862,
+      24282489,
+      16860127,
+      18498497,
+      21723995,
+      18825657,
+      21500499,
+      19747438,
+      23949383,
+      32948770,
+      35741498
+    ],
+    "source_url": "https://stockanalysis.com/stocks/mrvl/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/mrvl/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2027",
+        "ending": "Oct '26",
+        "revenue_m": 3155,
+        "growth_pct": 52.09,
+        "operating_income_m": 644,
+        "net_income_m": 693.1,
+        "eps": 0.75,
+        "operating_margin_pct": 20.412
+      },
+      {
+        "period": "Q2 2027",
+        "ending": "Aug '26",
+        "revenue_m": 2739,
+        "growth_pct": 36.55,
+        "operating_income_m": 456.9,
+        "net_income_m": 308,
+        "eps": 0.33,
+        "operating_margin_pct": 16.681
+      },
+      {
+        "period": "Q1 2027",
+        "ending": "May '26",
+        "revenue_m": 2418,
+        "growth_pct": 27.57,
+        "operating_income_m": 350.1,
+        "net_income_m": 34.5,
+        "eps": 0.04,
+        "operating_margin_pct": 14.479
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jan '26",
+        "revenue_m": 2219,
+        "growth_pct": 22.08,
+        "operating_income_m": 413.9,
+        "net_income_m": 396.1,
+        "eps": 0.47,
+        "operating_margin_pct": 18.653
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/mrvl/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Oct '26",
+      "operations_m": 2394,
+      "capex_m": 578.2,
+      "net_income_m": 1432,
+      "cash_after_capex_m": 1815.8
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/mrvl/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 25.07
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 12200,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/mrvl/forecast/",
+    "note": null,
+    "previous_sales_m": 12200,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "MRVL",
+    "company": "Marvell Technology",
+    "previous_score": 73,
+    "score": 73,
+    "change": 0,
+    "factor_changes": {},
+    "meets_score_threshold": false,
+    "fresh_entry": false,
+    "headline": "The key test is cash flow per share",
+    "score_rationale": "Data center sales rose 75%. One direct customer grew from 11% to 22% of revenue. Diluted shares rose 6.8% year over year. If the proposed Lumentum deal closes, former Lumentum holders would own about a third of the combined company on a fully diluted basis.",
+    "cash_quality": "Cash after investment equaled 150% of nine-month profit. Operating cash adds back $833M in share compensation and $634M of amortization on acquired intangibles. Q3 pretax profit also benefited from $168M of investment and earnout gains.",
+    "upgrade_test": "Look for $3.9B of Q4 sales, 55.3–56.3% gross margin and higher cash generation per diluted share. New cable orders would broaden the growth drivers.",
+    "downside_test": "Watch for sales below $3.71B, a further rise in customer concentration or higher merger costs before the companies combine.",
+    "latest_quarter": {
+      "period": "Q3 FY27",
+      "end": "2026-10-31",
+      "currency": "$",
+      "revenue_m": 3155.2,
+      "sales_growth_yoy_percent": 52.1,
+      "operating_margin_percent": 20.4,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 3900,
+      "currency": "$",
+      "change_vs_quarter_percent": 23.605,
+      "estimate_currency": "$",
+      "fiscal_year": 2027,
+      "analyst_annual_sales_m": 12200,
+      "reported_fiscal_ytd_m": 8312.3,
+      "quarters_after_guided_quarter": 0,
+      "required_quarterly_average_m": 3887.7,
+      "required_average_vs_guidance_percent": -0.315,
+      "interpretation": "The FY27 estimate of $12.20B implies $3.89B of Q4 sales. That compares with management’s $3.90B midpoint."
+    },
+    "cash_flow": {
+      "period": "9M FY27",
+      "currency": "$",
+      "operating_cash_m": 2019.8,
+      "capital_spending_m": 463.9,
+      "cash_after_capex_m": 1555.9,
+      "net_income_m": 1035.6,
+      "operating_cash_to_profit_percent": 195.04,
+      "after_capex_to_profit_percent": 150.24,
+      "comparability_note": ""
+    },
+    "valuation": {
+      "reference_close": 175.2,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 109.72,
+      "forward_pe": 23.29,
+      "pe_at_20pct_estimate_cut": 29.1125,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+      "Cable launch": "https://investor.marvell.com/_assets/_4f2e242f86c5f3ee0816d9901d48d916/marvell/news/2026-12-08_Marvell_Introduces_Industry_leading_Active_1046.pdf#page=1",
+      "Price history": "https://stockanalysis.com/stocks/mrvl/history/",
+      "Quote": "https://stockanalysis.com/stocks/mrvl/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/mrvl/forecast/"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001835632",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=MRVL",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 20,
+        "narrative_and_expectation_shift": 12,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 11,
+        "financial_quality_and_positioning_risk": 6,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 73
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 20,
+        "narrative_and_expectation_shift": 12,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 11,
+        "financial_quality_and_positioning_risk": 6,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 73
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 20,
+        "narrative_and_expectation_shift": 12,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 11,
+        "financial_quality_and_positioning_risk": 6,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 73
+      }
+    }
+  ],
+  "events": [],
+  "news": [],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

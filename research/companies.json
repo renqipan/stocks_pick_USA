@@ -1,0 +1,118 @@
+{
+  "ACMR": {
+    "company": "ACM Research",
+    "cik": "0001680062"
+  },
+  "ADI": {
+    "company": "Analog Devices",
+    "cik": "0000006281"
+  },
+  "AEHR": {
+    "company": "Aehr Test Systems",
+    "cik": "0001040470"
+  },
+  "ALAB": {
+    "company": "Astera Labs",
+    "cik": "0001736297"
+  },
+  "AMAT": {
+    "company": "Applied Materials",
+    "cik": "0000006951"
+  },
+  "AMD": {
+    "company": "Advanced Micro Devices",
+    "cik": "0000002488"
+  },
+  "ASML": {
+    "company": "ASML Holding",
+    "cik": "0000937966"
+  },
+  "AVGO": {
+    "company": "Broadcom",
+    "cik": "0001730168"
+  },
+  "CAMT": {
+    "company": "Camtek",
+    "cik": "0001109138"
+  },
+  "COHR": {
+    "company": "Coherent",
+    "cik": "0000820318"
+  },
+  "CRDO": {
+    "company": "Credo Technology",
+    "cik": "0001807794"
+  },
+  "FORM": {
+    "company": "FormFactor",
+    "cik": "0001039399"
+  },
+  "GFS": {
+    "company": "GlobalFoundries",
+    "cik": "0001709048"
+  },
+  "INTC": {
+    "company": "Intel",
+    "cik": "0000050863"
+  },
+  "KLAC": {
+    "company": "KLA",
+    "cik": "0000319201"
+  },
+  "LITE": {
+    "company": "Lumentum",
+    "cik": "0001633978"
+  },
+  "LRCX": {
+    "company": "Lam Research",
+    "cik": "0000707549"
+  },
+  "MRVL": {
+    "company": "Marvell Technology",
+    "cik": "0001835632"
+  },
+  "MU": {
+    "company": "Micron Technology",
+    "cik": "0000723125"
+  },
+  "NVDA": {
+    "company": "NVIDIA",
+    "cik": "0001045810"
+  },
+  "NXPI": {
+    "company": "NXP Semiconductors",
+    "cik": "0001413447"
+  },
+  "ONTO": {
+    "company": "Onto Innovation",
+    "cik": "0000704532"
+  },
+  "PDFS": {
+    "company": "PDF Solutions",
+    "cik": "0001120914"
+  },
+  "POET": {
+    "company": "POET Technologies",
+    "cik": "0001437424"
+  },
+  "QCOM": {
+    "company": "Qualcomm",
+    "cik": "0000804328"
+  },
+  "SNDK": {
+    "company": "Sandisk",
+    "cik": "0002023554"
+  },
+  "TSM": {
+    "company": "Taiwan Semiconductor Manufacturing",
+    "cik": "0001046179"
+  },
+  "TXN": {
+    "company": "Texas Instruments",
+    "cik": "0000097476"
+  },
+  "VICR": {
+    "company": "Vicor",
+    "cik": "0000751978"
+  }
+}

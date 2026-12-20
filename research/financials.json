@@ -1,0 +1,1678 @@
+{
+  "AMAT": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/amat/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q4 2026",
+        "ending": "Oct '26",
+        "revenue_m": 10409,
+        "growth_pct": 53.07,
+        "operating_income_m": 3654,
+        "net_income_m": 2718,
+        "eps": 3.4
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Jul '26",
+        "revenue_m": 9115,
+        "growth_pct": 24.83,
+        "operating_income_m": 3075,
+        "net_income_m": 2538,
+        "eps": 3.17
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Apr '26",
+        "revenue_m": 7910,
+        "growth_pct": 11.41,
+        "operating_income_m": 2523,
+        "net_income_m": 2806,
+        "eps": 3.51
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Jan '26",
+        "revenue_m": 7012,
+        "growth_pct": -2.15,
+        "operating_income_m": 2096,
+        "net_income_m": 2026,
+        "eps": 2.54
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/amat/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2026",
+      "ending": "Oct '26",
+      "operations_m": 8868,
+      "capex_m": 2672,
+      "net_income_m": 10088
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/amat/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 29.68,
+      "FY 2025": 26.04,
+      "FY 2024": 21.43,
+      "FY 2023": 16.02,
+      "FY 2022": 11.83
+    }
+  },
+  "TSM": {
+    "currency": "TWD",
+    "quarterly_source": "https://stockanalysis.com/stocks/tsm/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 1494243,
+        "growth_pct": 50.95,
+        "operating_income_m": 876445,
+        "net_income_m": 763064,
+        "eps": 29.43
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 1270380,
+        "growth_pct": 36.05,
+        "operating_income_m": 766603,
+        "net_income_m": 706562,
+        "eps": 27.25
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 1134103,
+        "growth_pct": 35.13,
+        "operating_income_m": 658966,
+        "net_income_m": 572480,
+        "eps": 22.08
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 1046090,
+        "growth_pct": 20.45,
+        "operating_income_m": 564012,
+        "net_income_m": 485465,
+        "eps": 18.72
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/tsm/financials/cash-flow-statement/",
+      "currency": "TWD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 3127625,
+      "capex_m": 1646877,
+      "net_income_m": 2527571
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/tsm/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 23.68,
+      "FY 2024": 24.07,
+      "FY 2023": 18.05,
+      "FY 2022": 11.71,
+      "FY 2021": 26.92
+    }
+  },
+  "LRCX": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/lrcx/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Sep '26",
+        "revenue_m": 8219,
+        "growth_pct": 54.38,
+        "operating_income_m": 3284,
+        "net_income_m": 2753,
+        "eps": 2.19
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jun '26",
+        "revenue_m": 6722,
+        "growth_pct": 29.99,
+        "operating_income_m": 2513,
+        "net_income_m": 2277,
+        "eps": 1.81
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Mar '26",
+        "revenue_m": 5841,
+        "growth_pct": 23.76,
+        "operating_income_m": 2047,
+        "net_income_m": 1825,
+        "eps": 1.45
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Dec '25",
+        "revenue_m": 5345,
+        "growth_pct": 22.14,
+        "operating_income_m": 1810,
+        "net_income_m": 1594,
+        "eps": 1.26
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/lrcx/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 7576,
+      "capex_m": 1039,
+      "net_income_m": 8450
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/lrcx/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 65.25,
+      "FY 2025": 23.2,
+      "FY 2024": 36.37,
+      "FY 2023": 18.13,
+      "FY 2022": 13.56
+    }
+  },
+  "KLAC": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/klac/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Sep '26",
+        "revenue_m": 4136,
+        "growth_pct": 28.86,
+        "operating_income_m": 1862,
+        "net_income_m": 1549,
+        "eps": 1.18
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jun '26",
+        "revenue_m": 3658,
+        "growth_pct": 15.21,
+        "operating_income_m": 1554,
+        "net_income_m": 1363,
+        "eps": 1.04
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Mar '26",
+        "revenue_m": 3415,
+        "growth_pct": 11.49,
+        "operating_income_m": 1408,
+        "net_income_m": 1201,
+        "eps": 0.91
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Dec '25",
+        "revenue_m": 3297,
+        "growth_pct": 7.16,
+        "operating_income_m": 1362,
+        "net_income_m": 1146,
+        "eps": 0.87
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/klac/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 4512,
+      "capex_m": 474.81,
+      "net_income_m": 5258
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/klac/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 81.58,
+      "FY 2025": 29.16,
+      "FY 2024": 40.19,
+      "FY 2023": 19.65,
+      "FY 2022": 14.34
+    }
+  },
+  "ASML": {
+    "currency": "EUR",
+    "quarterly_source": "https://stockanalysis.com/stocks/asml/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 11662,
+        "growth_pct": 55.16,
+        "operating_income_m": 5173,
+        "net_income_m": 4960,
+        "eps": 12.93
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 9327,
+        "growth_pct": 21.25,
+        "operating_income_m": 3456,
+        "net_income_m": 2918,
+        "eps": 7.58
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 8767,
+        "growth_pct": 13.25,
+        "operating_income_m": 3158,
+        "net_income_m": 2757,
+        "eps": 7.15
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 9718,
+        "growth_pct": 4.92,
+        "operating_income_m": 3431,
+        "net_income_m": 2840,
+        "eps": 7.34
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/asml/financials/cash-flow-statement/",
+      "currency": "EUR",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 22725,
+      "capex_m": 1563,
+      "net_income_m": 13474
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/asml/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 37.03,
+      "FY 2024": 35.23,
+      "FY 2023": 34.32,
+      "FY 2022": 35.74,
+      "FY 2021": 48.83
+    }
+  },
+  "AVGO": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/avgo/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q4 2026",
+        "ending": "Nov '26",
+        "revenue_m": 35442,
+        "growth_pct": 96.74,
+        "operating_income_m": 19504,
+        "net_income_m": 15719,
+        "eps": 3.22
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Aug '26",
+        "revenue_m": 29591,
+        "growth_pct": 85.5,
+        "operating_income_m": 16070,
+        "net_income_m": 13088,
+        "eps": 2.68
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "May '26",
+        "revenue_m": 22187,
+        "growth_pct": 47.87,
+        "operating_income_m": 10869,
+        "net_income_m": 9310,
+        "eps": 1.91
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Feb '26",
+        "revenue_m": 19311,
+        "growth_pct": 29.47,
+        "operating_income_m": 8679,
+        "net_income_m": 7349,
+        "eps": 1.5
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/avgo/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2026",
+      "ending": "Nov '26",
+      "operations_m": 47239,
+      "capex_m": 1958,
+      "net_income_m": 45466
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/avgo/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 34.24,
+      "FY 2025": 75.48,
+      "FY 2024": 133.83,
+      "FY 2023": 24.57,
+      "FY 2022": 17.07
+    }
+  },
+  "ADI": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/adi/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q4 2026",
+        "ending": "Oct '26",
+        "revenue_m": 4373,
+        "growth_pct": 42.17,
+        "operating_income_m": 1863,
+        "net_income_m": 1650,
+        "eps": 3.39
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Aug '26",
+        "revenue_m": 4022,
+        "growth_pct": 39.63,
+        "operating_income_m": 1589,
+        "net_income_m": 1340,
+        "eps": 2.74
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "May '26",
+        "revenue_m": 3623,
+        "growth_pct": 37.25,
+        "operating_income_m": 1380,
+        "net_income_m": 1176,
+        "eps": 2.4
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Jan '26",
+        "revenue_m": 3160,
+        "growth_pct": 30.42,
+        "operating_income_m": 1045,
+        "net_income_m": 830.83,
+        "eps": 1.69
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/adi/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2026",
+      "ending": "Oct '26",
+      "operations_m": 6186,
+      "capex_m": 732.91,
+      "net_income_m": 4997
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/adi/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 40.44,
+      "FY 2025": 50.8,
+      "FY 2024": 68.46,
+      "FY 2023": 24.14,
+      "FY 2022": 27.11
+    }
+  },
+  "MU": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/mu/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Dec '26",
+        "revenue_m": 63613,
+        "growth_pct": 366.27,
+        "operating_income_m": 52763,
+        "net_income_m": 47211,
+        "eps": 41.19
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Sep '26",
+        "revenue_m": 54229,
+        "growth_pct": 379.27,
+        "operating_income_m": 43751,
+        "net_income_m": 37701,
+        "eps": 32.87,
+        "eps_source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "eps_note": "GAAP diluted EPS from the issuer takes precedence over the rounded vendor series."
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "May '26",
+        "revenue_m": 41456,
+        "growth_pct": 345.72,
+        "operating_income_m": 33318,
+        "net_income_m": 28243,
+        "eps": 24.67
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Feb '26",
+        "revenue_m": 23860,
+        "growth_pct": 196.29,
+        "operating_income_m": 16135,
+        "net_income_m": 13785,
+        "eps": 12.07
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/mu/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Dec '26",
+      "operations_m": 129512,
+      "capex_m": 38533,
+      "net_income_m": 126940
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/mu/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 12.74,
+      "FY 2025": 15.99,
+      "FY 2024": 136.21,
+      "FY 2022": 7.28
+    }
+  },
+  "CRDO": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/crdo/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q2 2027",
+        "ending": "Oct '26",
+        "revenue_m": 540.19,
+        "growth_pct": 101.54,
+        "operating_income_m": 144.08,
+        "net_income_m": 156.98,
+        "eps": 0.8
+      },
+      {
+        "period": "Q1 2027",
+        "ending": "Aug '26",
+        "revenue_m": 479,
+        "growth_pct": 114.73,
+        "operating_income_m": 120.7,
+        "net_income_m": 129.43,
+        "eps": 0.67
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "May '26",
+        "revenue_m": 437,
+        "growth_pct": 157.02,
+        "operating_income_m": 155.85,
+        "net_income_m": 169.1,
+        "eps": 0.88
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Jan '26",
+        "revenue_m": 407.01,
+        "growth_pct": 201.49,
+        "operating_income_m": 149.62,
+        "net_income_m": 157.14,
+        "eps": 0.82
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/crdo/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Oct '26",
+      "operations_m": 591.42,
+      "capex_m": 69.47,
+      "net_income_m": 612.65
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/crdo/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 72.01,
+      "FY 2025": 157.04
+    }
+  },
+  "MRVL": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/mrvl/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2027",
+        "ending": "Oct '26",
+        "revenue_m": 3155,
+        "growth_pct": 52.09,
+        "operating_income_m": 644,
+        "net_income_m": 693.1,
+        "eps": 0.75
+      },
+      {
+        "period": "Q2 2027",
+        "ending": "Aug '26",
+        "revenue_m": 2739,
+        "growth_pct": 36.55,
+        "operating_income_m": 456.9,
+        "net_income_m": 308,
+        "eps": 0.33
+      },
+      {
+        "period": "Q1 2027",
+        "ending": "May '26",
+        "revenue_m": 2418,
+        "growth_pct": 27.57,
+        "operating_income_m": 350.1,
+        "net_income_m": 34.5,
+        "eps": 0.04
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jan '26",
+        "revenue_m": 2219,
+        "growth_pct": 22.08,
+        "operating_income_m": 413.9,
+        "net_income_m": 396.1,
+        "eps": 0.47
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/mrvl/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Oct '26",
+      "operations_m": 2394,
+      "capex_m": 578.2,
+      "net_income_m": 1432
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/mrvl/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 25.07
+    }
+  },
+  "AMD": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/amd/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 13377,
+        "growth_pct": 44.68,
+        "operating_income_m": 2832,
+        "net_income_m": 2428,
+        "eps": 1.46
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 11536,
+        "growth_pct": 50.11,
+        "operating_income_m": 1990,
+        "net_income_m": 2297,
+        "eps": 1.39
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 10253,
+        "growth_pct": 37.85,
+        "operating_income_m": 1476,
+        "net_income_m": 1383,
+        "eps": 0.84
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 10270,
+        "growth_pct": 34.11,
+        "operating_income_m": 1752,
+        "net_income_m": 1511,
+        "eps": 0.92
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/amd/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 9123,
+      "capex_m": 2067,
+      "net_income_m": 7619
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/amd/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 80.74,
+      "FY 2024": 123.8,
+      "FY 2023": 278.85,
+      "FY 2022": 79.11,
+      "FY 2021": 55.81
+    }
+  },
+  "NVDA": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/nvda/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2027",
+        "ending": "Oct '26",
+        "revenue_m": 115844,
+        "growth_pct": 103.21,
+        "operating_income_m": 77520,
+        "net_income_m": 65287,
+        "eps": 2.7
+      },
+      {
+        "period": "Q2 2027",
+        "ending": "Jul '26",
+        "revenue_m": 96221,
+        "growth_pct": 105.85,
+        "operating_income_m": 63734,
+        "net_income_m": 59688,
+        "eps": 2.46
+      },
+      {
+        "period": "Q1 2027",
+        "ending": "Apr '26",
+        "revenue_m": 81615,
+        "growth_pct": 85.23,
+        "operating_income_m": 53536,
+        "net_income_m": 58321,
+        "eps": 2.39
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jan '26",
+        "revenue_m": 68127,
+        "growth_pct": 73.22,
+        "operating_income_m": 44299,
+        "net_income_m": 42960,
+        "eps": 1.76
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/nvda/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Oct '26",
+      "operations_m": 158863,
+      "capex_m": 10140,
+      "net_income_m": 226257
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/nvda/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 37.98,
+      "FY 2025": 47.93,
+      "FY 2024": 50.65,
+      "FY 2023": 114.74,
+      "FY 2022": 58.55
+    }
+  },
+  "TXN": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/txn/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 6055,
+        "growth_pct": 27.69,
+        "operating_income_m": 2879,
+        "net_income_m": 2411,
+        "eps": 2.62
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 5463,
+        "growth_pct": 22.82,
+        "operating_income_m": 2325,
+        "net_income_m": 1969,
+        "eps": 2.14
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 4825,
+        "growth_pct": 18.58,
+        "operating_income_m": 1825,
+        "net_income_m": 1536,
+        "eps": 1.68
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 4423,
+        "growth_pct": 10.38,
+        "operating_income_m": 1505,
+        "net_income_m": 1156,
+        "eps": 1.27
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/txn/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 9896,
+      "capex_m": 2578,
+      "net_income_m": 7113
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/txn/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 31.7,
+      "FY 2024": 35.82,
+      "FY 2023": 23.91,
+      "FY 2022": 17.22,
+      "FY 2021": 22.5
+    }
+  },
+  "NXPI": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/nxpi/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 3786,
+        "growth_pct": 19.32,
+        "operating_income_m": 1223,
+        "net_income_m": 884,
+        "eps": 3.48
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 3496,
+        "growth_pct": 19.48,
+        "operating_income_m": 1063,
+        "net_income_m": 767,
+        "eps": 3.02
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 3181,
+        "growth_pct": 12.21,
+        "operating_income_m": 880,
+        "net_income_m": 1122,
+        "eps": 4.43
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 3335,
+        "growth_pct": 7.2,
+        "operating_income_m": 877,
+        "net_income_m": 455,
+        "eps": 1.79
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/nxpi/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 3800,
+      "capex_m": 297,
+      "net_income_m": 3228
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/nxpi/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 27.03,
+      "FY 2024": 21.05,
+      "FY 2023": 21.17,
+      "FY 2022": 14.69,
+      "FY 2021": 32.38
+    }
+  },
+  "QCOM": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/qcom/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q4 2026",
+        "ending": "Sep '26",
+        "revenue_m": 10322,
+        "growth_pct": -8.42,
+        "operating_income_m": 1591,
+        "net_income_m": 1251,
+        "eps": 1.17
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Jun '26",
+        "revenue_m": 9947,
+        "growth_pct": -4.03,
+        "operating_income_m": 1694,
+        "net_income_m": 2002,
+        "eps": 1.87
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Mar '26",
+        "revenue_m": 10599,
+        "growth_pct": -3.46,
+        "operating_income_m": 2282,
+        "net_income_m": 7370,
+        "eps": 6.88
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Dec '25",
+        "revenue_m": 12252,
+        "growth_pct": 5,
+        "operating_income_m": 3366,
+        "net_income_m": 3004,
+        "eps": 2.78
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/qcom/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2026",
+      "ending": "Sep '26",
+      "operations_m": 11145,
+      "capex_m": 2494,
+      "net_income_m": 13628
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/qcom/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 15.83,
+      "FY 2025": 32.78,
+      "FY 2024": 18.69,
+      "FY 2023": 16.62,
+      "FY 2022": 10.52
+    }
+  },
+  "INTC": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/intc/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 16513,
+        "growth_pct": 20.95,
+        "operating_income_m": 2576,
+        "net_income_m": 3320,
+        "eps": 0.6
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 16128,
+        "growth_pct": 25.42,
+        "operating_income_m": 1966,
+        "net_income_m": -11033,
+        "eps": -2.16
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 13577,
+        "growth_pct": 7.18,
+        "operating_income_m": 934,
+        "net_income_m": -3728,
+        "eps": -0.73
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 13674,
+        "growth_pct": -4.11,
+        "operating_income_m": 703,
+        "net_income_m": -591,
+        "eps": -0.12
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/intc/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 17472,
+      "capex_m": 13704,
+      "net_income_m": -12032
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/intc/financials/ratios/",
+    "historical_pe": {
+      "FY 2023": 125.43,
+      "FY 2022": 13.61,
+      "FY 2021": 10.5
+    }
+  },
+  "GFS": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/gfs/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 1899,
+        "growth_pct": 12.5,
+        "operating_income_m": 230,
+        "net_income_m": -271,
+        "eps": -0.49
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 1786,
+        "growth_pct": 5.81,
+        "operating_income_m": 174,
+        "net_income_m": 166,
+        "eps": 0.3
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 1634,
+        "growth_pct": 3.09,
+        "operating_income_m": 180,
+        "net_income_m": 103,
+        "eps": 0.18
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 1830,
+        "growth_pct": 0,
+        "operating_income_m": 255,
+        "net_income_m": 199,
+        "eps": 0.36
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/gfs/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 1662,
+      "capex_m": 1232,
+      "net_income_m": 197
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/gfs/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 21.93,
+      "FY 2023": 32.87,
+      "FY 2022": 20.29
+    }
+  },
+  "SNDK": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/sndk/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Oct '26",
+        "revenue_m": 11031,
+        "growth_pct": 377.95,
+        "operating_income_m": 8780,
+        "net_income_m": 8101,
+        "eps": 6.58
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jul '26",
+        "revenue_m": 8965,
+        "growth_pct": 371.59,
+        "operating_income_m": 7035,
+        "net_income_m": 6903,
+        "eps": 5.5
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Apr '26",
+        "revenue_m": 5950,
+        "growth_pct": 251.03,
+        "operating_income_m": 4164,
+        "net_income_m": 3615,
+        "eps": 2.88
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jan '26",
+        "revenue_m": 3025,
+        "growth_pct": 61.25,
+        "operating_income_m": 1074,
+        "net_income_m": 803,
+        "eps": 0.64
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/sndk/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Oct '26",
+      "operations_m": 17546,
+      "capex_m": 181,
+      "net_income_m": 19422
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/sndk/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 22.6
+    }
+  },
+  "COHR": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/cohr/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Sep '26",
+        "revenue_m": 2370,
+        "growth_pct": 49.89,
+        "operating_income_m": 386.45,
+        "net_income_m": 384.67,
+        "eps": 1.9
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jun '26",
+        "revenue_m": 2046,
+        "growth_pct": 33.74,
+        "operating_income_m": 241.92,
+        "net_income_m": 240.53,
+        "eps": 1.19
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Mar '26",
+        "revenue_m": 1806,
+        "growth_pct": 20.55,
+        "operating_income_m": 245.06,
+        "net_income_m": 191.4,
+        "eps": 0.97
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Dec '25",
+        "revenue_m": 1686,
+        "growth_pct": 17.49,
+        "operating_income_m": 198.62,
+        "net_income_m": 145.09,
+        "eps": 0.76
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/cohr/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": -59.12,
+      "capex_m": 1775,
+      "net_income_m": 963.32
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/cohr/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 100.24,
+      "FY 2022": 32.57
+    }
+  },
+  "LITE": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/lite/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Sep '26",
+        "revenue_m": 1263,
+        "growth_pct": 136.53,
+        "operating_income_m": 352.9,
+        "net_income_m": 360.3,
+        "eps": 3.54
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Jun '26",
+        "revenue_m": 1006,
+        "growth_pct": 109.34,
+        "operating_income_m": 281.3,
+        "net_income_m": -7161,
+        "eps": -84.65
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Mar '26",
+        "revenue_m": 808.4,
+        "growth_pct": 90.12,
+        "operating_income_m": 176,
+        "net_income_m": 142.5,
+        "eps": 1.5
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Dec '25",
+        "revenue_m": 665.5,
+        "growth_pct": 65.46,
+        "operating_income_m": 71.4,
+        "net_income_m": 78.2,
+        "eps": 0.89
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/lite/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 961.2,
+      "capex_m": 604.9,
+      "net_income_m": -6579
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/lite/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 253.89,
+      "FY 2022": 27
+    }
+  },
+  "CAMT": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/camt/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 161.29,
+        "growth_pct": 28.02,
+        "operating_income_m": 40.14,
+        "net_income_m": 42.84,
+        "eps": 0.84
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 133.24,
+        "growth_pct": 8.05,
+        "operating_income_m": 27.23,
+        "net_income_m": 23.31,
+        "eps": 0.46
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 121.66,
+        "growth_pct": 2.55,
+        "operating_income_m": 27.27,
+        "net_income_m": 31.65,
+        "eps": 0.63
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 128.12,
+        "growth_pct": 9.23,
+        "operating_income_m": 34.89,
+        "net_income_m": 35.9,
+        "eps": 0.71
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/camt/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2025",
+      "ending": "Dec '25",
+      "operations_m": 141.87,
+      "capex_m": 14.4,
+      "net_income_m": 50.72
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/camt/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 95.96,
+      "FY 2024": 30.93,
+      "FY 2023": 39.6,
+      "FY 2022": 12.19,
+      "FY 2021": 33.49
+    }
+  },
+  "ONTO": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/onto/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 409.75,
+        "growth_pct": 87.79,
+        "operating_income_m": 107.54,
+        "net_income_m": 46.85,
+        "eps": 0.95
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 343.13,
+        "growth_pct": 35.3,
+        "operating_income_m": 78.82,
+        "net_income_m": 60.1,
+        "eps": 1.21
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 291.95,
+        "growth_pct": 9.5,
+        "operating_income_m": 48.91,
+        "net_income_m": 33.75,
+        "eps": 0.67
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Jan '26",
+        "revenue_m": 266.87,
+        "growth_pct": 1.11,
+        "operating_income_m": 55.68,
+        "net_income_m": 10.53,
+        "eps": 0.21
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/onto/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 261.58,
+      "capex_m": 13.93,
+      "net_income_m": 151.23
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/onto/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 60.22,
+      "FY 2024": 41.8,
+      "FY 2023": 61.94,
+      "FY 2022": 15.1,
+      "FY 2021": 35.04
+    }
+  },
+  "FORM": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/form/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 280.55,
+        "growth_pct": 38.42,
+        "operating_income_m": 84.45,
+        "net_income_m": 73.82,
+        "eps": 0.93
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 258.24,
+        "growth_pct": 31.89,
+        "operating_income_m": 62.29,
+        "net_income_m": 56.21,
+        "eps": 0.71
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 226.14,
+        "growth_pct": 31.97,
+        "operating_income_m": 39.97,
+        "net_income_m": 20.38,
+        "eps": 0.26
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 215.16,
+        "growth_pct": 13.55,
+        "operating_income_m": 29.16,
+        "net_income_m": 23.22,
+        "eps": 0.29
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/form/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 257.01,
+      "capex_m": 75.75,
+      "net_income_m": 173.63
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/form/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 82.79,
+      "FY 2024": 51.09,
+      "FY 2023": 39.41,
+      "FY 2022": 33.75,
+      "FY 2021": 41.48
+    }
+  },
+  "AEHR": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/aehr/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Sep '26",
+        "revenue_m": 33.01,
+        "growth_pct": 200.91,
+        "operating_income_m": 6.05,
+        "net_income_m": 7.18,
+        "eps": 0.21
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "May '26",
+        "revenue_m": 18.84,
+        "growth_pct": 33.69,
+        "operating_income_m": -1.21,
+        "net_income_m": 1.39,
+        "eps": 0.04
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Feb '26",
+        "revenue_m": 10.31,
+        "growth_pct": -43.67,
+        "operating_income_m": -4.23,
+        "net_income_m": -3.2,
+        "eps": -0.1
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Nov '25",
+        "revenue_m": 9.88,
+        "growth_pct": -26.53,
+        "operating_income_m": -4.86,
+        "net_income_m": -3.23,
+        "eps": -0.11
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/aehr/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2026",
+      "ending": "May '26",
+      "operations_m": -3.31,
+      "capex_m": 2.07,
+      "net_income_m": -7.13
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/aehr/financials/ratios/",
+    "historical_pe": {
+      "FY 2024": 10.04,
+      "FY 2023": 64.28,
+      "FY 2022": 23.87
+    }
+  },
+  "ALAB": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/alab/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 584.9,
+        "growth_pct": 153.67,
+        "operating_income_m": 179.06,
+        "net_income_m": 182.94,
+        "eps": 0.99
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 392.4,
+        "growth_pct": 104.46,
+        "operating_income_m": 89.25,
+        "net_income_m": 153.09,
+        "eps": 0.83
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 308.36,
+        "growth_pct": 93.4,
+        "operating_income_m": 61.83,
+        "net_income_m": 80.31,
+        "eps": 0.44
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 270.58,
+        "growth_pct": 91.77,
+        "operating_income_m": 66.96,
+        "net_income_m": 44.98,
+        "eps": 0.25
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/alab/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 436.74,
+      "capex_m": 92.05,
+      "net_income_m": 461.32
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/alab/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 128.23
+    }
+  },
+  "ACMR": {
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/acmr/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": -72.42,
+      "capex_m": 126.3,
+      "net_income_m": 115.88
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/acmr/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 27.21,
+      "FY 2024": 9.13,
+      "FY 2023": 15.31,
+      "FY 2022": 11.68,
+      "FY 2021": 44.06
+    },
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/acmr/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 367.69,
+        "growth_pct": 36.6,
+        "operating_income_m": 55.53,
+        "net_income_m": 1.54,
+        "eps": 0.02
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 292.92,
+        "growth_pct": 36.01,
+        "operating_income_m": 49.74,
+        "net_income_m": 88.98,
+        "eps": 1.23
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 231.26,
+        "growth_pct": 34.19,
+        "operating_income_m": 36.18,
+        "net_income_m": 17.31,
+        "eps": 0.24
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 244.43,
+        "growth_pct": 9.38,
+        "operating_income_m": 23.04,
+        "net_income_m": 8.05,
+        "eps": 0.1
+      }
+    ]
+  },
+  "POET": {
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/poet/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": -45.26,
+      "capex_m": 15.96,
+      "net_income_m": -73.91
+    },
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/poet/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 1.03,
+        "growth_pct": 243.82,
+        "operating_income_m": -18.79,
+        "net_income_m": -7.56,
+        "eps": -0.04
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 0.57,
+        "growth_pct": 112.29,
+        "operating_income_m": -20.19,
+        "net_income_m": -11.34,
+        "eps": -0.07
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 0.5,
+        "growth_pct": 201.86,
+        "operating_income_m": -17.87,
+        "net_income_m": -12.34,
+        "eps": -0.08
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 0.34,
+        "growth_pct": 1075.26,
+        "operating_income_m": -14.24,
+        "net_income_m": -42.67,
+        "eps": -0.35
+      }
+    ],
+    "historical_pe": {},
+    "ratio_source": "https://stockanalysis.com/stocks/poet/financials/ratios/"
+  },
+  "VICR": {
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/vicr/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 96.07,
+      "capex_m": 45.24,
+      "net_income_m": 180.29
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/vicr/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 41.28,
+      "FY 2024": 355.83,
+      "FY 2023": 37.27,
+      "FY 2022": 93.04,
+      "FY 2021": 98.15
+    },
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/vicr/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 197.11,
+        "growth_pct": 78.51,
+        "operating_income_m": 72.15,
+        "net_income_m": 63.32,
+        "eps": 1.33
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 143.35,
+        "growth_pct": 49.25,
+        "operating_income_m": 34.88,
+        "net_income_m": 49.77,
+        "eps": 1.04
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 112.97,
+        "growth_pct": 20.22,
+        "operating_income_m": 16.88,
+        "net_income_m": 20.66,
+        "eps": 0.45
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 107.26,
+        "growth_pct": 11.54,
+        "operating_income_m": 16.2,
+        "net_income_m": 46.53,
+        "eps": 1.01
+      }
+    ]
+  },
+  "PDFS": {
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/pdfs/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 49.18,
+      "capex_m": 49.44,
+      "net_income_m": 15.86
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/pdfs/financials/ratios/",
+    "historical_pe": {
+      "FY 2024": 258.8,
+      "FY 2023": 396.05
+    },
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/pdfs/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 68.33,
+        "growth_pct": 19.64,
+        "operating_income_m": 8.29,
+        "net_income_m": 6.84,
+        "eps": 0.16
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 61.53,
+        "growth_pct": 18.95,
+        "operating_income_m": 5.06,
+        "net_income_m": 4.27,
+        "eps": 0.1
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 60.13,
+        "growth_pct": 25.85,
+        "operating_income_m": 6.31,
+        "net_income_m": 4.79,
+        "eps": 0.12
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 62.4,
+        "growth_pct": 24.59,
+        "operating_income_m": 3.46,
+        "net_income_m": -0.05,
+        "eps": 0
+      }
+    ]
+  }
+}

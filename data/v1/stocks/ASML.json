@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ASML",
+  "company": "ASML Holding",
+  "cik": "0000937966",
+  "sector": "equipment",
+  "score": 82,
+  "url": "https://investai-three.vercel.app/stocks/asml",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/ASML.json",
+  "latest_period": "Q3 2026",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 1434.43,
+    "previous_close": 1396.2,
+    "change_percent": 2.74,
+    "forward_pe": 23.08,
+    "trailing_pe": 38.45,
+    "source_url": "https://stockanalysis.com/stocks/asml/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/asml/",
+    "analyst_annual_sales_m": 44460,
+    "fiscal_year": 2026,
+    "estimate_currency": "€",
+    "forecast_url": "https://stockanalysis.com/stocks/asml/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      1323.35,
+      1333.57,
+      1329.57,
+      1309.24,
+      1247.01,
+      1313.11,
+      1271.57,
+      1271.99,
+      1329.46,
+      1396.2,
+      1434.43
+    ],
+    "adjusted_close": [
+      1323.35,
+      1333.57,
+      1329.57,
+      1309.24,
+      1247.01,
+      1313.11,
+      1271.57,
+      1271.99,
+      1329.46,
+      1396.2,
+      1434.43
+    ],
+    "volume": [
+      1990211,
+      2050337,
+      1363795,
+      2106548,
+      2303733,
+      1770291,
+      1429801,
+      1110956,
+      1547341,
+      1857919,
+      2607389
+    ],
+    "source_url": "https://stockanalysis.com/stocks/asml/history/"
+  },
+  "financials": {
+    "currency": "EUR",
+    "quarterly_source": "https://stockanalysis.com/stocks/asml/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 11662,
+        "growth_pct": 55.16,
+        "operating_income_m": 5173,
+        "net_income_m": 4960,
+        "eps": 12.93,
+        "operating_margin_pct": 44.358
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 9327,
+        "growth_pct": 21.25,
+        "operating_income_m": 3456,
+        "net_income_m": 2918,
+        "eps": 7.58,
+        "operating_margin_pct": 37.054
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 8767,
+        "growth_pct": 13.25,
+        "operating_income_m": 3158,
+        "net_income_m": 2757,
+        "eps": 7.15,
+        "operating_margin_pct": 36.021
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 9718,
+        "growth_pct": 4.92,
+        "operating_income_m": 3431,
+        "net_income_m": 2840,
+        "eps": 7.34,
+        "operating_margin_pct": 35.306
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/asml/financials/cash-flow-statement/",
+      "currency": "EUR",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 22725,
+      "capex_m": 1563,
+      "net_income_m": 13474,
+      "cash_after_capex_m": 21162
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/asml/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 37.03,
+      "FY 2024": 35.23,
+      "FY 2023": 34.32,
+      "FY 2022": 35.74,
+      "FY 2021": 48.83
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "EUR",
+    "sales_m": 44460,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/asml/forecast/",
+    "note": null,
+    "previous_sales_m": 44460,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "ASML",
+    "company": "ASML Holding",
+    "previous_score": 82,
+    "score": 82,
+    "change": 0,
+    "factor_changes": {},
+    "meets_score_threshold": true,
+    "fresh_entry": false,
+    "headline": "Deposits make quarterly cash flow uneven",
+    "score_rationale": "ASML retains full competitive advantage points for extreme ultraviolet lithography. Service and upgrade revenue reached €3.29B. A €510M investment gain lifted pretax income without raising operating profit.",
+    "cash_quality": "Q3 operating cash of €11.80B exceeded the nine-month total. Operating assets and liabilities contributed €7.01B in the quarter, including customer prepayments. The longer period better captures cash generation.",
+    "upgrade_test": "Look for at least €14.2B of Q4 sales with gross margin near 57% and deposits turning into installed systems.",
+    "downside_test": "Watch export restrictions on older tools and service. The proposed MATCH restrictions remain uncertain. Only part of the China business may be affected.",
+    "latest_quarter": {
+      "period": "Q3 2026",
+      "end": "2026-09-27",
+      "currency": "€",
+      "revenue_m": 11662,
+      "sales_growth_yoy_percent": 55.2,
+      "operating_margin_percent": 44.4,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 14700,
+      "currency": "€",
+      "change_vs_quarter_percent": 26.05,
+      "estimate_currency": "€",
+      "fiscal_year": 2026,
+      "analyst_annual_sales_m": 44460,
+      "reported_fiscal_ytd_m": 29755.4,
+      "quarters_after_guided_quarter": 0,
+      "required_quarterly_average_m": 14704.6,
+      "required_average_vs_guidance_percent": 0.031,
+      "interpretation": "The FY26 estimate of €44.46B implies €14.70B of Q4 sales. That compares with management’s €14.70B midpoint."
+    },
+    "cash_flow": {
+      "period": "9M 2026",
+      "currency": "€",
+      "operating_cash_m": 11315,
+      "capital_spending_m": 1115.1,
+      "cash_after_capex_m": 10199.9,
+      "net_income_m": 10634.7,
+      "operating_cash_to_profit_percent": 106.4,
+      "after_capex_to_profit_percent": 95.91,
+      "comparability_note": "Euro statements. Excludes separately reported €140.4M of intangible purchases. Including them gives €10.06B after investment."
+    },
+    "valuation": {
+      "reference_close": 1434.43,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 38.45,
+      "forward_pe": 23.08,
+      "pe_at_20pct_estimate_cut": 28.85,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
+      "6-K": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+      "20-F": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+      "Statements": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm",
+      "Policy coverage": "https://finance.yahoo.com/technology/articles/asml-lam-research-stock-fall-130759836.html",
+      "Investor call": "https://stockanalysis.com/quote/ams/ASML/transcripts/651248-q3-2026-investor-call/",
+      "Price history": "https://stockanalysis.com/stocks/asml/history/",
+      "Quote": "https://stockanalysis.com/stocks/asml/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/asml/forecast/"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000937966",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=ASML",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 13,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 82
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 13,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 82
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 13,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 82
+      }
+    }
+  ],
+  "events": [],
+  "news": [
+    {
+      "publisher": "SEMI",
+      "date": "2026-12-17",
+      "url": "https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing",
+      "access": "Industry association statement",
+      "signal": "TSMC plans a $22.6B fab in Texas. Samsung’s additional $96B brings its US commitment to $133B. Follow delivery schedules to judge when equipment suppliers will recognize revenue.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "TSM",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "ASML"
+      ]
+    }
+  ],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

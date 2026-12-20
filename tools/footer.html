@@ -1,0 +1,26 @@
+  <footer class="shell footer">
+    <div class="credits">
+      <a href="#top" class="brand"><img src="/assets/silicon.svg" width="24" height="24" alt="">SiliconScope</a>
+      <span>@@DATE@@ · Shanghai &nbsp; / &nbsp; U.S. close @@CLOSE@@</span>
+      <a href="/history">History</a><a href="/methodology">Methodology</a><a href="/data">Data &amp; API</a><a href="/feed.xml">RSS</a>
+    </div>
+    <div class="disclaimer">
+<strong>Educational information only. Not financial advice.</strong>
+        The dashboard is a research artifact based on public sources and SEC filings available during this run. Scores are ordinal research judgments, not calibrated probabilities, price targets, or backtested alpha. Point-in-time consensus history, transaction costs, walk-forward validation, and similar-event samples are required before treating the framework as a quantitative trading strategy. It does not consider personal risk tolerance, tax status, liquidity needs, or portfolio concentration. Verify all data before trading.
+      </div>
+  </footer>
+  <dialog id="search-dialog" aria-label="Search the report">
+    <div class="search-bar"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><input type="search" id="query" aria-label="Search" placeholder="Search stocks and research" autocomplete="off" autofocus>
+      <button class="icon-button close" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+    </div>
+    <div class="results"></div>
+  </dialog>
+  <dialog id="index-dialog" aria-labelledby="index-heading">
+    <div class="block-head"><h2 id="index-heading"></h2><button class="icon-button close" aria-label="Close market chart"><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button></div>
+    <div class="index-stats"></div>
+    <div class="chart"></div>
+    <details><summary>Daily closes</summary><table><thead><tr><th>Date</th><th>Close</th></tr></thead><tbody></tbody></table></details>
+    <a class="see-more" target="_blank" rel="noopener">Source history <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></a>
+  </dialog>
+</body>
+</html>

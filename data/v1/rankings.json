@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-20",
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  },
+  "threshold": 82,
+  "hard_gates": [
+    "Score >=82 is necessary, not sufficient",
+    "Latest attributable earnings and relevant periodic filing independently reviewed; releases and 8-K exhibits are not 10-Qs",
+    "No unresolved material accounting or liquidity concern; news allegations are not findings",
+    "After a sector liquidation, require at least three completed regular sessions without a new closing low, followed by an orderly hold; this is an analyst risk rule, not a backtested signal",
+    "Recheck live valuation, guidance and customer funding before any decision; a lower price or premarket bounce alone cannot pass the gates"
+  ],
+  "rankings": [
+    {
+      "ticker": "TSM",
+      "score": 87,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 15,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 87
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/tsm"
+    },
+    {
+      "ticker": "AMAT",
+      "score": 86,
+      "change": -1,
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 14,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 15,
+        "financial_quality_and_positioning_risk": 9,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 86
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/amat"
+    },
+    {
+      "ticker": "LRCX",
+      "score": 84,
+      "change": -1,
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 14,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 14,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 84
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/lrcx"
+    },
+    {
+      "ticker": "KLAC",
+      "score": 84,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 13,
+        "financial_quality_and_positioning_risk": 9,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 84
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/klac"
+    },
+    {
+      "ticker": "ASML",
+      "score": 82,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 13,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 82
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/asml"
+    },
+    {
+      "ticker": "AVGO",
+      "score": 81,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 24,
+        "narrative_and_expectation_shift": 15,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 5,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 81
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/avgo"
+    },
+    {
+      "ticker": "MU",
+      "score": 80,
+      "change": 2,
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 11,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 14,
+        "financial_quality_and_positioning_risk": 7,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 80
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/mu"
+    },
+    {
+      "ticker": "ADI",
+      "score": 79,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 12,
+        "supply_chain_moat_and_diffusion": 15,
+        "valuation_and_reaction_gap": 10,
+        "financial_quality_and_positioning_risk": 12,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 79
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/adi"
+    },
+    {
+      "ticker": "CRDO",
+      "score": 74,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 11,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 5,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 74
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/crdo"
+    },
+    {
+      "ticker": "MRVL",
+      "score": 73,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 20,
+        "narrative_and_expectation_shift": 12,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 11,
+        "financial_quality_and_positioning_risk": 6,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 73
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/mrvl"
+    },
+    {
+      "ticker": "AMD",
+      "score": 73,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 21,
+        "narrative_and_expectation_shift": 13,
+        "supply_chain_moat_and_diffusion": 15,
+        "valuation_and_reaction_gap": 8,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 73
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/amd"
+    },
+    {
+      "ticker": "NVDA",
+      "score": 70,
+      "change": 0,
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 8,
+        "supply_chain_moat_and_diffusion": 18,
+        "valuation_and_reaction_gap": 14,
+        "financial_quality_and_positioning_risk": 3,
+        "evidence_integrity_and_uncertainty": 5,
+        "total": 70
+      },
+      "fresh_entry": false,
+      "url": "https://investai-three.vercel.app/stocks/nvda"
+    }
+  ]
+}

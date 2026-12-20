@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "company": "Advanced Micro Devices",
+  "cik": "0000002488",
+  "sector": "compute",
+  "score": 73,
+  "url": "https://investai-three.vercel.app/stocks/amd",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/AMD.json",
+  "latest_period": "Q3 2026",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 512.84,
+    "previous_close": 507.18,
+    "change_percent": 1.12,
+    "forward_pe": 34.04,
+    "trailing_pe": 111.16,
+    "source_url": "https://stockanalysis.com/stocks/amd/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/amd/",
+    "analyst_annual_sales_m": 52250,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/amd/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      451.14,
+      428.69,
+      418.96,
+      437.85,
+      407.45,
+      420.28,
+      408.5,
+      415.79,
+      454.45,
+      507.18,
+      512.84
+    ],
+    "adjusted_close": [
+      451.14,
+      428.69,
+      418.96,
+      437.85,
+      407.45,
+      420.28,
+      408.5,
+      415.79,
+      454.45,
+      507.18,
+      512.84
+    ],
+    "volume": [
+      34688852,
+      22101006,
+      19789611,
+      24309836,
+      26802006,
+      24161453,
+      22604141,
+      23899102,
+      30251024,
+      31412331,
+      35037661
+    ],
+    "source_url": "https://stockanalysis.com/stocks/amd/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/amd/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 13377,
+        "growth_pct": 44.68,
+        "operating_income_m": 2832,
+        "net_income_m": 2428,
+        "eps": 1.46,
+        "operating_margin_pct": 21.171
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 11536,
+        "growth_pct": 50.11,
+        "operating_income_m": 1990,
+        "net_income_m": 2297,
+        "eps": 1.39,
+        "operating_margin_pct": 17.25
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 10253,
+        "growth_pct": 37.85,
+        "operating_income_m": 1476,
+        "net_income_m": 1383,
+        "eps": 0.84,
+        "operating_margin_pct": 14.396
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 10270,
+        "growth_pct": 34.11,
+        "operating_income_m": 1752,
+        "net_income_m": 1511,
+        "eps": 0.92,
+        "operating_margin_pct": 17.059
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/amd/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 9123,
+      "capex_m": 2067,
+      "net_income_m": 7619,
+      "cash_after_capex_m": 7056
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/amd/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 80.74,
+      "FY 2024": 123.8,
+      "FY 2023": 278.85,
+      "FY 2022": 79.11,
+      "FY 2021": 55.81
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 52250,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/amd/forecast/",
+    "note": null,
+    "previous_sales_m": 52250,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "AMD",
+    "company": "Advanced Micro Devices",
+    "previous_score": 73,
+    "score": 73,
+    "change": 0,
+    "factor_changes": {},
+    "meets_score_threshold": false,
+    "fresh_entry": false,
+    "headline": "Customer warrants reduce future revenue",
+    "score_rationale": "Data center sales rose 97% to $8.5B. A 34.04× forward multiple leaves little room for missed targets. Two customer agreements also limit how much of that growth reaches shareholders. Each grants contingent rights to up to 160M shares. None had vested by September 26. The remaining $4.5B of grant value reduces reported revenue as qualifying sales occur.",
+    "cash_quality": "Receivables and inventory used $6.44B over nine months, partly financed by a $4.48B increase in payables. The separate $1.2B Q3 noncash expense mainly reflected changes in warrant value. Check diluted earnings as new accelerator shipments grow.",
+    "upgrade_test": "Look for $17B of Q4 sales, GAAP operating margin above 21% and faster inventory turnover as MI450 volume rises.",
+    "downside_test": "If sales fall below $16.49B or diluted earnings lag the sales ramp, the 34.04× forward multiple becomes harder to support.",
+    "latest_quarter": {
+      "period": "Q3 2026",
+      "end": "2026-09-26",
+      "currency": "$",
+      "revenue_m": 13377,
+      "sales_growth_yoy_percent": 45,
+      "operating_margin_percent": 21.2,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 17000,
+      "currency": "$",
+      "change_vs_quarter_percent": 27.084,
+      "estimate_currency": "$",
+      "fiscal_year": 2026,
+      "analyst_annual_sales_m": 52250,
+      "reported_fiscal_ytd_m": 35166,
+      "quarters_after_guided_quarter": 0,
+      "required_quarterly_average_m": 17084,
+      "required_average_vs_guidance_percent": 0.494,
+      "interpretation": "The FY26 estimate of $52.25B implies $17.08B of Q4 sales. That compares with management’s $17.00B midpoint."
+    },
+    "cash_flow": {
+      "period": "9M 2026",
+      "currency": "$",
+      "operating_cash_m": 6523,
+      "capital_spending_m": 1845,
+      "cash_after_capex_m": 4678,
+      "net_income_m": 6108,
+      "operating_cash_to_profit_percent": 106.79,
+      "after_capex_to_profit_percent": 76.59,
+      "comparability_note": ""
+    },
+    "valuation": {
+      "reference_close": 512.84,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 111.16,
+      "forward_pe": 34.04,
+      "pe_at_20pct_estimate_cut": 42.55,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000188/q32026991.htm",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "HPE systems": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "Price history": "https://stockanalysis.com/stocks/amd/history/",
+      "Quote": "https://stockanalysis.com/stocks/amd/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/amd/forecast/"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000002488",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=AMD",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 21,
+        "narrative_and_expectation_shift": 13,
+        "supply_chain_moat_and_diffusion": 15,
+        "valuation_and_reaction_gap": 9,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 74
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 21,
+        "narrative_and_expectation_shift": 13,
+        "supply_chain_moat_and_diffusion": 15,
+        "valuation_and_reaction_gap": 8,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 73
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 21,
+        "narrative_and_expectation_shift": 13,
+        "supply_chain_moat_and_diffusion": 15,
+        "valuation_and_reaction_gap": 8,
+        "financial_quality_and_positioning_risk": 8,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 73
+      }
+    }
+  ],
+  "events": [],
+  "news": [
+    {
+      "publisher": "ServeTheHome",
+      "date": "2026-12-18",
+      "url": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/",
+      "access": "Workstation hardware review",
+      "signal": "ASUS added Intel’s Arc Pro B70 to its workstation range alongside AMD and NVIDIA. Local inference gives buyers another hardware choice below server prices.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ]
+    },
+    {
+      "publisher": "HPCwire",
+      "date": "2026-12-17",
+      "url": "https://www.hpcwire.com/off-the-wire/pathway-reports-up-to-37-faster-matrix-multiplication-on-nvidia-and-amd-gpus/",
+      "access": "Pathway announcement via HPCwire",
+      "signal": "Pathway reports 20–37% faster matrix multiplication on existing NVIDIA and AMD GPUs. Test whole-model performance before assuming equivalent savings in compute spending.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ]
+    },
+    {
+      "publisher": "Reuters",
+      "date": "2026-12-17",
+      "url": "https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
+      "access": "Reuters via Investing.com, Senate hearing coverage",
+      "signal": "Commerce Secretary Howard Lutnick said officials were drafting requirements for location checks on chips. The proposal leaves the scope, costs and effective date unresolved.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ]
+    }
+  ],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

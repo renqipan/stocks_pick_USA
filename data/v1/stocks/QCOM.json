@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "ticker": "QCOM",
+  "company": "Qualcomm",
+  "cik": "0000804328",
+  "sector": "analog",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/qcom",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/QCOM.json",
+  "latest_period": "Q4 2026",
+  "coverage": "comparison",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 168.85,
+    "previous_close": 168.01,
+    "change_percent": 0.5,
+    "forward_pe": 17.55,
+    "trailing_pe": 13.3,
+    "source_url": "https://stockanalysis.com/stocks/qcom/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/qcom/",
+    "analyst_annual_sales_m": 45380,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/qcom/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      161.97,
+      155.93,
+      156.7,
+      160.97,
+      151.96,
+      155.65,
+      148.35,
+      145.98,
+      157.21,
+      168.01,
+      168.85
+    ],
+    "adjusted_close": [
+      161.97,
+      155.93,
+      156.7,
+      160.97,
+      151.96,
+      155.65,
+      148.35,
+      145.98,
+      157.21,
+      168.01,
+      168.85
+    ],
+    "volume": [
+      11150456,
+      10767449,
+      6424346,
+      7373703,
+      9725966,
+      7747625,
+      8977276,
+      7829819,
+      14605247,
+      13624663,
+      23863973
+    ],
+    "source_url": "https://stockanalysis.com/stocks/qcom/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/qcom/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q4 2026",
+        "ending": "Sep '26",
+        "revenue_m": 10322,
+        "growth_pct": -8.42,
+        "operating_income_m": 1591,
+        "net_income_m": 1251,
+        "eps": 1.17,
+        "operating_margin_pct": 15.414
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Jun '26",
+        "revenue_m": 9947,
+        "growth_pct": -4.03,
+        "operating_income_m": 1694,
+        "net_income_m": 2002,
+        "eps": 1.87,
+        "operating_margin_pct": 17.03
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Mar '26",
+        "revenue_m": 10599,
+        "growth_pct": -3.46,
+        "operating_income_m": 2282,
+        "net_income_m": 7370,
+        "eps": 6.88,
+        "operating_margin_pct": 21.53
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Dec '25",
+        "revenue_m": 12252,
+        "growth_pct": 5,
+        "operating_income_m": 3366,
+        "net_income_m": 3004,
+        "eps": 2.78,
+        "operating_margin_pct": 27.473
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/qcom/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "FY 2026",
+      "ending": "Sep '26",
+      "operations_m": 11145,
+      "capex_m": 2494,
+      "net_income_m": 13628,
+      "cash_after_capex_m": 8651
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/qcom/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 15.83,
+      "FY 2025": 32.78,
+      "FY 2024": 18.69,
+      "FY 2023": 16.62,
+      "FY 2022": 10.52
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 45380,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/qcom/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000804328",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=QCOM",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

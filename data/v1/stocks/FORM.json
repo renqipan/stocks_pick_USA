@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "ticker": "FORM",
+  "company": "FormFactor",
+  "cik": "0001039399",
+  "sector": "test",
+  "score": null,
+  "url": "https://investai-three.vercel.app/stocks/form",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/FORM.json",
+  "latest_period": "Q3 2026",
+  "coverage": "ten_year",
+  "missing": [
+    "conviction_score",
+    "reviewed_guidance"
+  ],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 84.2,
+    "previous_close": 84.26,
+    "change_percent": -0.07,
+    "forward_pe": 20.8,
+    "trailing_pe": 38.74,
+    "source_url": "https://stockanalysis.com/stocks/form/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/form/",
+    "analyst_annual_sales_m": 1050,
+    "fiscal_year": 2026,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/form/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      79.83,
+      76.47,
+      76.56,
+      78,
+      72.8,
+      76.67,
+      72.98,
+      73.16,
+      77.47,
+      84.26,
+      84.2
+    ],
+    "adjusted_close": [
+      79.83,
+      76.47,
+      76.56,
+      78,
+      72.8,
+      76.67,
+      72.98,
+      73.16,
+      77.47,
+      84.26,
+      84.2
+    ],
+    "volume": [
+      662154,
+      845335,
+      647932,
+      748919,
+      745588,
+      1233588,
+      1150924,
+      895363,
+      995031,
+      999743,
+      2018296
+    ],
+    "source_url": "https://stockanalysis.com/stocks/form/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/form/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q3 2026",
+        "ending": "Sep '26",
+        "revenue_m": 280.55,
+        "growth_pct": 38.42,
+        "operating_income_m": 84.45,
+        "net_income_m": 73.82,
+        "eps": 0.93,
+        "operating_margin_pct": 30.102
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Jun '26",
+        "revenue_m": 258.24,
+        "growth_pct": 31.89,
+        "operating_income_m": 62.29,
+        "net_income_m": 56.21,
+        "eps": 0.71,
+        "operating_margin_pct": 24.121
+      },
+      {
+        "period": "Q1 2026",
+        "ending": "Mar '26",
+        "revenue_m": 226.14,
+        "growth_pct": 31.97,
+        "operating_income_m": 39.97,
+        "net_income_m": 20.38,
+        "eps": 0.26,
+        "operating_margin_pct": 17.675
+      },
+      {
+        "period": "Q4 2025",
+        "ending": "Dec '25",
+        "revenue_m": 215.16,
+        "growth_pct": 13.55,
+        "operating_income_m": 29.16,
+        "net_income_m": 23.22,
+        "eps": 0.29,
+        "operating_margin_pct": 13.553
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/form/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Sep '26",
+      "operations_m": 257.01,
+      "capex_m": 75.75,
+      "net_income_m": 173.63,
+      "cash_after_capex_m": 181.26
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/form/financials/ratios/",
+    "historical_pe": {
+      "FY 2025": 82.79,
+      "FY 2024": 51.09,
+      "FY 2023": 39.41,
+      "FY 2022": 33.75,
+      "FY 2021": 41.48
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2026,
+    "currency": "USD",
+    "sales_m": 1050,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/form/forecast/",
+    "note": null
+  },
+  "review": null,
+  "ten_year": {
+    "ticker": "FORM",
+    "company": "FormFactor",
+    "vertical": "Wafer testing",
+    "reference_price": 84.2,
+    "reference_date": "2026-12-18",
+    "quote_url": "https://stockanalysis.com/stocks/form/history/",
+    "quarter": "Q3 2026",
+    "quarterly_revenue_m": 280.547,
+    "quarterly_growth_percent": 38.4,
+    "quarterly_net_income_m": 73.82,
+    "quarterly_net_margin_percent": 26.312881620548424,
+    "quarterly_weighted_average_shares_m": 79.447,
+    "share_basis": "Diluted weighted average",
+    "subsequent_share_adjustment_m": 2.234887,
+    "starting_shares_m": 81.681887,
+    "assumed_terminal_diluted_shares_m": 99.56976446764232,
+    "assumed_terminal_net_margin": 0.2,
+    "terminal_pe": 25,
+    "baseline_revenue_b": 0.980096,
+    "baseline_basis": "Latest four reported quarters. FY sales plus current year to date less the prior-year period.",
+    "revenue_bridge_m": {
+      "annual": 784.993,
+      "current_ytd": 764.933,
+      "prior_ytd": 569.83
+    },
+    "technology_thesis": "FormFactor’s probe cards test chips before assembly. Server CPUs and networking drove a 44% increase in foundry and logic sales.",
+    "milestones": [
+      "Look for repeat photonics orders and Q4 sales within the $275M–$295M guidance range."
+    ],
+    "failure": "SK hynix and TSMC accounted for 33.5% of Q3 sales. Lower factory utilization would squeeze margins.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/ex9901-earningsreleasexq326.htm",
+      "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm",
+      "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
+      "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000047/forms3-2026teradynepipe.htm",
+      "https://investors.formfactor.com/static-files/cbc7f037-4343-418d-be7b-d44f8a161dad#page=53"
+    ],
+    "filing_links": {
+      "Results": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/ex9901-earningsreleasexq326.htm",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm",
+      "S-3": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000047/forms3-2026teradynepipe.htm",
+      "Investor day": "https://investors.formfactor.com/static-files/cbc7f037-4343-418d-be7b-d44f8a161dad#page=53"
+    },
+    "ten_x_share_price": 842.0,
+    "required_eps": 33.68,
+    "required_net_income_b": 3.3535096672701927,
+    "required_revenue_b": 16.767548336350963,
+    "required_revenue_cagr_percent": 32.83731691753773,
+    "required_revenue_b_at_20_pe": 20.9594354204387,
+    "scenarios": [
+      {
+        "label": "Slower growth",
+        "revenue_cagr_percent": 10.0,
+        "revenue_b": 2.5421166101741717,
+        "net_margin": 0.12,
+        "annual_share_growth_percent": 3.0,
+        "diluted_shares_m": 109.77362583503573,
+        "pe": 18,
+        "net_income_b": 0.30505399322090054,
+        "share_price": 50.020866453184894,
+        "price_multiple": 0.5940720481375877,
+        "annualized_price_return_percent": -5.074277381747705
+      },
+      {
+        "label": "Starting illustration",
+        "revenue_cagr_percent": 20.0,
+        "revenue_b": 6.068496100648547,
+        "net_margin": 0.2,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 99.56976446764232,
+        "pe": 25,
+        "net_income_b": 1.2136992201297097,
+        "share_price": 304.73588709857086,
+        "price_multiple": 3.619191058177801,
+        "annualized_price_return_percent": 13.726363134149565
+      },
+      {
+        "label": "Higher growth",
+        "revenue_cagr_percent": 30.0,
+        "revenue_b": 13.511455642723755,
+        "net_margin": 0.25,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 99.56976446764232,
+        "pe": 30,
+        "net_income_b": 3.3778639106809387,
+        "share_price": 1017.7378430312526,
+        "price_multiple": 12.087147779468559,
+        "annualized_price_return_percent": 28.301691836314326
+      }
+    ],
+    "reported_evidence": "Q3 sales rose 38.4% to $280.5M. Nine-month operating cash less equipment purchases reached $146.6M.",
+    "cash_flow": {
+      "period": "9M 2026",
+      "operating_m": 211.034,
+      "capex_m": 64.439
+    },
+    "valuation_warning": "Management estimated a $4.5B served market in 2030. Sales needed six years later exceed three times that figure. FormFactor would need to enter new markets or see exceptionally rapid expansion.",
+    "research_rank": 3,
+    "selection": "Speculative research shortlist",
+    "market_size_status": "No independently verified forecast for the 2036 addressable market. The sales threshold tests feasibility.",
+    "required_revenue_b_no_dilution": 13.755229770799998,
+    "implied_market_b_at_20pct_share": 83.8377416817548
+  },
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001039399",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=FORM",
+  "score_history": [],
+  "events": [],
+  "news": []
+}

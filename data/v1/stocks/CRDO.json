@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "ticker": "CRDO",
+  "company": "Credo Technology",
+  "cik": "0001807794",
+  "sector": "connectivity",
+  "score": 74,
+  "url": "https://investai-three.vercel.app/stocks/crdo",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/CRDO.json",
+  "latest_period": "Q2 2027",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 102.41,
+    "previous_close": 107.14,
+    "change_percent": -4.41,
+    "forward_pe": 12.3,
+    "trailing_pe": 32.27,
+    "source_url": "https://stockanalysis.com/stocks/crdo/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/crdo/",
+    "analyst_annual_sales_m": 2520,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/crdo/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      102.25,
+      94.99,
+      90.85,
+      94.24,
+      86.78,
+      88.39,
+      83.7,
+      84.31,
+      92.63,
+      107.14,
+      102.41
+    ],
+    "adjusted_close": [
+      102.25,
+      94.99,
+      90.85,
+      94.24,
+      86.78,
+      88.39,
+      83.7,
+      84.31,
+      92.63,
+      107.14,
+      102.41
+    ],
+    "volume": [
+      8817420,
+      8106114,
+      8992298,
+      6016582,
+      7269099,
+      6802326,
+      6135614,
+      5473170,
+      8658099,
+      12508170,
+      8359943
+    ],
+    "source_url": "https://stockanalysis.com/stocks/crdo/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/crdo/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q2 2027",
+        "ending": "Oct '26",
+        "revenue_m": 540.19,
+        "growth_pct": 101.54,
+        "operating_income_m": 144.08,
+        "net_income_m": 156.98,
+        "eps": 0.8,
+        "operating_margin_pct": 26.672
+      },
+      {
+        "period": "Q1 2027",
+        "ending": "Aug '26",
+        "revenue_m": 479,
+        "growth_pct": 114.73,
+        "operating_income_m": 120.7,
+        "net_income_m": 129.43,
+        "eps": 0.67,
+        "operating_margin_pct": 25.198
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "May '26",
+        "revenue_m": 437,
+        "growth_pct": 157.02,
+        "operating_income_m": 155.85,
+        "net_income_m": 169.1,
+        "eps": 0.88,
+        "operating_margin_pct": 35.664
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "Jan '26",
+        "revenue_m": 407.01,
+        "growth_pct": 201.49,
+        "operating_income_m": 149.62,
+        "net_income_m": 157.14,
+        "eps": 0.82,
+        "operating_margin_pct": 36.761
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/crdo/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Oct '26",
+      "operations_m": 591.42,
+      "capex_m": 69.47,
+      "net_income_m": 612.65,
+      "cash_after_capex_m": 521.95
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/crdo/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 72.01,
+      "FY 2025": 157.04
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 2520,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/crdo/forecast/",
+    "note": null,
+    "previous_sales_m": 2520,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 0
+  },
+  "review": {
+    "ticker": "CRDO",
+    "company": "Credo Technology",
+    "previous_score": 74,
+    "score": 74,
+    "change": 0,
+    "factor_changes": {},
+    "meets_score_threshold": false,
+    "fresh_entry": false,
+    "headline": "One customer accounted for 51% of sales",
+    "score_rationale": "Revenue more than doubled, but one customer accounted for 51% of sales, up from 16% a year earlier. Operating margin slipped 2.7 percentage points. A 20% cut to forward earnings would put the stock at 15.38×.",
+    "cash_quality": "Receivables absorbed $151.6M in six months. Noncash stock compensation of $190M equaled 93% of cash after capex. Diluted shares rose 4.1% year over year. The cash measure excludes $735.6M spent to acquire DustPhotonics.",
+    "upgrade_test": "Look for Q3 revenue near $650M and gross margin of 62–64%, then check whether more customers are buying high-speed cables.",
+    "downside_test": "Watch for slower collections or lost orders as Marvell introduces competing 1.6T cables. Growth at one large buyer leaves little room for delays.",
+    "latest_quarter": {
+      "period": "Q2 FY27",
+      "end": "2026-10-31",
+      "currency": "$",
+      "revenue_m": 540.189,
+      "sales_growth_yoy_percent": 101.5,
+      "operating_margin_percent": 26.7,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 650,
+      "currency": "$",
+      "change_vs_quarter_percent": 20.328,
+      "estimate_currency": "$",
+      "fiscal_year": 2027,
+      "analyst_annual_sales_m": 2520,
+      "reported_fiscal_ytd_m": 1019.192,
+      "quarters_after_guided_quarter": 1,
+      "required_quarterly_average_m": 850.808,
+      "required_average_vs_guidance_percent": 30.894,
+      "interpretation": "If Q3 sales reach the $650M midpoint, Q4 needs about $850.8M to reach the $2.52B FY27 sales estimate. That requires another 30.9% of sequential growth."
+    },
+    "cash_flow": {
+      "period": "H1 FY27",
+      "currency": "$",
+      "operating_cash_m": 242.96,
+      "capital_spending_m": 38.184,
+      "cash_after_capex_m": 204.776,
+      "net_income_m": 286.402,
+      "operating_cash_to_profit_percent": 84.83,
+      "after_capex_to_profit_percent": 71.5,
+      "comparability_note": ""
+    },
+    "valuation": {
+      "reference_close": 102.41,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 32.27,
+      "forward_pe": 12.3,
+      "pe_at_20pct_estimate_cut": 15.375,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm",
+      "Competing cables": "https://investor.marvell.com/_assets/_4f2e242f86c5f3ee0816d9901d48d916/marvell/news/2026-12-08_Marvell_Introduces_Industry_leading_Active_1046.pdf#page=1",
+      "Price history": "https://stockanalysis.com/stocks/crdo/history/",
+      "Quote": "https://stockanalysis.com/stocks/crdo/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/crdo/forecast/"
+    }
+  },
+  "ten_year": {
+    "ticker": "CRDO",
+    "company": "Credo Technology",
+    "vertical": "Data center links",
+    "reference_price": 102.41,
+    "reference_date": "2026-12-18",
+    "quote_url": "https://stockanalysis.com/stocks/crdo/history/",
+    "quarter": "Q2 FY27",
+    "quarterly_revenue_m": 540.189,
+    "quarterly_growth_percent": 101.5,
+    "quarterly_net_income_m": 156.977,
+    "quarterly_net_margin_percent": 29.059643939436015,
+    "quarterly_weighted_average_shares_m": 195.283,
+    "share_basis": "Diluted weighted average",
+    "subsequent_share_adjustment_m": 0,
+    "starting_shares_m": 195.283,
+    "assumed_terminal_diluted_shares_m": 238.04888731983618,
+    "assumed_terminal_net_margin": 0.2,
+    "terminal_pe": 25,
+    "baseline_revenue_b": 1.863207,
+    "baseline_basis": "Latest four reported quarters. FY sales plus current year to date less the prior-year period.",
+    "revenue_bridge_m": {
+      "annual": 1335.116,
+      "current_ytd": 1019.192,
+      "prior_ytd": 491.101
+    },
+    "technology_thesis": "Credo sells high-speed links between AI servers. Expanding from copper cables into optics could increase sales per rack.",
+    "milestones": [
+      "Look for Q3 sales of $645M–$655M and a lower share of revenue from the biggest buyer."
+    ],
+    "failure": "One end customer generated 51% of Q2 sales, up from 16% a year earlier. Delayed orders would hit revenue and margins.",
+    "sources": [
+      "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+      "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm"
+    ],
+    "filing_links": {
+      "Results": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm"
+    },
+    "ten_x_share_price": 1024.1,
+    "required_eps": 40.964,
+    "required_net_income_b": 9.75143462016977,
+    "required_revenue_b": 48.757173100848846,
+    "required_revenue_cagr_percent": 38.60463102096365,
+    "required_revenue_b_at_20_pe": 60.94646637606105,
+    "scenarios": [
+      {
+        "label": "Slower growth",
+        "revenue_cagr_percent": 10.0,
+        "revenue_b": 4.832679107855545,
+        "net_margin": 0.12,
+        "annual_share_growth_percent": 3.0,
+        "diluted_shares_m": 262.4440223074582,
+        "pe": 18,
+        "net_income_b": 0.5799214929426653,
+        "share_price": 39.774527082727644,
+        "price_multiple": 0.38838518780126596,
+        "annualized_price_return_percent": -9.024119856717682
+      },
+      {
+        "label": "Starting illustration",
+        "revenue_cagr_percent": 20.0,
+        "revenue_b": 11.53648664437063,
+        "net_margin": 0.2,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 238.04888731983618,
+        "pe": 25,
+        "net_income_b": 2.3072973288741263,
+        "share_price": 242.31339146883963,
+        "price_multiple": 2.3661106480699114,
+        "annualized_price_return_percent": 8.99422934321068
+      },
+      {
+        "label": "Higher growth",
+        "revenue_cagr_percent": 30.0,
+        "revenue_b": 25.685890702249985,
+        "net_margin": 0.25,
+        "annual_share_growth_percent": 2.0,
+        "diluted_shares_m": 238.04888731983618,
+        "pe": 30,
+        "net_income_b": 6.421472675562496,
+        "share_price": 809.263099003875,
+        "price_multiple": 7.902188253138122,
+        "annualized_price_return_percent": 22.963081204256408
+      }
+    ],
+    "reported_evidence": "Sales grew 101.5% to $540.2M in Q2 FY27. First-half operating cash less equipment purchases reached $204.8M, before $735.6M in acquisition spending.",
+    "cash_flow": {
+      "period": "H1 FY27",
+      "operating_m": 242.96,
+      "capex_m": 38.184,
+      "net_acquisition_spending_m": 735.619,
+      "share_compensation_m": 189.952
+    },
+    "valuation_warning": "Diluted shares rose 4.1% year over year, faster than the model’s assumed 2% per year.",
+    "research_rank": 1,
+    "selection": "Speculative research shortlist",
+    "market_size_status": "No independently verified forecast for the 2036 addressable market. The sales threshold tests feasibility.",
+    "required_revenue_b_no_dilution": 39.99786406,
+    "implied_market_b_at_20pct_share": 243.7858655042442
+  },
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0001807794",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=CRDO",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 11,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 13,
+        "financial_quality_and_positioning_risk": 5,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 75
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 11,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 5,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 74
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 22,
+        "narrative_and_expectation_shift": 11,
+        "supply_chain_moat_and_diffusion": 16,
+        "valuation_and_reaction_gap": 12,
+        "financial_quality_and_positioning_risk": 5,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 74
+      }
+    }
+  ],
+  "events": [],
+  "news": [
+    {
+      "publisher": "Yahoo Finance",
+      "date": "2026-12-18",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/credo-falls-5-applied-optoelectronics-165836323.html",
+      "access": "Syndicated intraday coverage, 11:58 a.m. ET",
+      "signal": "Credo and Applied Optoelectronics fell together after Micron’s outlook. Their shared exposure to AI spending can move both stocks before either reports a change in orders.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "CRDO"
+      ]
+    }
+  ],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

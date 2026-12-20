@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MU",
+  "company": "Micron Technology",
+  "cik": "0000723125",
+  "sector": "memory",
+  "score": 80,
+  "url": "https://investai-three.vercel.app/stocks/mu",
+  "json": "https://investai-three.vercel.app/data/v1/stocks/MU.json",
+  "latest_period": "Q1 2027",
+  "coverage": "scored",
+  "missing": [],
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_currency": "USD",
+  "quote": {
+    "date": "2026-12-18",
+    "last": 806.37,
+    "previous_close": 859.81,
+    "change_percent": -6.22,
+    "forward_pe": 4.2,
+    "trailing_pe": 7.27,
+    "source_url": "https://stockanalysis.com/stocks/mu/history/",
+    "valuation_source_url": "https://stockanalysis.com/stocks/mu/",
+    "analyst_annual_sales_m": 277640,
+    "fiscal_year": 2027,
+    "estimate_currency": "$",
+    "forecast_url": "https://stockanalysis.com/stocks/mu/forecast/",
+    "notes": null,
+    "quote_status": "regular_close",
+    "data_stale": false
+  },
+  "price_history": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "close": [
+      727.08,
+      678.12,
+      665.15,
+      739.08,
+      709.77,
+      756.75,
+      739.65,
+      743.26,
+      801.79,
+      859.81,
+      806.37
+    ],
+    "adjusted_close": [
+      727.08,
+      678.12,
+      665.15,
+      739.08,
+      709.77,
+      756.75,
+      739.65,
+      743.26,
+      801.79,
+      859.81,
+      806.37
+    ],
+    "volume": [
+      36435986,
+      31041093,
+      25349153,
+      50329145,
+      46845292,
+      43555775,
+      42083412,
+      42433320,
+      43419372,
+      52548264,
+      70311173
+    ],
+    "source_url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  "financials": {
+    "currency": "USD",
+    "quarterly_source": "https://stockanalysis.com/stocks/mu/financials/?p=quarterly",
+    "quarters": [
+      {
+        "period": "Q1 2027",
+        "ending": "Dec '26",
+        "revenue_m": 63613,
+        "growth_pct": 366.27,
+        "operating_income_m": 52763,
+        "net_income_m": 47211,
+        "eps": 41.19,
+        "operating_margin_pct": 82.944
+      },
+      {
+        "period": "Q4 2026",
+        "ending": "Sep '26",
+        "revenue_m": 54229,
+        "growth_pct": 379.27,
+        "operating_income_m": 43751,
+        "net_income_m": 37701,
+        "eps": 32.87,
+        "eps_source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "eps_note": "GAAP diluted EPS from the issuer takes precedence over the rounded vendor series.",
+        "operating_margin_pct": 80.678
+      },
+      {
+        "period": "Q3 2026",
+        "ending": "May '26",
+        "revenue_m": 41456,
+        "growth_pct": 345.72,
+        "operating_income_m": 33318,
+        "net_income_m": 28243,
+        "eps": 24.67,
+        "operating_margin_pct": 80.37
+      },
+      {
+        "period": "Q2 2026",
+        "ending": "Feb '26",
+        "revenue_m": 23860,
+        "growth_pct": 196.29,
+        "operating_income_m": 16135,
+        "net_income_m": 13785,
+        "eps": 12.07,
+        "operating_margin_pct": 67.624
+      }
+    ],
+    "cash_flow": {
+      "source": "https://stockanalysis.com/stocks/mu/financials/cash-flow-statement/",
+      "currency": "USD",
+      "period": "TTM",
+      "ending": "Dec '26",
+      "operations_m": 129512,
+      "capex_m": 38533,
+      "net_income_m": 126940,
+      "cash_after_capex_m": 90979
+    },
+    "ratio_source": "https://stockanalysis.com/stocks/mu/financials/ratios/",
+    "historical_pe": {
+      "FY 2026": 12.74,
+      "FY 2025": 15.99,
+      "FY 2024": 136.21,
+      "FY 2022": 7.28
+    }
+  },
+  "annual_estimate": {
+    "kind": "analyst_estimate",
+    "fiscal_year": 2027,
+    "currency": "USD",
+    "sales_m": 277640,
+    "observed_at": "2026-12-20T09:53:00+08:00",
+    "source": "https://stockanalysis.com/stocks/mu/forecast/",
+    "note": null,
+    "previous_sales_m": 275710,
+    "previous_observation": "2026-12-17T18:46:00+08:00",
+    "change_m": 1930
+  },
+  "review": {
+    "ticker": "MU",
+    "company": "Micron Technology",
+    "previous_score": 78,
+    "score": 80,
+    "change": 2,
+    "factor_changes": {
+      "forward_fundamental_surprise": 2
+    },
+    "meets_score_threshold": false,
+    "fresh_entry": false,
+    "headline": "Micron beats guidance and points to $68B in Q2",
+    "score_rationale": "Sales beat the midpoint by 3.4% and GAAP diluted EPS by 8.9%. The stronger trajectory adds two fundamental points. At 4.20× forward earnings, the chief risk is how long memory pricing can support margins this high.",
+    "cash_quality": "Operations generated $48.248B. Subtracting $13.210B in gross capital spending leaves $35.038B. Micron’s adjusted free cash flow includes offsets and reached $36.515B. Contract liabilities of $26.69B include customer prepayments.",
+    "upgrade_test": "Check Q2 sales against $66.5B–$69.5B and gross margin near 87%. At the midpoint, Q3 and Q4 must average $73.01B to meet the revised full-year estimate.",
+    "downside_test": "Watch for falling NAND prices and slowing bit shipments. Net investment is expected to reach about $24B in the first half and rise in the second half.",
+    "latest_quarter": {
+      "period": "Q1 FY27",
+      "end": "2026-12-03",
+      "currency": "$",
+      "revenue_m": 63613,
+      "sales_growth_yoy_percent": 366.3,
+      "operating_margin_percent": 82.9,
+      "accounting": "U.S. GAAP"
+    },
+    "guidance_check": {
+      "next_quarter_midpoint_m": 68000,
+      "currency": "$",
+      "change_vs_quarter_percent": 6.896,
+      "estimate_currency": "$",
+      "fiscal_year": 2027,
+      "analyst_annual_sales_m": 277640,
+      "reported_fiscal_ytd_m": 63613,
+      "quarters_after_guided_quarter": 2,
+      "required_quarterly_average_m": 73013.5,
+      "required_average_vs_guidance_percent": 7.373,
+      "interpretation": "At the $68B Q2 guidance midpoint, Q3 and Q4 need to average $73.01B to meet the revised FY27 estimate of $277.64B. That is 7.4% above Q2."
+    },
+    "cash_flow": {
+      "period": "Q1 FY27",
+      "currency": "$",
+      "operating_cash_m": 48248,
+      "capital_spending_m": 13210,
+      "cash_after_capex_m": 35038,
+      "net_income_m": 47211,
+      "operating_cash_to_profit_percent": 102.2,
+      "after_capex_to_profit_percent": 74.22,
+      "comparability_note": "Gross purchases before offsets. Company-adjusted free cash flow was $36.515B."
+    },
+    "valuation": {
+      "reference_close": 806.37,
+      "reference_date": "2026-12-18",
+      "trailing_pe": 7.27,
+      "forward_pe": 4.2,
+      "pe_at_20pct_estimate_cut": 5.25,
+      "session": "regular_close"
+    },
+    "sources": {
+      "Results": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "10-Q": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "10-K": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "DRAM outlook": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "Price history": "https://stockanalysis.com/stocks/mu/history/",
+      "Quote": "https://stockanalysis.com/stocks/mu/",
+      "Analyst estimates": "https://stockanalysis.com/stocks/mu/forecast/",
+      "Apple agreement": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "Sales consensus": "https://www.benzinga.com/markets/equities/26/12/64233275/chip-stocks-530-billion-micron-apple-deal-trump-hoover",
+      "Prior guidance": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "Earnings tables": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "NY packaging": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+      "Memory pricing": "https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/",
+      "Earnings slides": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf"
+    }
+  },
+  "ten_year": null,
+  "filings_url": "https://www.sec.gov/edgar/browse/?CIK=0000723125",
+  "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=MU",
+  "score_history": [
+    {
+      "as_of": "2026-12-15",
+      "factors": {
+        "forward_fundamental_surprise": 21,
+        "narrative_and_expectation_shift": 10,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 14,
+        "financial_quality_and_positioning_risk": 7,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 77
+      }
+    },
+    {
+      "as_of": "2026-12-17",
+      "factors": {
+        "forward_fundamental_surprise": 21,
+        "narrative_and_expectation_shift": 11,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 14,
+        "financial_quality_and_positioning_risk": 7,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 78
+      }
+    },
+    {
+      "as_of": "2026-12-20",
+      "factors": {
+        "forward_fundamental_surprise": 23,
+        "narrative_and_expectation_shift": 11,
+        "supply_chain_moat_and_diffusion": 17,
+        "valuation_and_reaction_gap": 14,
+        "financial_quality_and_positioning_risk": 7,
+        "evidence_integrity_and_uncertainty": 8,
+        "total": 80
+      }
+    }
+  ],
+  "events": [
+    {
+      "url": "https://investai-three.vercel.app/research/mu/fy2027-q1",
+      "json": "https://investai-three.vercel.app/data/v1/events/MU/FY27Q1/r1.json",
+      "type": "earnings",
+      "period": "FY2027-Q1",
+      "period_end": "2026-12-03",
+      "status": "reported",
+      "periodic_filing": "filed",
+      "source_ids": [
+        "release",
+        "quarterly_filing"
+      ],
+      "release": {
+        "form": "8-K",
+        "accession": "0000723125-26-000042",
+        "document_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
+        "filed_on": "2026-12-17",
+        "accepted_at": "2026-12-17T16:02:00-05:00",
+        "first_public_at": null,
+        "exhibit": "99.1"
+      },
+      "filing": {
+        "form": "10-Q",
+        "accession": "0000723125-26-000044",
+        "document_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm",
+        "filed_on": "2026-12-18",
+        "accepted_at": "2026-12-17T19:07:14-05:00",
+        "first_public_at": null
+      }
+    }
+  ],
+  "news": [
+    {
+      "publisher": "Reuters",
+      "date": "2026-12-18",
+      "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
+      "access": "Reuters via Investing.com, premarket coverage",
+      "signal": "Micron flagged tighter export controls, weaker Chinese consumer demand and stricter data center rules. Check NAND shipments separately from high-bandwidth memory orders.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "MU"
+      ]
+    },
+    {
+      "publisher": "Seeking Alpha",
+      "date": "2026-12-18",
+      "url": "https://seekingalpha.com/article/4979085-micron-hbm-is-sold-out-but-conventional-dram-holds-the-key-to-its-4-4x-pe",
+      "access": "Public contributor summary, opinion",
+      "signal": "Even with 2027 high-bandwidth memory committed, Micron’s earnings still depend on conventional DRAM prices. Stress-test the multiple against a pricing reversal.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "MU"
+      ]
+    },
+    {
+      "publisher": "TrendForce",
+      "date": "2026-12-18",
+      "url": "https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/",
+      "access": "Public report and Micron earnings slides",
+      "signal": "Micron says 2027 high-bandwidth memory pricing and volumes are fixed. Elevated NAND inventories at some Chinese customers put consumer storage demand at greater risk.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "MU"
+      ]
+    },
+    {
+      "publisher": "Benzinga",
+      "date": "2026-12-18",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64284088/why-micron-stock-is-falling-friday",
+      "access": "Indexed premarket report, 6:26 a.m. ET",
+      "signal": "Investors questioned how long Micron can sustain unusually high memory margins. Watch whether prices hold as NAND customers draw down inventory.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "MU"
+      ]
+    },
+    {
+      "publisher": "EE Times",
+      "date": "2026-12-17",
+      "url": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
+      "access": "Public report on the Apple agreement",
+      "signal": "Apple’s $8.5B commitment for US-made modem memory diversifies Micron’s demand. Production is expected to start in 2028.",
+      "checked_on": "2026-12-19",
+      "tickers": [
+        "MU"
+      ]
+    }
+  ],
+  "methodology_version": "event_adjusted_conviction_v2_2026_12_15",
+  "score_weights": {
+    "forward_fundamental_surprise": 24,
+    "narrative_and_expectation_shift": 16,
+    "supply_chain_moat_and_diffusion": 18,
+    "valuation_and_reaction_gap": 18,
+    "financial_quality_and_positioning_risk": 16,
+    "evidence_integrity_and_uncertainty": 8
+  }
+}

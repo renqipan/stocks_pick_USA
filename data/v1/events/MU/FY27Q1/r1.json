@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "record_id": "MU.FY2027-Q1.review.2026-12-20.v1",
+  "status": "published",
+  "review_date_utc": "2026-12-20",
+  "instrument": {
+    "ticker": "MU",
+    "issuer": "Micron Technology, Inc.",
+    "cik": "0000723125",
+    "currency": "USD"
+  },
+  "event": {
+    "type": "earnings",
+    "period": "FY2027-Q1",
+    "period_end": "2026-12-03",
+    "status": "reported",
+    "periodic_filing": "filed",
+    "source_ids": [
+      "release",
+      "quarterly_filing"
+    ]
+  },
+  "accounting_basis": "US GAAP for issuer financials and outlook",
+  "definitions": {
+    "time": "Acceptance timestamps are SEC metadata. First public availability was not independently timed. Do not infer a historical trading timestamp.",
+    "units": "USD_millions is USD in multiples of 1,000,000. EPS uses USD per diluted share. Percent differences are relative to the guidance midpoint, rounded to two decimals.",
+    "derived": "Formulas describe arithmetic only. The average required in Q3 and Q4 is conditional on Q2 meeting guidance and a frozen annual estimate."
+  },
+  "facts": [
+    {
+      "id": "q1_revenue_mid",
+      "kind": "issuer_guidance",
+      "period": "FY2027-Q1",
+      "unit": "USD_millions",
+      "value": 61500,
+      "source_id": "prior_outlook",
+      "locator": "Business Outlook / FQ1-27 / Revenue",
+      "low": 60000,
+      "high": 63000
+    },
+    {
+      "id": "q1_eps_mid",
+      "kind": "issuer_guidance",
+      "period": "FY2027-Q1",
+      "unit": "USD_per_diluted_share",
+      "value": 37.84,
+      "source_id": "prior_outlook",
+      "locator": "Business Outlook / FQ1-27 / GAAP diluted earnings per share",
+      "low": 36.84,
+      "high": 38.84
+    },
+    {
+      "id": "q1_revenue",
+      "kind": "reported",
+      "period": "FY2027-Q1",
+      "unit": "USD_millions",
+      "value": 63613,
+      "source_id": "quarterly_filing",
+      "locator": "Part I, Item 1 / Consolidated Statements of Operations and Comprehensive Income / Revenue",
+      "also_reported_in": "release"
+    },
+    {
+      "id": "q1_eps",
+      "kind": "reported",
+      "period": "FY2027-Q1",
+      "unit": "USD_per_diluted_share",
+      "value": 41.19,
+      "source_id": "quarterly_filing",
+      "locator": "Part I, Item 1 / Consolidated Statements of Operations and Comprehensive Income / Earnings per share / Diluted",
+      "also_reported_in": "release"
+    },
+    {
+      "id": "q2_revenue_mid",
+      "kind": "issuer_guidance",
+      "period": "FY2027-Q2",
+      "unit": "USD_millions",
+      "value": 68000,
+      "source_id": "release",
+      "locator": "Business Outlook / FQ2-27 / Revenue",
+      "low": 66500,
+      "high": 69500
+    },
+    {
+      "id": "fy_sales_estimate_before_release",
+      "kind": "historical_analyst_estimate",
+      "period": "FY2027",
+      "unit": "USD_millions",
+      "value": 275710,
+      "source_id": "site_snapshot",
+      "locator": "/strict_scoring/reviews/MU/guidance_check/analyst_annual_sales_m",
+      "use": "Fixed historical sensitivity only",
+      "accounting_basis": "Not specified by the snapshot"
+    },
+    {
+      "id": "contract_liabilities",
+      "kind": "reported",
+      "period": "FY2027-Q1",
+      "unit": "USD_millions",
+      "value": 26690,
+      "source_id": "quarterly_filing",
+      "locator": "Note 13 / Revenue and Customer Contract Liabilities",
+      "as_of": "2026-12-03",
+      "precision_usd_millions": 10
+    },
+    {
+      "id": "fy_sales_estimate_after_release",
+      "kind": "analyst_estimate",
+      "period": "FY2027",
+      "unit": "USD_millions",
+      "value": 277640,
+      "source_id": "forecast_update",
+      "locator": "Revenue forecast / FY 2027"
+    },
+    {
+      "id": "operating_income",
+      "kind": "reported",
+      "period": "FY2027-Q1",
+      "unit": "USD_millions",
+      "value": 52763,
+      "source_id": "quarterly_filing",
+      "locator": "Statements of operations"
+    },
+    {
+      "id": "net_income",
+      "kind": "reported",
+      "period": "FY2027-Q1",
+      "unit": "USD_millions",
+      "value": 47211,
+      "source_id": "quarterly_filing",
+      "locator": "Statements of operations"
+    },
+    {
+      "id": "operating_cash_flow",
+      "kind": "reported",
+      "period": "FY2027-Q1",
+      "unit": "USD_millions",
+      "value": 48248,
+      "source_id": "quarterly_filing",
+      "locator": "Statements of cash flows"
+    },
+    {
+      "id": "capex",
+      "kind": "reported",
+      "period": "FY2027-Q1",
+      "unit": "USD_millions",
+      "value": 13210,
+      "source_id": "quarterly_filing",
+      "locator": "Statements of cash flows / expenditures for property, plant and equipment"
+    },
+    {
+      "id": "q2_eps_mid",
+      "kind": "issuer_guidance",
+      "period": "FY2027-Q2",
+      "unit": "USD_per_diluted_share",
+      "value": 43.15,
+      "low": 42.15,
+      "high": 44.15,
+      "source_id": "release",
+      "locator": "Business Outlook / GAAP diluted earnings per share"
+    },
+    {
+      "id": "q1_non_gaap_eps",
+      "kind": "reported_non_gaap",
+      "period": "FY2027-Q1",
+      "unit": "USD_per_diluted_share",
+      "value": 39.93,
+      "source_id": "release",
+      "locator": "Quarterly financial results / non-GAAP diluted earnings per share"
+    },
+    {
+      "id": "q1_gross_profit",
+      "kind": "reported",
+      "period": "FY2027-Q1",
+      "unit": "USD_millions",
+      "value": 55165,
+      "source_id": "release",
+      "locator": "Quarterly financial results / GAAP gross margin"
+    }
+  ],
+  "calculations": [
+    {
+      "id": "q1_revenue_vs_guidance_mid",
+      "kind": "derived",
+      "formula": "100 * (actual / midpoint - 1)",
+      "inputs": {
+        "actual": "q1_revenue",
+        "midpoint": "q1_revenue_mid"
+      },
+      "value": 3.44,
+      "unit": "percent"
+    },
+    {
+      "id": "q1_gaap_eps_vs_guidance_mid",
+      "kind": "derived",
+      "formula": "100 * (actual / midpoint - 1)",
+      "inputs": {
+        "actual": "q1_eps",
+        "midpoint": "q1_eps_mid"
+      },
+      "value": 8.85,
+      "unit": "percent"
+    },
+    {
+      "id": "h2_quarterly_average_required",
+      "kind": "derived",
+      "formula": "(frozen_annual_estimate - q1_actual - q2_midpoint) / 2",
+      "inputs": {
+        "frozen_annual_estimate": "fy_sales_estimate_before_release",
+        "q1_actual": "q1_revenue",
+        "q2_midpoint": "q2_revenue_mid"
+      },
+      "value": 72048.5,
+      "unit": "USD_millions"
+    },
+    {
+      "id": "h2_average_revised",
+      "kind": "derived",
+      "formula": "(annual_estimate - q1_actual - q2_midpoint) / 2",
+      "inputs": {
+        "annual_estimate": "fy_sales_estimate_after_release",
+        "q1_actual": "q1_revenue",
+        "q2_midpoint": "q2_revenue_mid"
+      },
+      "value": 73013.5,
+      "unit": "USD_millions"
+    },
+    {
+      "id": "cash_after_capex",
+      "kind": "derived",
+      "formula": "cfo - gross_capex",
+      "inputs": {
+        "cfo": "operating_cash_flow",
+        "gross_capex": "capex"
+      },
+      "value": 35038,
+      "unit": "USD_millions"
+    }
+  ],
+  "sources": {
+    "prior_outlook": {
+      "form": "8-K",
+      "accession": "0000723125-26-000018",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/0000723125-26-000018-index.htm",
+      "filed_on": "2026-09-30",
+      "accepted_at": "2026-09-30T16:02:22-04:00",
+      "first_public_at": null,
+      "exhibit": "99.1"
+    },
+    "release": {
+      "form": "8-K",
+      "accession": "0000723125-26-000042",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
+      "filed_on": "2026-12-17",
+      "accepted_at": "2026-12-17T16:02:00-05:00",
+      "first_public_at": null,
+      "exhibit": "99.1"
+    },
+    "quarterly_filing": {
+      "form": "10-Q",
+      "accession": "0000723125-26-000044",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm",
+      "filed_on": "2026-12-18",
+      "accepted_at": "2026-12-17T19:07:14-05:00",
+      "first_public_at": null
+    },
+    "site_snapshot": {
+      "cutoff": "2026-12-17T18:46:00+08:00",
+      "archive_url": "https://github.com/renqipan/stocks_pick_USA/blob/158fa2a7c86a08cba59b2b5f64fc4ba1415c363d/market_feed.json",
+      "git_revision": "158fa2a7c86a08cba59b2b5f64fc4ba1415c363d",
+      "upstream_url": "https://stockanalysis.com/stocks/mu/forecast/",
+      "upstream_vintage": "Historical value recorded by SiliconScope. The upstream page can change."
+    },
+    "forecast_update": {
+      "document_url": "https://stockanalysis.com/stocks/mu/forecast/",
+      "observed_on": "2026-12-20",
+      "first_public_at": null,
+      "upstream_vintage": "Rounded FY2027 forecast displayed after the December 18 close."
+    }
+  },
+  "editorial_note": "Both estimate snapshots are preserved. The annual revenue still required depends on whether Q2 meets the midpoint. No trade is implied."
+}
