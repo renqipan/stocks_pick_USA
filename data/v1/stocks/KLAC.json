@@ -11,6 +11,7 @@
   "score": 84,
   "url": "https://investai-three.vercel.app/stocks/klac",
   "json": "https://investai-three.vercel.app/data/v1/stocks/KLAC.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/klac.md",
   "latest_period": "Q1 2027",
   "coverage": "scored",
   "missing": [],

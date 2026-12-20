@@ -78,6 +78,12 @@ window.researchCatalog = [
     "terms": "research data & api documentation machine-readable financials, issuer guidance, sales estimates and editorial scores for 29 u.s.-listed semiconductor and infrastructure companies. "
   },
   {
+    "title": "AI research desk",
+    "group": "Documentation",
+    "hash": "/agents",
+    "terms": "ai research desk documentation choose a company and copy a prompt to check its numbers against the sources. connect an ai agent to search the full research library. ai agents review prompt fact check mcp search fetch evidence markdown corrections"
+  },
+  {
     "title": "ACMR · ACM Research",
     "group": "Company",
     "hash": "/stocks/acmr",

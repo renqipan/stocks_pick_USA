@@ -7,6 +7,8 @@ from html import escape as esc, unescape
 from pathlib import Path
 from statistics import median
 
+import agents
+import briefs
 import history
 
 
@@ -92,6 +94,7 @@ assert set(ISSUERS) == set(SECTOR) == set(FIN)
 LONG_DATE = date.fromisoformat(DATE).strftime('%B %d, %Y')
 SHORT_CLOSE = date.fromisoformat(CLOSE).strftime('%B %d')
 pages = {}
+documents = []
 stocks = {}
 catalog = []
 changes = []
@@ -103,6 +106,18 @@ def snapshot(doc):
     version = doc.get('revision', {}).get('number', 1)
     suffix = f'-r{version}' if version > 1 else ''
     return 'snapshots/' + doc['as_of'] + suffix + '.json'
+
+
+CONTEXT = dict(site=BASE, as_of=DATE, research_cutoff=CUT, quote_date=CLOSE,
+               revision=REVISION.get('number', 1), latest_snapshot=BASE+'/'+V+snapshot(B))
+
+
+def document_id(path):
+    return path.strip('/') or 'overview'
+
+
+def markdown(path):
+    return '/'+V+'briefs/'+document_id(path)+'.md'
 
 
 def name(t):
@@ -166,6 +181,7 @@ def record(t):
     tags = [layer for layer, tickers in LAYERS.items() if t in tickers]
     assert tags, 'Missing supply-chain classification for ' + t
     meta = dict(ticker=t, **ISSUERS[t], sector=slug, exposure=tags, score=score, url=url, json=j,
+                markdown=BASE+markdown('/stocks/'+t.lower()),
                 latest_period=f['quarters'][0]['period'], coverage='scored' if r else ('ten_year' if ten else 'comparison'))
     price = PRICES[t]
     assert price['close'][-1] == q['last'] and price['dates'][-1] == q['date'] == CLOSE
@@ -237,10 +253,11 @@ def publish_data():
          rankings=[dict(ticker=t, score=r['score'], change=r['change'], factors=D['focused_score_audit'][t],
                         fresh_entry=r['fresh_entry'], url=stocks[t]['url']) for t,r in REV.items()]))
     paths = dict(rankings='rankings.json', history='history.json', changes='changes.json', schema='stock.schema.json',
-                 micron_event='events/MU/FY27Q1/r1.json')
+                 micron_event='events/MU/FY27Q1/r1.json', search='search.json', reviews='reviews.json')
     save(V+'manifest.json',dict(schema_version='1.0', as_of=DATE, research_cutoff=CUT, quote_date=CLOSE,
          revision=REVISION.get('number', 1), published_at=RELEASE, latest_snapshot=BASE+'/'+V+snapshot(B),
-         formats=['text/html','application/json','application/rss+xml'], stocks=entries, dictionary=BASE+'/data',
+         formats=['text/html','text/markdown','application/json','application/rss+xml'], stocks=entries,
+         dictionary=BASE+'/data', agent_guide=BASE+'/agents',
          mcp=BASE+'/api/mcp', feed=BASE+'/feed.xml', endpoints={k:BASE+'/'+V+v for k,v in paths.items()},
          snapshots=[BASE+'/'+V+'snapshots/'+p.name for p in sorted((ROOT/V/'snapshots').glob('*.json'), key=lambda p:(p.name[:10],len(p.name),p.name))],
          limitations='US listings and ADRs. Peer coverage is selective. Estimate observations are intermittent. No real-time prices.'))
@@ -249,10 +266,21 @@ def publish_data():
 def page(path, title, desc, body, label='Research', schema=None, terms='', dataset=None):
     pages[path] = title
     url = BASE + path
+    brief = markdown(path)
+    company = stocks[path.split('/')[-1].upper()] if label == 'Company' else None
+    content = briefs.render(path, title, desc, body, company, CONTEXT)
+    write(brief[1:], content)
+    # Include distinctive terms from the evidence, without indexing the URL paths or footer.
+    body_text = re.sub(r'https?://[^\s)]+', '', content.partition('## Review notes')[0])
+    vocabulary = sorted(set(re.findall(r'\b[a-z][a-z0-9-]{2,}\b', body_text.lower())))
+    documents.append(dict(id=document_id(path), title=title, url=url, summary=desc,
+                          keywords=(label+' '+terms).strip(), vocabulary=' '.join(vocabulary),
+                          markdown=BASE+brief))
     browser_title = title + (' Stock Research' if label == 'Company' else '')
     h = re.sub(r'<title>.*?</title>', f'<title>{esc(browser_title)} · SiliconScope</title>', header)
     h = re.sub(r'<meta name="description".*?>', f'<meta name="description" content="{esc(desc)}">', h)
     extra = f'''  <link rel="canonical" href="{url}">
+  <link rel="alternate" type="text/markdown" title="Markdown brief" href="{brief}">
   <link rel="alternate" type="application/rss+xml" title="SiliconScope research" href="/feed.xml">
   <link rel="alternate" type="application/json" title="Research data" href="/{dataset or (V+'manifest.json')}">
   <meta property="og:title" content="{esc(browser_title)} · SiliconScope">
@@ -267,7 +295,7 @@ def page(path, title, desc, body, label='Research', schema=None, terms='', datas
         # Public Search Console verification for the production URL-prefix property.
         verification = '<meta name="google-site-verification" content="mEpdAtM1Af6DNoCR33KKxrjpJ63O0W55m-b4jpxAmAo" />'
         h = h.replace('</head>', '  '+verification+'\n</head>')
-    foot = footer
+    foot = footer.replace('@@MARKDOWN@@', brief)
     active = '/' + path.split('/')[1]
     h = h.replace(f'<a href="{active}"', f'<a aria-current="page" href="{active}"')
     if path != '/':
@@ -288,8 +316,9 @@ def metrics(items):
     return '<div class="metrics panel">'+''.join(f'<div><span>{k}</span><strong>{v}</strong><small>{desc}</small></div>' for k,v,desc in items)+'</div>'
 
 
-def titlebar(title, action=''):
-    return f'<div class="lib-row subheading"><h2>{title}</h2>{action}</div>'
+def titlebar(title, action='', anchor=''):
+    attr = f' id="{anchor}"' if anchor else ''
+    return f'<div class="lib-row subheading"{attr}><h2>{title}</h2>{action}</div>'
 
 
 def notes(items):
@@ -323,7 +352,7 @@ def trends(t):
         value = a['revenue_m']
         bar = f'<span class="period-bar"><i style="width:{value/peak*100:.2f}%"></i><b>{number(value)}</b></span>'
         rows.append([a['period'], bar, pct(a['growth_pct']), number(a['operating_income_m']), pct(a['operating_margin_pct']), number(a['net_income_m']), number(a['eps'])])
-    html = titlebar('Quarterly results',link(f['quarterly_source'],'Reported financials ↗'))
+    html = titlebar('Quarterly results',link(f['quarterly_source'],'Reported financials ↗'),'financials')
     html += f'<p>Fiscal quarters · {f["currency"]} millions except EPS and percentages. Growth compares the same quarter a year earlier.</p>'
     html += table(['Quarter','Revenue','Growth','Operating profit','Op. margin','Net income','EPS'], rows, 'Reported quarterly results')
     for a in (q for q in f['quarters'] if q.get('eps_source')):
@@ -331,7 +360,7 @@ def trends(t):
     if t=='TSM':
         html += '<p>TSMC reports in TWD per ordinary share. The U.S. quote is per ADR. The U.S. dollar growth rate in the review differs because of currency translation.</p>'
     op, spend, after, ni = (c[key] for key in ('operations_m','capex_m','cash_after_capex_m','net_income_m'))
-    html += titlebar('Cash conversion',link(c['source'],'Cash flow statement ↗'))
+    html += titlebar('Cash conversion',link(c['source'],'Cash flow statement ↗'),'cash-flow')
     html += f'<p>{c["period"]} ending {c["ending"]} · {c["currency"]}. Subtract gross capital expenditures from operating cash flow before acquisitions. Conversion divides that result by net income.</p>'
     html += metrics([('Operating cash', money(op,unit), 'Reported inflow' if op>=0 else 'Reported outflow'),
                      ('Capital spending',money(spend,unit),'Gross purchases'),('Cash after capex',money(after,unit),'Calculated'),
@@ -342,7 +371,7 @@ def trends(t):
 def valuation(t):
     f,v,a = FIN[t], Q[t], stocks[t]['annual_estimate']
     pe = f['historical_pe']
-    html = titlebar('Valuation & estimates',link(f['ratio_source'],'Historical ratios ↗'))
+    html = titlebar('Valuation & estimates',link(f['ratio_source'],'Historical ratios ↗'),'valuation')
     if pe:
         values = list(pe.values())
         html += f'<p>Trailing P/E is {multiple(v["trailing_pe"])}. Positive fiscal year-end observations range from {multiple(min(values))} to {multiple(max(values))}, with a median of {multiple(median(values))}. Forward P/E uses estimated earnings.</p>'
@@ -372,7 +401,7 @@ def valuation(t):
 def assessment(t):
     r = REV[t]
     g = r['guidance_check']
-    html = titlebar('Conviction review',link('/stock-screen#review-'+t,'Full scorecard →'))
+    html = titlebar('Conviction review',link('/stock-screen#review-'+t,'Full scorecard →'),'conviction')
     html += f'<div class="panel assessment"><h3>{esc(r["headline"])}</h3><p>{esc(r["score_rationale"])}</p>'
     html += '<h3>Management guidance</h3>'
     html += f'<p>Next-quarter revenue midpoint <b>{money(g["next_quarter_midpoint_m"],g["currency"])}</b>. {esc(g["interpretation"])}</p>'
@@ -401,7 +430,8 @@ def profile(t):
     title = t+' · '+name(t)
     desc = f'{name(t)} ({t}) quarterly results, cash flow, valuation and SEC filings. U.S. closing prices through {CLOSE}.'
     html = intro(sectorlink(slug), f'{t} <span>{esc(name(t))}</span>',
-                 f'{link("/stocks","All companies")} &nbsp;/&nbsp; {esc(GROUPS[slug][0])} &nbsp;·&nbsp; CIK {s["cik"]} &nbsp;·&nbsp; {link(s["json"].replace(BASE,""),"JSON")}',savebutton(t))
+                 f'{link("/stocks","All companies")} &nbsp;/&nbsp; {esc(GROUPS[slug][0])} &nbsp;·&nbsp; CIK {s["cik"]} &nbsp;·&nbsp; {link(s["json"].replace(BASE,""),"JSON")} · '
+                 f'{link(s["markdown"].replace(BASE,""),"Markdown")} · {link("/agents?ticker="+t,"Review with AI")}',savebutton(t))
     html += metrics([('U.S. close',f'${v["last"]:,.2f}',f'{change(v["change_percent"])} · {SHORT_CLOSE[:3]} {CLOSE[-2:]}'),
                      (y['period']+' sales',money(y['revenue_m'],currency(t)),pct(y['growth_pct'])+' YoY'),
                      ('Forward P/E',multiple(v['forward_pe']),'Analyst estimates'),
@@ -416,13 +446,13 @@ def profile(t):
     html += trends(t) + valuation(t)
     if t in TEN:
         a = TEN[t]
-        html += titlebar('Ten-year research',link('/long-term-research#comparison','Compare all ten →'))
+        html += titlebar('Ten-year research',link('/long-term-research#comparison','Compare all ten →'),'scenario')
         html += f'<p>{esc(a["technology_thesis"])} A tenfold price increase at 25× earnings, a 20% net margin and 2% annual dilution requires ${a["required_revenue_b"]:.2f}B of annual sales by 2036. {esc(a["failure"])}</p>'
         html += sourcebar(a.get('filing_links',{}))
     if s['news']:
         html += titlebar('Industry evidence')
         html += ''.join('<p class="newsline">'+link(n['url'],n['publisher']+' · '+n['date'])+' &nbsp; '+esc(n['signal'])+'</p>' for n in s['news'])
-    html += titlebar('SEC filing watch',link(s['filings_url'],'EDGAR ↗'))
+    html += titlebar('SEC filing watch',link(s['filings_url'],'EDGAR ↗'),'filings')
     html += f'''<div class="panel filing-watch" data-filings="{t}" data-cutoff="{CUT}">
     <p>Check the SEC for new or amended filings since this review. A new filing requires a separate review before it changes a score.</p>
     <button class="outline" hidden>Check latest filings</button><div aria-live="polite"></div></div>'''
@@ -573,7 +603,10 @@ def resources():
     title = 'Research data & API'
     desc = 'Machine-readable financials, issuer guidance, sales estimates and editorial scores for 29 U.S.-listed semiconductor and infrastructure companies.'
     html = intro('Agent access',title,desc)
-    routes = [('manifest.json','Coverage, CIKs, dates, missing fields and links'),('stock.schema.json','JSON Schema for a company record'),
+    routes = [('manifest.json','Coverage, CIKs, dates, missing fields and links'),
+              ('search.json','Research index with canonical URLs and Markdown briefs'),
+              ('reviews.json','Claims, evidence and review questions for every company'),
+              ('stock.schema.json','JSON Schema for a company record'),
               ('stocks/MU.json','Micron financials and review'),('events/MU/FY27Q1/r1.json','Fixed Micron earnings record, SEC accessions and formulas'),
               ('changes.json','Score, factor and estimate changes, including unchanged totals'),('rankings.json','Current score breakdowns'),
               ('history.json','Historical watchlists and comparisons'),(snapshot(OLD),'Previous research snapshot'),
@@ -584,7 +617,7 @@ def resources():
     html += table(['Resource','Contents'],[[link('/'+V+p,'/'+V+p),d] for p,d in routes],'Machine-readable resources')
     html += '<p>Use uppercase tickers in JSON paths and lowercase in company page URLs. Start with the manifest, then request a single stock. The complete '+link('/market_feed.json','market report')+' remains available.</p>'
     html += titlebar('Read-only tools')
-    html += f'''<p>Connect an MCP client to <code>{BASE}/api/mcp</code> over Streamable HTTP. No key is required. Use <code>get_coverage</code>, <code>get_stock</code>, <code>get_changes</code> and <code>get_history</code>. {link("https://github.com/renqipan/stocks_pick_USA/blob/main/tools/MCP.md","Example requests ↗")}</p>
+    html += f'''<p>Connect an MCP client to <code>{BASE}/api/mcp</code> over Streamable HTTP. No key is required. Use <code>search</code> and <code>fetch</code> for documents, or <code>get_coverage</code>, <code>get_stock</code>, <code>get_changes</code> and <code>get_history</code> for structured data. {link("/agents","AI research desk")} · {link("https://github.com/renqipan/stocks_pick_USA/blob/main/tools/MCP.md","Example requests ↗")}</p>
     <pre>GET /data/v1/stocks/MU.json
 GET /api/filings?ticker=MU
 get_stock({{"ticker":"MU"}})</pre>
@@ -632,7 +665,7 @@ def overview():
         <span class="index-title">{esc(i['index'])}</span><span class="index-number">{i['end_close']:,.2f}</span>
         {change(i['daily_change_percent'])}<span class="spark" aria-hidden="true"></span></a>'''
     html += f'''</section>
-    <div class="quick"><span>{SHORT_CLOSE} close · Reviewed {CUT[11:16]} Shanghai</span><div>{link('/sectors','7 sectors')}{link('/rankings','12 scores')}{link('/history','Research history')}{link('/data','Data & API')}</div></div>
+    <div class="quick"><span>{SHORT_CLOSE} close · Reviewed {CUT[11:16]} Shanghai</span><div>{link('/sectors','7 sectors')}{link('/rankings','12 scores')}{link('/history','Research history')}{link('/data','Data & API')}{link('/agents','AI research desk')}</div></div>
     <div class="overview-grid"><section id="updates"><div class="block-head"><h2>Latest updates</h2>
     <a class="see-more" href="/news">All news {icon('ArrowRight')}</a></div><div class="panel stories">'''
     events = B['review_events']['events']
@@ -723,14 +756,35 @@ def publish_reports(sections):
 
 
 def discovery():
+    save(V+'search.json', dict(schema_version='1.0', **CONTEXT, documents=documents))
     write('catalog.js','window.researchCatalog = '+json.dumps(catalog,ensure_ascii=False,indent=2)+';\n' +
           'window.legacyReports = '+json.dumps(legacy_routes,indent=2)+';')
     write('robots.txt','User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml')
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
           ''.join(f'<url><loc>{BASE+path}</loc><lastmod>{DATE}</lastmod></url>\n' for path in pages)+'</urlset>')
-    write('llms.txt','# SiliconScope\n\n> U.S.-listed semiconductor research. Cite the issuer, fiscal period, source URL and observation type. Check the quote date and review cutoff. Scores are editorial judgments.\n\n## Data\n\n'+
-          ''.join(f'- [{label}]({BASE}{path})\n' for path,label in [('/data/v1/manifest.json','Manifest'),('/data/v1/changes.json','Changes'),('/feed.xml','RSS')])+
-          '\n## Research\n\n'+''.join(f'- [{title}]({BASE}{path})\n' for path,title in pages.items()))
+    guide = f"""# SiliconScope
+
+> Research on {len(stocks)} U.S.-listed semiconductor and infrastructure companies. Research cutoff {CUT}. U.S. closing prices through {CLOSE}. Scores are editorial judgments.
+
+## Start here
+
+- [AI research desk]({BASE}/agents) — Check one claim against dated evidence and report corrections.
+- [Claims to review]({BASE}/data/v1/reviews.json) — Company questions, citation targets and source links.
+- [Document index]({BASE}/data/v1/search.json) — Canonical pages, brief URLs and MCP document IDs.
+- [Manifest]({BASE}/data/v1/manifest.json) — Company records, coverage gaps and publication dates.
+- [Methodology]({BASE}/methodology) — Scoring rules and limitations.
+- [Changes]({BASE}/data/v1/changes.json) — Filter the multi-review log by observed_at with its UTC offset.
+- [RSS]({BASE}/feed.xml) — Research updates.
+- [Read-only MCP]({BASE}/api/mcp) — Streamable HTTP POST. Use search and fetch for documents or get_stock for a ticker.
+
+For citations, link to the canonical page and the underlying source. Include the period, units and observation type. Separate reported figures, estimates, scenarios and opinions.
+"""
+    for group, company in [('Research briefs', False), ('Company briefs', True)]:
+        guide += f'\n## {group}\n\n'
+        for path, title in pages.items():
+            if path.startswith('/stocks/') == company:
+                guide += f'- [{title}]({BASE}{markdown(path)}) — [HTML]({BASE}{path})\n'
+    write('llms.txt', guide)
     stamp = format_datetime(datetime.fromisoformat(CUT))
     items = [(ARTICLE,'Micron FY27 Q1 earnings','Compare the guidance, reported results and revised annual estimates.'),
              ('/rankings','Conviction review · '+DATE,B['rankings']['actionable_status']),
@@ -749,6 +803,13 @@ def main():
     sectors()
     rankings()
     resources()
+    tasks = agents.prepare(stocks, CONTEXT)
+    save(V+'reviews.json', tasks)
+    desc = 'Choose a company and copy a prompt to check its numbers against the sources. Connect an AI agent to search the full research library.'
+    page('/agents', 'AI research desk', desc,
+         intro('Agent tools', 'AI research desk', desc)+agents.desk(tasks, icon),
+         'Documentation', terms='AI agents review prompt fact check MCP search fetch evidence Markdown corrections',
+         dataset=V+'reviews.json')
     for t in stocks:
         profile(t)
     desc = 'Compare archived watchlist observations with SOXX and SPY. Historical entries are research references and do not establish trades.'

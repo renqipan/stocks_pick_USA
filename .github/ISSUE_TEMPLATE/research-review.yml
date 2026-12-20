@@ -1,0 +1,34 @@
+name: Research review
+description: Share a reproducible correction or a finding about SiliconScope research.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Verify sources before submitting and omit private information.
+  - type: input
+    id: page
+    attributes:
+      label: SiliconScope page URL
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim under review
+      description: Include the issuer, review date, fiscal period, units and published figure.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and calculation
+      description: Link to the source, identify the relevant table or filing section and show your work.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Finding and proposed change
+      description: Explain what the evidence supports, what remains uncertain and whether the source postdates the review.
+    validations:
+      required: true

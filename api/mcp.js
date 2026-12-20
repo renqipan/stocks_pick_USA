@@ -7,32 +7,56 @@ const { join } = require('node:path');
 const CURRENT = '2026-07-28';
 const LEGACY = ['2025-11-25', '2025-06-18', '2025-03-26'];
 const supportedVersions = [CURRENT, ...LEGACY];
-const serverInfo = { name: 'siliconscope', version: '1.0.0' };
+const serverInfo = { name: 'siliconscope', version: '1.1.0' };
 const capabilities = { tools: {} };
-const instructions = 'Dated semiconductor research. Cite the linked sources and distinguish quote dates, review dates, estimates and reported figures.';
+const instructions = 'Search dated semiconductor research by company or topic, then fetch a result by ID. Cite the canonical page and linked sources. Distinguish quote dates, review dates, estimates and reported figures.';
 const PREFIX = 'io.modelcontextprotocol/';
 const MAX_BYTES = 16384;
 const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 
-function tool(name, description, properties = {}, required = []) {
+function tool(name, description, properties = {}, required = [], outputSchema) {
   return {
     name, description,
     inputSchema: { type: 'object', properties, required, additionalProperties: false },
+    outputSchema,
     annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
   };
 }
+
+const reference = {
+  id: { type: 'string' }, title: { type: 'string' }, url: { type: 'string', format: 'uri' },
+};
+const objectSchema = properties => ({
+  type: 'object', properties, required: Object.keys(properties), additionalProperties: false,
+});
+const maxQueryLength = 512;
+const maxResults = 8;
 
 const tools = [
   tool('get_coverage', 'List covered tickers, review dates and published research links.'),
   tool('get_stock', 'Read one company’s published research and sources. See get_coverage for available symbols.', {
     ticker: { type: 'string', pattern: '^[A-Za-z]{1,5}$', description: 'U.S. ticker, e.g. NVDA' },
   }, ['ticker']),
-  tool('get_changes', 'Read changes since the previous research snapshot.'),
+  tool('get_changes', 'Read revisions and changes across multiple reviews. Filter the returned records by observed_at for a specific time interval.'),
   tool('get_history', 'Page through dated reviews or watchlist observations with benchmark results, newest entries first.', {
     series: { type: 'string', enum: ['reviews', 'observations'], default: 'reviews' },
     offset: { type: 'integer', minimum: 0, default: 0 },
     limit: { type: 'integer', minimum: 1, maximum: 10, default: 5 },
   }),
+  tool('search', 'Find semiconductor research by ticker, issuer, sector or topic. Use fetch with a result ID to read the published brief.', {
+    query: { type: 'string', minLength: 1, maxLength: maxQueryLength, description: 'A question or keywords, e.g. Micron earnings' },
+  }, ['query'], objectSchema({
+    results: { type: 'array', items: objectSchema(reference), maxItems: maxResults },
+  })),
+  tool('fetch', 'Read a complete research brief by search result ID, including its citation URL and review dates.', {
+    id: { type: 'string', description: 'Copy the exact id returned by search.' },
+  }, ['id'], objectSchema({
+    ...reference, text: { type: 'string' },
+    metadata: objectSchema({
+      as_of: { type: 'string' }, quote_date: { type: 'string' },
+      research_cutoff: { type: 'string' }, markdown: { type: 'string', format: 'uri' },
+    }),
+  })),
 ];
 
 async function readPublished(file) {
@@ -43,12 +67,63 @@ function toolError(text) {
   return { isError: true, content: [{ type: 'text', text }] };
 }
 
+const stopWords = new Set('an and are at by can did do does for from has have how in is it of on or show the to vs was what when which who with'.split(' '));
+
+function terms(text) {
+  // Match both 10-Q and 10Q without collapsing distinct form types.
+  const normalized = text.toLowerCase().replaceAll('×', 'x').replace(/\b(10|20|6|8)-([kqf])\b/g, '$1$2');
+  const words = normalized.match(/[a-z0-9]+/g) || [];
+  return new Set(words.filter(word => word.length > 1 && !stopWords.has(word)));
+}
+
+function search(documents, query) {
+  const wanted = terms(query);
+  const candidates = documents.map(({ id, title, url, summary, keywords, vocabulary = '' }) => ({
+    citation: { id, title, url }, titleWords: terms(title),
+    words: terms([id, title, summary, keywords].join(' ')), body: terms(vocabulary), score: 0,
+  }));
+  // Distinctive terms (such as issuer names) count more than common filing vocabulary.
+  for (const term of wanted) {
+    const matches = candidates.filter(doc => doc.words.has(term) || doc.body.has(term));
+    if (!matches.length) continue;
+    const weight = Math.log(1 + documents.length / matches.length);
+    for (const doc of matches) {
+      doc.score += weight * (doc.titleWords.has(term) ? 3 : doc.words.has(term) ? 1 : 0.4);
+      if (doc.citation.id === 'stocks/' + term) doc.score += 12;
+    }
+  }
+  return candidates.filter(doc => doc.score > 0)
+    .sort((a, b) => b.score - a.score || a.citation.title.length - b.citation.title.length ||
+      a.citation.id.localeCompare(b.citation.id))
+    .slice(0, maxResults).map(doc => doc.citation);
+}
+
 async function runTool(definition, args) {
   if (Object.keys(args).some(key => !Object.hasOwn(definition.inputSchema.properties, key))) {
     return toolError('Unexpected argument. Check tools/list for the input schema.');
   }
   let data;
   switch (definition.name) {
+    case 'search': {
+      if (typeof args.query !== 'string' || !args.query.trim() || [...args.query].length > maxQueryLength) {
+        return toolError('Supply a search query of 1–512 characters.');
+      }
+      const { documents } = await readPublished('search.json');
+      data = { results: search(documents, args.query) };
+      break;
+    }
+    case 'fetch': {
+      const { documents, as_of, research_cutoff, quote_date } = await readPublished('search.json');
+      const doc = documents.find(item => item.id === args.id);
+      if (!doc || !/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(doc.id)) {
+        return toolError('Unknown document. Use an exact ID returned by search.');
+      }
+      // The allowlisted identifier selects a bundled file. Never dereference a URL.
+      const { id, title, url, markdown } = doc;
+      const text = await readFile(join(process.cwd(), 'data', 'v1', 'briefs', id + '.md'), 'utf8');
+      data = { id, title, url, text, metadata: { as_of, research_cutoff, quote_date, markdown } };
+      break;
+    }
     case 'get_coverage':
       data = await readPublished('manifest.json');
       break;

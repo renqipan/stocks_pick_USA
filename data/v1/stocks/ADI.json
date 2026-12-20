@@ -10,6 +10,7 @@
   "score": 79,
   "url": "https://investai-three.vercel.app/stocks/adi",
   "json": "https://investai-three.vercel.app/data/v1/stocks/ADI.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/adi.md",
   "latest_period": "Q4 2026",
   "coverage": "scored",
   "missing": [],

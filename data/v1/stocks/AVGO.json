@@ -12,6 +12,7 @@
   "score": 81,
   "url": "https://investai-three.vercel.app/stocks/avgo",
   "json": "https://investai-three.vercel.app/data/v1/stocks/AVGO.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/avgo.md",
   "latest_period": "Q4 2026",
   "coverage": "scored",
   "missing": [],

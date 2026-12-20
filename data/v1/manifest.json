@@ -8,6 +8,7 @@
   "latest_snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
   "formats": [
     "text/html",
+    "text/markdown",
     "application/json",
     "application/rss+xml"
   ],
@@ -23,6 +24,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/acmr",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ACMR.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/acmr.md",
       "latest_period": "Q3 2026",
       "coverage": "ten_year",
       "missing": [
@@ -41,6 +43,7 @@
       "score": 79,
       "url": "https://investai-three.vercel.app/stocks/adi",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ADI.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/adi.md",
       "latest_period": "Q4 2026",
       "coverage": "scored",
       "missing": []
@@ -56,6 +59,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/aehr",
       "json": "https://investai-three.vercel.app/data/v1/stocks/AEHR.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/aehr.md",
       "latest_period": "Q1 2027",
       "coverage": "ten_year",
       "missing": [
@@ -74,6 +78,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/alab",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ALAB.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/alab.md",
       "latest_period": "Q3 2026",
       "coverage": "ten_year",
       "missing": [
@@ -92,6 +97,7 @@
       "score": 86,
       "url": "https://investai-three.vercel.app/stocks/amat",
       "json": "https://investai-three.vercel.app/data/v1/stocks/AMAT.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/amat.md",
       "latest_period": "Q4 2026",
       "coverage": "scored",
       "missing": []
@@ -107,6 +113,7 @@
       "score": 73,
       "url": "https://investai-three.vercel.app/stocks/amd",
       "json": "https://investai-three.vercel.app/data/v1/stocks/AMD.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/amd.md",
       "latest_period": "Q3 2026",
       "coverage": "scored",
       "missing": []
@@ -122,6 +129,7 @@
       "score": 82,
       "url": "https://investai-three.vercel.app/stocks/asml",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ASML.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/asml.md",
       "latest_period": "Q3 2026",
       "coverage": "scored",
       "missing": []
@@ -139,6 +147,7 @@
       "score": 81,
       "url": "https://investai-three.vercel.app/stocks/avgo",
       "json": "https://investai-three.vercel.app/data/v1/stocks/AVGO.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/avgo.md",
       "latest_period": "Q4 2026",
       "coverage": "scored",
       "missing": []
@@ -154,6 +163,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/camt",
       "json": "https://investai-three.vercel.app/data/v1/stocks/CAMT.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/camt.md",
       "latest_period": "Q3 2026",
       "coverage": "ten_year",
       "missing": [
@@ -172,6 +182,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/cohr",
       "json": "https://investai-three.vercel.app/data/v1/stocks/COHR.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/cohr.md",
       "latest_period": "Q1 2027",
       "coverage": "comparison",
       "missing": [
@@ -190,6 +201,7 @@
       "score": 74,
       "url": "https://investai-three.vercel.app/stocks/crdo",
       "json": "https://investai-three.vercel.app/data/v1/stocks/CRDO.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/crdo.md",
       "latest_period": "Q2 2027",
       "coverage": "scored",
       "missing": []
@@ -205,6 +217,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/form",
       "json": "https://investai-three.vercel.app/data/v1/stocks/FORM.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/form.md",
       "latest_period": "Q3 2026",
       "coverage": "ten_year",
       "missing": [
@@ -223,6 +236,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/gfs",
       "json": "https://investai-three.vercel.app/data/v1/stocks/GFS.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/gfs.md",
       "latest_period": "Q3 2026",
       "coverage": "comparison",
       "missing": [
@@ -241,6 +255,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/intc",
       "json": "https://investai-three.vercel.app/data/v1/stocks/INTC.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/intc.md",
       "latest_period": "Q3 2026",
       "coverage": "comparison",
       "missing": [
@@ -260,6 +275,7 @@
       "score": 84,
       "url": "https://investai-three.vercel.app/stocks/klac",
       "json": "https://investai-three.vercel.app/data/v1/stocks/KLAC.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/klac.md",
       "latest_period": "Q1 2027",
       "coverage": "scored",
       "missing": []
@@ -275,6 +291,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/lite",
       "json": "https://investai-three.vercel.app/data/v1/stocks/LITE.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/lite.md",
       "latest_period": "Q1 2027",
       "coverage": "comparison",
       "missing": [
@@ -293,6 +310,7 @@
       "score": 84,
       "url": "https://investai-three.vercel.app/stocks/lrcx",
       "json": "https://investai-three.vercel.app/data/v1/stocks/LRCX.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/lrcx.md",
       "latest_period": "Q1 2027",
       "coverage": "scored",
       "missing": []
@@ -309,6 +327,7 @@
       "score": 73,
       "url": "https://investai-three.vercel.app/stocks/mrvl",
       "json": "https://investai-three.vercel.app/data/v1/stocks/MRVL.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/mrvl.md",
       "latest_period": "Q3 2027",
       "coverage": "scored",
       "missing": []
@@ -324,6 +343,7 @@
       "score": 80,
       "url": "https://investai-three.vercel.app/stocks/mu",
       "json": "https://investai-three.vercel.app/data/v1/stocks/MU.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/mu.md",
       "latest_period": "Q1 2027",
       "coverage": "scored",
       "missing": []
@@ -339,6 +359,7 @@
       "score": 70,
       "url": "https://investai-three.vercel.app/stocks/nvda",
       "json": "https://investai-three.vercel.app/data/v1/stocks/NVDA.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/nvda.md",
       "latest_period": "Q3 2027",
       "coverage": "scored",
       "missing": []
@@ -354,6 +375,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/nxpi",
       "json": "https://investai-three.vercel.app/data/v1/stocks/NXPI.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/nxpi.md",
       "latest_period": "Q3 2026",
       "coverage": "comparison",
       "missing": [
@@ -372,6 +394,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/onto",
       "json": "https://investai-three.vercel.app/data/v1/stocks/ONTO.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/onto.md",
       "latest_period": "Q3 2026",
       "coverage": "ten_year",
       "missing": [
@@ -390,6 +413,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/pdfs",
       "json": "https://investai-three.vercel.app/data/v1/stocks/PDFS.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/pdfs.md",
       "latest_period": "Q3 2026",
       "coverage": "ten_year",
       "missing": [
@@ -408,6 +432,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/poet",
       "json": "https://investai-three.vercel.app/data/v1/stocks/POET.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/poet.md",
       "latest_period": "Q3 2026",
       "coverage": "ten_year",
       "missing": [
@@ -428,6 +453,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/qcom",
       "json": "https://investai-three.vercel.app/data/v1/stocks/QCOM.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/qcom.md",
       "latest_period": "Q4 2026",
       "coverage": "comparison",
       "missing": [
@@ -446,6 +472,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/sndk",
       "json": "https://investai-three.vercel.app/data/v1/stocks/SNDK.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/sndk.md",
       "latest_period": "Q1 2027",
       "coverage": "comparison",
       "missing": [
@@ -464,6 +491,7 @@
       "score": 87,
       "url": "https://investai-three.vercel.app/stocks/tsm",
       "json": "https://investai-three.vercel.app/data/v1/stocks/TSM.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/tsm.md",
       "latest_period": "Q3 2026",
       "coverage": "scored",
       "missing": []
@@ -479,6 +507,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/txn",
       "json": "https://investai-three.vercel.app/data/v1/stocks/TXN.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/txn.md",
       "latest_period": "Q3 2026",
       "coverage": "comparison",
       "missing": [
@@ -497,6 +526,7 @@
       "score": null,
       "url": "https://investai-three.vercel.app/stocks/vicr",
       "json": "https://investai-three.vercel.app/data/v1/stocks/VICR.json",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/vicr.md",
       "latest_period": "Q3 2026",
       "coverage": "ten_year",
       "missing": [
@@ -506,6 +536,7 @@
     }
   ],
   "dictionary": "https://investai-three.vercel.app/data",
+  "agent_guide": "https://investai-three.vercel.app/agents",
   "mcp": "https://investai-three.vercel.app/api/mcp",
   "feed": "https://investai-three.vercel.app/feed.xml",
   "endpoints": {
@@ -513,7 +544,9 @@
     "history": "https://investai-three.vercel.app/data/v1/history.json",
     "changes": "https://investai-three.vercel.app/data/v1/changes.json",
     "schema": "https://investai-three.vercel.app/data/v1/stock.schema.json",
-    "micron_event": "https://investai-three.vercel.app/data/v1/events/MU/FY27Q1/r1.json"
+    "micron_event": "https://investai-three.vercel.app/data/v1/events/MU/FY27Q1/r1.json",
+    "search": "https://investai-three.vercel.app/data/v1/search.json",
+    "reviews": "https://investai-three.vercel.app/data/v1/reviews.json"
   },
   "snapshots": [
     "https://investai-three.vercel.app/data/v1/snapshots/2026-12-17.json",

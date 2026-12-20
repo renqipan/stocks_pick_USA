@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/lite",
   "json": "https://investai-three.vercel.app/data/v1/stocks/LITE.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/lite.md",
   "latest_period": "Q1 2027",
   "coverage": "comparison",
   "missing": [

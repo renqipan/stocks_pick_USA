@@ -18,11 +18,17 @@
           "value": "public, max-age=0, must-revalidate"
         }
       ]
+    },
+    {
+      "source": "/data/v1/briefs/(.*)",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" }
+      ]
     }
   ],
   "functions": {
     "api/mcp.js": {
-      "includeFiles": "data/v1/**/*.json"
+      "includeFiles": "data/v1/**/*"
     }
   }
 }

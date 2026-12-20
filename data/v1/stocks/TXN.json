@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/txn",
   "json": "https://investai-three.vercel.app/data/v1/stocks/TXN.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/txn.md",
   "latest_period": "Q3 2026",
   "coverage": "comparison",
   "missing": [

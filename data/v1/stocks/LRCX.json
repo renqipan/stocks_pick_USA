@@ -10,6 +10,7 @@
   "score": 84,
   "url": "https://investai-three.vercel.app/stocks/lrcx",
   "json": "https://investai-three.vercel.app/data/v1/stocks/LRCX.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/lrcx.md",
   "latest_period": "Q1 2027",
   "coverage": "scored",
   "missing": [],

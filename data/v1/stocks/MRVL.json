@@ -11,6 +11,7 @@
   "score": 73,
   "url": "https://investai-three.vercel.app/stocks/mrvl",
   "json": "https://investai-three.vercel.app/data/v1/stocks/MRVL.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/mrvl.md",
   "latest_period": "Q3 2027",
   "coverage": "scored",
   "missing": [],

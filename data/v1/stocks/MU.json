@@ -10,6 +10,7 @@
   "score": 80,
   "url": "https://investai-three.vercel.app/stocks/mu",
   "json": "https://investai-three.vercel.app/data/v1/stocks/MU.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/mu.md",
   "latest_period": "Q1 2027",
   "coverage": "scored",
   "missing": [],

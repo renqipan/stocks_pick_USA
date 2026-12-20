@@ -1,0 +1,1079 @@
+{
+  "schema_version": "1.0",
+  "site": "https://investai-three.vercel.app",
+  "as_of": "2026-12-20",
+  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "quote_date": "2026-12-18",
+  "revision": 2,
+  "latest_snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
+  "url": "https://investai-three.vercel.app/agents",
+  "cutoff_label": "December 20, 2026 at 09:53 UTC+0800",
+  "topics": {
+    "margin": {
+      "label": "Operating margin",
+      "instruction": "Recalculate operating income divided by revenue. Compare the inputs with the issuer’s quarterly statement and explain any rounding differences."
+    },
+    "cash": {
+      "label": "Cash flow",
+      "instruction": "Subtract gross capital spending from operating cash flow for the same period. Check any difference from the issuer’s definition of free cash flow."
+    },
+    "sales": {
+      "label": "Sales outlook",
+      "instruction": "Check the fiscal year, currency and observation date. Separate the analyst estimate from company guidance and actual sales. Flag unavailable historical estimates."
+    }
+  },
+  "response": "Classify the claim as supported, disputed or lacking evidence. Show your work, cite dated sources and explain any correction. Identify newer evidence separately.",
+  "feedback": "https://github.com/renqipan/stocks_pick_USA/issues/new?template=research-review.yml",
+  "companies": {
+    "ACMR": {
+      "company": "ACM Research",
+      "cik": "0001680062",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/acmr.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ACMR.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001680062",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "15.1%",
+          "claim": "Q3 2026 operating margin was 15.1% on USD 55.53 million of operating income and 367.69 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/acmr#financials",
+          "source": "https://stockanalysis.com/stocks/acmr/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD -198.72M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD -198.72 million. Operating cash flow was -72.42 million and capital spending was 126.3 million.",
+          "url": "https://investai-three.vercel.app/stocks/acmr#cash-flow",
+          "source": "https://stockanalysis.com/stocks/acmr/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 1,250M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 1,250 million.",
+          "url": "https://investai-three.vercel.app/stocks/acmr#valuation",
+          "source": "https://stockanalysis.com/stocks/acmr/forecast/"
+        }
+      }
+    },
+    "ADI": {
+      "company": "Analog Devices",
+      "cik": "0000006281",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/adi.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ADI.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000006281",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/adi-20260801.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q4 2026",
+          "kind": "Calculated",
+          "value": "42.6%",
+          "claim": "Q4 2026 operating margin was 42.6% on USD 1,863 million of operating income and 4,373 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/adi#financials",
+          "source": "https://stockanalysis.com/stocks/adi/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "FY 2026 ending Oct '26",
+          "kind": "Calculated",
+          "value": "USD 5,453.09M",
+          "claim": "Cash after capex for FY 2026 ending Oct '26 was USD 5,453.09 million. Operating cash flow was 6,186 million and capital spending was 732.91 million.",
+          "url": "https://investai-three.vercel.app/stocks/adi#cash-flow",
+          "source": "https://stockanalysis.com/stocks/adi/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 18,840M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 18,840 million.",
+          "url": "https://investai-three.vercel.app/stocks/adi#valuation",
+          "source": "https://stockanalysis.com/stocks/adi/forecast/"
+        }
+      }
+    },
+    "AEHR": {
+      "company": "Aehr Test Systems",
+      "cik": "0001040470",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/aehr.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/AEHR.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001040470",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q1 2027",
+          "kind": "Calculated",
+          "value": "18.3%",
+          "claim": "Q1 2027 operating margin was 18.3% on USD 6.05 million of operating income and 33.01 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/aehr#financials",
+          "source": "https://stockanalysis.com/stocks/aehr/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "FY 2026 ending May '26",
+          "kind": "Calculated",
+          "value": "USD -5.38M",
+          "claim": "Cash after capex for FY 2026 ending May '26 was USD -5.38 million. Operating cash flow was -3.31 million and capital spending was 2.07 million.",
+          "url": "https://investai-three.vercel.app/stocks/aehr#cash-flow",
+          "source": "https://stockanalysis.com/stocks/aehr/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 150.45M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 150.45 million.",
+          "url": "https://investai-three.vercel.app/stocks/aehr#valuation",
+          "source": "https://stockanalysis.com/stocks/aehr/forecast/"
+        }
+      }
+    },
+    "ALAB": {
+      "company": "Astera Labs",
+      "cik": "0001736297",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/alab.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ALAB.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001736297",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "30.6%",
+          "claim": "Q3 2026 operating margin was 30.6% on USD 179.06 million of operating income and 584.9 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/alab#financials",
+          "source": "https://stockanalysis.com/stocks/alab/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 344.69M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 344.69 million. Operating cash flow was 436.74 million and capital spending was 92.05 million.",
+          "url": "https://investai-three.vercel.app/stocks/alab#cash-flow",
+          "source": "https://stockanalysis.com/stocks/alab/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 2,030M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 2,030 million.",
+          "url": "https://investai-three.vercel.app/stocks/alab#valuation",
+          "source": "https://stockanalysis.com/stocks/alab/forecast/"
+        }
+      }
+    },
+    "AMAT": {
+      "company": "Applied Materials",
+      "cik": "0000006951",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/amat.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/AMAT.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000006951",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q4 2026",
+          "kind": "Calculated",
+          "value": "35.1%",
+          "claim": "Q4 2026 operating margin was 35.1% on USD 3,654 million of operating income and 10,409 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/amat#financials",
+          "source": "https://stockanalysis.com/stocks/amat/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "FY 2026 ending Oct '26",
+          "kind": "Calculated",
+          "value": "USD 6,196M",
+          "claim": "Cash after capex for FY 2026 ending Oct '26 was USD 6,196 million. Operating cash flow was 8,868 million and capital spending was 2,672 million.",
+          "url": "https://investai-three.vercel.app/stocks/amat#cash-flow",
+          "source": "https://stockanalysis.com/stocks/amat/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 48,170M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 48,170 million.",
+          "url": "https://investai-three.vercel.app/stocks/amat#valuation",
+          "source": "https://stockanalysis.com/stocks/amat/forecast/"
+        }
+      }
+    },
+    "AMD": {
+      "company": "Advanced Micro Devices",
+      "cik": "0000002488",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/amd.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/AMD.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000002488",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "21.2%",
+          "claim": "Q3 2026 operating margin was 21.2% on USD 2,832 million of operating income and 13,377 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/amd#financials",
+          "source": "https://stockanalysis.com/stocks/amd/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 7,056M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 7,056 million. Operating cash flow was 9,123 million and capital spending was 2,067 million.",
+          "url": "https://investai-three.vercel.app/stocks/amd#cash-flow",
+          "source": "https://stockanalysis.com/stocks/amd/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 52,250M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 52,250 million.",
+          "url": "https://investai-three.vercel.app/stocks/amd#valuation",
+          "source": "https://stockanalysis.com/stocks/amd/forecast/"
+        }
+      }
+    },
+    "ASML": {
+      "company": "ASML Holding",
+      "cik": "0000937966",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/asml.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ASML.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000937966",
+      "reports": {
+        "6-K": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+        "20-F": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "44.4%",
+          "claim": "Q3 2026 operating margin was 44.4% on EUR 5,173 million of operating income and 11,662 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/asml#financials",
+          "source": "https://stockanalysis.com/stocks/asml/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "EUR 21,162M",
+          "claim": "Cash after capex for TTM ending Sep '26 was EUR 21,162 million. Operating cash flow was 22,725 million and capital spending was 1,563 million.",
+          "url": "https://investai-three.vercel.app/stocks/asml#cash-flow",
+          "source": "https://stockanalysis.com/stocks/asml/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "EUR 44,460M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was EUR 44,460 million.",
+          "url": "https://investai-three.vercel.app/stocks/asml#valuation",
+          "source": "https://stockanalysis.com/stocks/asml/forecast/"
+        }
+      }
+    },
+    "AVGO": {
+      "company": "Broadcom",
+      "cik": "0001730168",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/avgo.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/AVGO.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001730168",
+      "reports": {
+        "FY26 10-K": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+        "August 10-Q": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+        "FY25 10-K": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q4 2026",
+          "kind": "Calculated",
+          "value": "55.0%",
+          "claim": "Q4 2026 operating margin was 55.0% on USD 19,504 million of operating income and 35,442 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/avgo#financials",
+          "source": "https://stockanalysis.com/stocks/avgo/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "FY 2026 ending Nov '26",
+          "kind": "Calculated",
+          "value": "USD 45,281M",
+          "claim": "Cash after capex for FY 2026 ending Nov '26 was USD 45,281 million. Operating cash flow was 47,239 million and capital spending was 1,958 million.",
+          "url": "https://investai-three.vercel.app/stocks/avgo#cash-flow",
+          "source": "https://stockanalysis.com/stocks/avgo/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 179,120M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 179,120 million.",
+          "url": "https://investai-three.vercel.app/stocks/avgo#valuation",
+          "source": "https://stockanalysis.com/stocks/avgo/forecast/"
+        }
+      }
+    },
+    "CAMT": {
+      "company": "Camtek",
+      "cik": "0001109138",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/camt.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/CAMT.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001109138",
+      "reports": {
+        "6-K": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm",
+        "20-F": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "24.9%",
+          "claim": "Q3 2026 operating margin was 24.9% on USD 40.14 million of operating income and 161.29 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/camt#financials",
+          "source": "https://stockanalysis.com/stocks/camt/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "FY 2025 ending Dec '25",
+          "kind": "Calculated",
+          "value": "USD 127.47M",
+          "claim": "Cash after capex for FY 2025 ending Dec '25 was USD 127.47 million. Operating cash flow was 141.87 million and capital spending was 14.4 million.",
+          "url": "https://investai-three.vercel.app/stocks/camt#cash-flow",
+          "source": "https://stockanalysis.com/stocks/camt/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 596.48M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 596.48 million.",
+          "url": "https://investai-three.vercel.app/stocks/camt#valuation",
+          "source": "https://stockanalysis.com/stocks/camt/forecast/"
+        }
+      }
+    },
+    "COHR": {
+      "company": "Coherent",
+      "cik": "0000820318",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/cohr.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/COHR.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000820318",
+      "reports": {},
+      "checks": {
+        "margin": {
+          "period": "Q1 2027",
+          "kind": "Calculated",
+          "value": "16.3%",
+          "claim": "Q1 2027 operating margin was 16.3% on USD 386.45 million of operating income and 2,370 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/cohr#financials",
+          "source": "https://stockanalysis.com/stocks/cohr/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD -1,834.12M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD -1,834.12 million. Operating cash flow was -59.12 million and capital spending was 1,775 million.",
+          "url": "https://investai-three.vercel.app/stocks/cohr#cash-flow",
+          "source": "https://stockanalysis.com/stocks/cohr/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 11,170M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 11,170 million.",
+          "url": "https://investai-three.vercel.app/stocks/cohr#valuation",
+          "source": "https://stockanalysis.com/stocks/cohr/forecast/"
+        }
+      }
+    },
+    "CRDO": {
+      "company": "Credo Technology",
+      "cik": "0001807794",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/crdo.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/CRDO.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001807794",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q2 2027",
+          "kind": "Calculated",
+          "value": "26.7%",
+          "claim": "Q2 2027 operating margin was 26.7% on USD 144.08 million of operating income and 540.19 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/crdo#financials",
+          "source": "https://stockanalysis.com/stocks/crdo/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Oct '26",
+          "kind": "Calculated",
+          "value": "USD 521.95M",
+          "claim": "Cash after capex for TTM ending Oct '26 was USD 521.95 million. Operating cash flow was 591.42 million and capital spending was 69.47 million.",
+          "url": "https://investai-three.vercel.app/stocks/crdo#cash-flow",
+          "source": "https://stockanalysis.com/stocks/crdo/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 2,520M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 2,520 million.",
+          "url": "https://investai-three.vercel.app/stocks/crdo#valuation",
+          "source": "https://stockanalysis.com/stocks/crdo/forecast/"
+        }
+      }
+    },
+    "FORM": {
+      "company": "FormFactor",
+      "cik": "0001039399",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/form.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/FORM.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001039399",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "30.1%",
+          "claim": "Q3 2026 operating margin was 30.1% on USD 84.45 million of operating income and 280.55 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/form#financials",
+          "source": "https://stockanalysis.com/stocks/form/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 181.26M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 181.26 million. Operating cash flow was 257.01 million and capital spending was 75.75 million.",
+          "url": "https://investai-three.vercel.app/stocks/form#cash-flow",
+          "source": "https://stockanalysis.com/stocks/form/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 1,050M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 1,050 million.",
+          "url": "https://investai-three.vercel.app/stocks/form#valuation",
+          "source": "https://stockanalysis.com/stocks/form/forecast/"
+        }
+      }
+    },
+    "GFS": {
+      "company": "GlobalFoundries",
+      "cik": "0001709048",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/gfs.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/GFS.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001709048",
+      "reports": {},
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "12.1%",
+          "claim": "Q3 2026 operating margin was 12.1% on USD 230 million of operating income and 1,899 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/gfs#financials",
+          "source": "https://stockanalysis.com/stocks/gfs/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 430M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 430 million. Operating cash flow was 1,662 million and capital spending was 1,232 million.",
+          "url": "https://investai-three.vercel.app/stocks/gfs#cash-flow",
+          "source": "https://stockanalysis.com/stocks/gfs/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 7,320M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 7,320 million.",
+          "url": "https://investai-three.vercel.app/stocks/gfs#valuation",
+          "source": "https://stockanalysis.com/stocks/gfs/forecast/"
+        }
+      }
+    },
+    "INTC": {
+      "company": "Intel",
+      "cik": "0000050863",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/intc.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/INTC.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000050863",
+      "reports": {},
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "15.6%",
+          "claim": "Q3 2026 operating margin was 15.6% on USD 2,576 million of operating income and 16,513 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/intc#financials",
+          "source": "https://stockanalysis.com/stocks/intc/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 3,768M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 3,768 million. Operating cash flow was 17,472 million and capital spending was 13,704 million.",
+          "url": "https://investai-three.vercel.app/stocks/intc#cash-flow",
+          "source": "https://stockanalysis.com/stocks/intc/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 61,790M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 61,790 million.",
+          "url": "https://investai-three.vercel.app/stocks/intc#valuation",
+          "source": "https://stockanalysis.com/stocks/intc/forecast/"
+        }
+      }
+    },
+    "KLAC": {
+      "company": "KLA",
+      "cik": "0000319201",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/klac.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/KLAC.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000319201",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q1 2027",
+          "kind": "Calculated",
+          "value": "45.0%",
+          "claim": "Q1 2027 operating margin was 45.0% on USD 1,862 million of operating income and 4,136 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/klac#financials",
+          "source": "https://stockanalysis.com/stocks/klac/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 4,037.19M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 4,037.19 million. Operating cash flow was 4,512 million and capital spending was 474.81 million.",
+          "url": "https://investai-three.vercel.app/stocks/klac#cash-flow",
+          "source": "https://stockanalysis.com/stocks/klac/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 18,880M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 18,880 million.",
+          "url": "https://investai-three.vercel.app/stocks/klac#valuation",
+          "source": "https://stockanalysis.com/stocks/klac/forecast/"
+        }
+      }
+    },
+    "LITE": {
+      "company": "Lumentum",
+      "cik": "0001633978",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/lite.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/LITE.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001633978",
+      "reports": {},
+      "checks": {
+        "margin": {
+          "period": "Q1 2027",
+          "kind": "Calculated",
+          "value": "27.9%",
+          "claim": "Q1 2027 operating margin was 27.9% on USD 352.9 million of operating income and 1,263 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/lite#financials",
+          "source": "https://stockanalysis.com/stocks/lite/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 356.3M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 356.3 million. Operating cash flow was 961.2 million and capital spending was 604.9 million.",
+          "url": "https://investai-three.vercel.app/stocks/lite#cash-flow",
+          "source": "https://stockanalysis.com/stocks/lite/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 6,660M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 6,660 million.",
+          "url": "https://investai-three.vercel.app/stocks/lite#valuation",
+          "source": "https://stockanalysis.com/stocks/lite/forecast/"
+        }
+      }
+    },
+    "LRCX": {
+      "company": "Lam Research",
+      "cik": "0000707549",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/lrcx.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/LRCX.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000707549",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q1 2027",
+          "kind": "Calculated",
+          "value": "40.0%",
+          "claim": "Q1 2027 operating margin was 40.0% on USD 3,284 million of operating income and 8,219 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/lrcx#financials",
+          "source": "https://stockanalysis.com/stocks/lrcx/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 6,537M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 6,537 million. Operating cash flow was 7,576 million and capital spending was 1,039 million.",
+          "url": "https://investai-three.vercel.app/stocks/lrcx#cash-flow",
+          "source": "https://stockanalysis.com/stocks/lrcx/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 35,390M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 35,390 million.",
+          "url": "https://investai-three.vercel.app/stocks/lrcx#valuation",
+          "source": "https://stockanalysis.com/stocks/lrcx/forecast/"
+        }
+      }
+    },
+    "MRVL": {
+      "company": "Marvell Technology",
+      "cik": "0001835632",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/mrvl.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/MRVL.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001835632",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2027",
+          "kind": "Calculated",
+          "value": "20.4%",
+          "claim": "Q3 2027 operating margin was 20.4% on USD 644 million of operating income and 3,155 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/mrvl#financials",
+          "source": "https://stockanalysis.com/stocks/mrvl/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Oct '26",
+          "kind": "Calculated",
+          "value": "USD 1,815.8M",
+          "claim": "Cash after capex for TTM ending Oct '26 was USD 1,815.8 million. Operating cash flow was 2,394 million and capital spending was 578.2 million.",
+          "url": "https://investai-three.vercel.app/stocks/mrvl#cash-flow",
+          "source": "https://stockanalysis.com/stocks/mrvl/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 12,200M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 12,200 million.",
+          "url": "https://investai-three.vercel.app/stocks/mrvl#valuation",
+          "source": "https://stockanalysis.com/stocks/mrvl/forecast/"
+        }
+      }
+    },
+    "MU": {
+      "company": "Micron Technology",
+      "cik": "0000723125",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/mu.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/MU.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000723125",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q1 2027",
+          "kind": "Calculated",
+          "value": "82.9%",
+          "claim": "Q1 2027 operating margin was 82.9% on USD 52,763 million of operating income and 63,613 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/mu#financials",
+          "source": "https://stockanalysis.com/stocks/mu/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Dec '26",
+          "kind": "Calculated",
+          "value": "USD 90,979M",
+          "claim": "Cash after capex for TTM ending Dec '26 was USD 90,979 million. Operating cash flow was 129,512 million and capital spending was 38,533 million.",
+          "url": "https://investai-three.vercel.app/stocks/mu#cash-flow",
+          "source": "https://stockanalysis.com/stocks/mu/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 277,640M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 277,640 million.",
+          "url": "https://investai-three.vercel.app/stocks/mu#valuation",
+          "source": "https://stockanalysis.com/stocks/mu/forecast/"
+        }
+      }
+    },
+    "NVDA": {
+      "company": "NVIDIA",
+      "cik": "0001045810",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/nvda.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/NVDA.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001045810",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2027",
+          "kind": "Calculated",
+          "value": "66.9%",
+          "claim": "Q3 2027 operating margin was 66.9% on USD 77,520 million of operating income and 115,844 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/nvda#financials",
+          "source": "https://stockanalysis.com/stocks/nvda/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Oct '26",
+          "kind": "Calculated",
+          "value": "USD 148,723M",
+          "claim": "Cash after capex for TTM ending Oct '26 was USD 148,723 million. Operating cash flow was 158,863 million and capital spending was 10,140 million.",
+          "url": "https://investai-three.vercel.app/stocks/nvda#cash-flow",
+          "source": "https://stockanalysis.com/stocks/nvda/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 423,220M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 423,220 million.",
+          "url": "https://investai-three.vercel.app/stocks/nvda#valuation",
+          "source": "https://stockanalysis.com/stocks/nvda/forecast/"
+        }
+      }
+    },
+    "NXPI": {
+      "company": "NXP Semiconductors",
+      "cik": "0001413447",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/nxpi.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/NXPI.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001413447",
+      "reports": {},
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "32.3%",
+          "claim": "Q3 2026 operating margin was 32.3% on USD 1,223 million of operating income and 3,786 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/nxpi#financials",
+          "source": "https://stockanalysis.com/stocks/nxpi/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 3,503M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 3,503 million. Operating cash flow was 3,800 million and capital spending was 297 million.",
+          "url": "https://investai-three.vercel.app/stocks/nxpi#cash-flow",
+          "source": "https://stockanalysis.com/stocks/nxpi/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 14,320M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 14,320 million.",
+          "url": "https://investai-three.vercel.app/stocks/nxpi#valuation",
+          "source": "https://stockanalysis.com/stocks/nxpi/forecast/"
+        }
+      }
+    },
+    "ONTO": {
+      "company": "Onto Innovation",
+      "cik": "0000704532",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/onto.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/ONTO.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000704532",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453859/onto-20260930.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "26.2%",
+          "claim": "Q3 2026 operating margin was 26.2% on USD 107.54 million of operating income and 409.75 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/onto#financials",
+          "source": "https://stockanalysis.com/stocks/onto/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 247.65M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 247.65 million. Operating cash flow was 261.58 million and capital spending was 13.93 million.",
+          "url": "https://investai-three.vercel.app/stocks/onto#cash-flow",
+          "source": "https://stockanalysis.com/stocks/onto/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 1,490M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 1,490 million.",
+          "url": "https://investai-three.vercel.app/stocks/onto#valuation",
+          "source": "https://stockanalysis.com/stocks/onto/forecast/"
+        }
+      }
+    },
+    "PDFS": {
+      "company": "PDF Solutions",
+      "cik": "0001120914",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/pdfs.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/PDFS.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001120914",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/1120914/000143774926035296/pdfs20260930_10q.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/1120914/000143774926013942/pdfs20260429_ars.pdf#page=59"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "12.1%",
+          "claim": "Q3 2026 operating margin was 12.1% on USD 8.29 million of operating income and 68.33 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/pdfs#financials",
+          "source": "https://stockanalysis.com/stocks/pdfs/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD -0.26M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD -0.26 million. Operating cash flow was 49.18 million and capital spending was 49.44 million.",
+          "url": "https://investai-three.vercel.app/stocks/pdfs#cash-flow",
+          "source": "https://stockanalysis.com/stocks/pdfs/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 263.83M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 263.83 million.",
+          "url": "https://investai-three.vercel.app/stocks/pdfs#valuation",
+          "source": "https://stockanalysis.com/stocks/pdfs/forecast/"
+        }
+      }
+    },
+    "POET": {
+      "company": "POET Technologies",
+      "cik": "0001437424",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/poet.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/POET.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001437424",
+      "reports": {
+        "6-K": "https://www.sec.gov/Archives/edgar/data/1437424/000149315226051994/ex99-1.htm",
+        "20-F": "https://www.sec.gov/Archives/edgar/data/1437424/000149315226014253/form20-f.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "-1,824.3%",
+          "claim": "Q3 2026 operating margin was -1,824.3% on USD -18.79 million of operating income and 1.03 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/poet#financials",
+          "source": "https://stockanalysis.com/stocks/poet/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD -61.22M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD -61.22 million. Operating cash flow was -45.26 million and capital spending was 15.96 million.",
+          "url": "https://investai-three.vercel.app/stocks/poet#cash-flow",
+          "source": "https://stockanalysis.com/stocks/poet/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 5.44M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 5.44 million.",
+          "url": "https://investai-three.vercel.app/stocks/poet#valuation",
+          "source": "https://www.gngresearch.com/stock/POET/forecast/"
+        }
+      }
+    },
+    "QCOM": {
+      "company": "Qualcomm",
+      "cik": "0000804328",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/qcom.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/QCOM.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000804328",
+      "reports": {},
+      "checks": {
+        "margin": {
+          "period": "Q4 2026",
+          "kind": "Calculated",
+          "value": "15.4%",
+          "claim": "Q4 2026 operating margin was 15.4% on USD 1,591 million of operating income and 10,322 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/qcom#financials",
+          "source": "https://stockanalysis.com/stocks/qcom/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "FY 2026 ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 8,651M",
+          "claim": "Cash after capex for FY 2026 ending Sep '26 was USD 8,651 million. Operating cash flow was 11,145 million and capital spending was 2,494 million.",
+          "url": "https://investai-three.vercel.app/stocks/qcom#cash-flow",
+          "source": "https://stockanalysis.com/stocks/qcom/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 45,380M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 45,380 million.",
+          "url": "https://investai-three.vercel.app/stocks/qcom#valuation",
+          "source": "https://stockanalysis.com/stocks/qcom/forecast/"
+        }
+      }
+    },
+    "SNDK": {
+      "company": "Sandisk",
+      "cik": "0002023554",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/sndk.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/SNDK.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0002023554",
+      "reports": {},
+      "checks": {
+        "margin": {
+          "period": "Q1 2027",
+          "kind": "Calculated",
+          "value": "79.6%",
+          "claim": "Q1 2027 operating margin was 79.6% on USD 8,780 million of operating income and 11,031 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/sndk#financials",
+          "source": "https://stockanalysis.com/stocks/sndk/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Oct '26",
+          "kind": "Calculated",
+          "value": "USD 17,365M",
+          "claim": "Cash after capex for TTM ending Oct '26 was USD 17,365 million. Operating cash flow was 17,546 million and capital spending was 181 million.",
+          "url": "https://investai-three.vercel.app/stocks/sndk#cash-flow",
+          "source": "https://stockanalysis.com/stocks/sndk/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2027",
+          "kind": "Analyst estimate",
+          "value": "USD 49,100M",
+          "claim": "The FY2027 analyst sales estimate observed on 2026-12-20 was USD 49,100 million.",
+          "url": "https://investai-three.vercel.app/stocks/sndk#valuation",
+          "source": "https://stockanalysis.com/stocks/sndk/forecast/"
+        }
+      }
+    },
+    "TSM": {
+      "company": "Taiwan Semiconductor Manufacturing",
+      "cik": "0001046179",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/tsm.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/TSM.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0001046179",
+      "reports": {
+        "6-K": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+        "20-F": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "58.7%",
+          "claim": "Q3 2026 operating margin was 58.7% on TWD 876,445 million of operating income and 1,494,243 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/tsm#financials",
+          "source": "https://stockanalysis.com/stocks/tsm/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "TWD 1,480,748M",
+          "claim": "Cash after capex for TTM ending Sep '26 was TWD 1,480,748 million. Operating cash flow was 3,127,625 million and capital spending was 1,646,877 million.",
+          "url": "https://investai-three.vercel.app/stocks/tsm#cash-flow",
+          "source": "https://stockanalysis.com/stocks/tsm/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "TWD 5,590,000M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was TWD 5,590,000 million.",
+          "url": "https://investai-three.vercel.app/stocks/tsm#valuation",
+          "source": "https://stockanalysis.com/stocks/tsm/forecast/"
+        }
+      }
+    },
+    "TXN": {
+      "company": "Texas Instruments",
+      "cik": "0000097476",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/txn.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/TXN.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000097476",
+      "reports": {},
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "47.5%",
+          "claim": "Q3 2026 operating margin was 47.5% on USD 2,879 million of operating income and 6,055 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/txn#financials",
+          "source": "https://stockanalysis.com/stocks/txn/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 7,318M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 7,318 million. Operating cash flow was 9,896 million and capital spending was 2,578 million.",
+          "url": "https://investai-three.vercel.app/stocks/txn#cash-flow",
+          "source": "https://stockanalysis.com/stocks/txn/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 22,420M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 22,420 million.",
+          "url": "https://investai-three.vercel.app/stocks/txn#valuation",
+          "source": "https://stockanalysis.com/stocks/txn/forecast/"
+        }
+      }
+    },
+    "VICR": {
+      "company": "Vicor",
+      "cik": "0000751978",
+      "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/vicr.md",
+      "json": "https://investai-three.vercel.app/data/v1/stocks/VICR.json",
+      "filings": "https://www.sec.gov/edgar/browse/?CIK=0000751978",
+      "reports": {
+        "10-Q": "https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm",
+        "10-K": "https://www.sec.gov/Archives/edgar/data/751978/000119312526085102/vicr-20251231.htm"
+      },
+      "checks": {
+        "margin": {
+          "period": "Q3 2026",
+          "kind": "Calculated",
+          "value": "36.6%",
+          "claim": "Q3 2026 operating margin was 36.6% on USD 72.15 million of operating income and 197.11 million of revenue.",
+          "url": "https://investai-three.vercel.app/stocks/vicr#financials",
+          "source": "https://stockanalysis.com/stocks/vicr/financials/?p=quarterly"
+        },
+        "cash": {
+          "period": "TTM ending Sep '26",
+          "kind": "Calculated",
+          "value": "USD 50.83M",
+          "claim": "Cash after capex for TTM ending Sep '26 was USD 50.83 million. Operating cash flow was 96.07 million and capital spending was 45.24 million.",
+          "url": "https://investai-three.vercel.app/stocks/vicr#cash-flow",
+          "source": "https://stockanalysis.com/stocks/vicr/financials/cash-flow-statement/"
+        },
+        "sales": {
+          "period": "FY2026",
+          "kind": "Analyst estimate",
+          "value": "USD 642.1M",
+          "claim": "The FY2026 analyst sales estimate observed on 2026-12-20 was USD 642.1 million.",
+          "url": "https://investai-three.vercel.app/stocks/vicr#valuation",
+          "source": "https://stockanalysis.com/stocks/vicr/forecast/"
+        }
+      }
+    }
+  }
+}

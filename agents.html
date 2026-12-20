@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose a company and copy a prompt to check its numbers against the sources. Connect an AI agent to search the full research library.">
+  <title>AI research desk · SiliconScope</title>
+  <link rel="icon" href="/assets/silicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script>
+    try { if (localStorage.getItem('silicon-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+  </script>
+  <script defer src="/catalog.js"></script>
+  <script defer src="/site.js"></script>
+  <link rel="canonical" href="https://investai-three.vercel.app/agents">
+  <link rel="alternate" type="text/markdown" title="Markdown brief" href="/data/v1/briefs/agents.md">
+  <link rel="alternate" type="application/rss+xml" title="SiliconScope research" href="/feed.xml">
+  <link rel="alternate" type="application/json" title="Research data" href="/data/v1/reviews.json">
+  <meta property="og:title" content="AI research desk · SiliconScope">
+  <meta property="og:description" content="Choose a company and copy a prompt to check its numbers against the sources. Connect an AI agent to search the full research library.">
+  <meta property="og:url" content="https://investai-three.vercel.app/agents">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://investai-three.vercel.app/agents", "name": "AI research desk", "description": "Choose a company and copy a prompt to check its numbers against the sources. Connect an AI agent to search the full research library.", "dateModified": "2026-12-20T10:09:19+08:00"}</script>
+</head>
+<body>
+  <!-- Icons from Lucide. License in assets/lucide-license.txt -->
+  <svg aria-hidden="true" class="library" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-ArrowDownRight" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
+    <symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-Cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-Cpu" viewBox="0 0 24 24"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+    <symbol id="i-Copy" viewBox="0 0 24 24"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M16 8V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4"/></symbol>
+    <symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-Gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+    <symbol id="i-Landmark" viewBox="0 0 24 24"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></symbol>
+    <symbol id="i-Layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+    <symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+    <symbol id="i-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-Server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+    <symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-Zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  </svg>
+  <a href="#content" class="skip">Skip to report</a>
+  <header class="header">
+    <div class="shell bar">
+      <a href="/" class="brand"><img src="/assets/silicon.svg" width="32" height="32" alt="">SiliconScope</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="/">Overview</a><a href="/stock-screen">Stock screen</a><a href="/stocks">Companies</a><a href="/sectors">Sectors</a>
+        <div class="more">
+          <button id="more-button" aria-controls="more-links" aria-expanded="false">Research <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"></use></svg></button>
+          <div id="more-links"><a href="/rankings">Rankings</a><a href="/history">History</a><a href="/markets">Markets</a><a href="/capital-flow">Capital flow</a><a href="/stock-screen#scores">Conviction scores</a><a href="/news">News &amp; research</a><a href="/supply-chain">Supply chain</a><a href="/long-term-research">10x research</a><a href="/methodology">Methodology</a><a href="/data">Data &amp; API</a><a aria-current="page" href="/agents">AI research desk</a></div>
+        </div>
+      </nav>
+      <div class="actions">
+        <button class="search-open" aria-label="Search report" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><span>Search</span><kbd>⌘ K</kbd></button>
+        <button id="theme" aria-label="Switch theme" class="icon-button"><svg class="icon" aria-hidden="true"><use href="#i-Sun"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-Moon"></use></svg></button>
+        <button id="menu" aria-label="Toggle navigation" class="icon-button" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-Menu"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="content" tabindex="-1" class="shell library-page">
+<header class="lib-head">
+    <div class="edition"><span><i></i>Agent tools</span><time datetime="2026-12-20">December 20, 2026</time></div>
+    <div class="lib-row"><h1>AI research desk</h1></div>
+    <p>Choose a company and copy a prompt to check its numbers against the sources. Connect an AI agent to search the full research library.</p></header><section class="review-desk panel" id="review-desk" aria-label="Company review">
+    <div class="desk-inputs">
+      <h2>Choose a claim</h2>
+      <div id="review-controls" hidden>
+        <label for="review-company" class="visually-hidden">Company to review</label>
+        <div class="desk-select"><select id="review-company"><option value="ACMR">ACMR · ACM Research</option><option value="ADI">ADI · Analog Devices</option><option value="AEHR">AEHR · Aehr Test Systems</option><option value="ALAB">ALAB · Astera Labs</option><option value="AMAT">AMAT · Applied Materials</option><option value="AMD">AMD · Advanced Micro Devices</option><option value="ASML">ASML · ASML Holding</option><option value="AVGO">AVGO · Broadcom</option><option value="CAMT">CAMT · Camtek</option><option value="COHR">COHR · Coherent</option><option value="CRDO">CRDO · Credo Technology</option><option value="FORM">FORM · FormFactor</option><option value="GFS">GFS · GlobalFoundries</option><option value="INTC">INTC · Intel</option><option value="KLAC">KLAC · KLA</option><option value="LITE">LITE · Lumentum</option><option value="LRCX">LRCX · Lam Research</option><option value="MRVL">MRVL · Marvell Technology</option><option value="MU" selected>MU · Micron Technology</option><option value="NVDA">NVDA · NVIDIA</option><option value="NXPI">NXPI · NXP Semiconductors</option><option value="ONTO">ONTO · Onto Innovation</option><option value="PDFS">PDFS · PDF Solutions</option><option value="POET">POET · POET Technologies</option><option value="QCOM">QCOM · Qualcomm</option><option value="SNDK">SNDK · Sandisk</option><option value="TSM">TSM · Taiwan Semiconductor Manufacturing</option><option value="TXN">TXN · Texas Instruments</option><option value="VICR">VICR · Vicor</option></select><svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"></use></svg></div>
+        <div class="desk-tabs" role="group" aria-label="Review topic"><button type="button" data-topic="margin" aria-pressed="true">Operating margin</button><button type="button" data-topic="cash" aria-pressed="false">Cash flow</button><button type="button" data-topic="sales" aria-pressed="false">Sales outlook</button></div>
+      </div>
+      <p id="sample-note">Example for Micron Technology (MU). See the <a href="/data/v1/reviews.json">full list of claims</a> for all companies.</p>
+      <div class="claim" aria-live="polite" aria-atomic="true">
+        <span id="review-kind">Q1 2027 · Calculated</span>
+        <strong id="review-value">82.9%</strong>
+        <span id="review-label">MU operating margin</span>
+      </div>
+      <div class="desk-links">
+        <a id="review-page" href="/stocks/mu#financials">Company page</a>
+        <a id="review-brief" href="/data/v1/briefs/stocks/mu.md">Markdown</a>
+        <a id="review-json" href="/data/v1/stocks/MU.json">JSON</a>
+        <a id="review-source" href="https://stockanalysis.com/stocks/mu/financials/?p=quarterly">Source ↗</a>
+        <a id="review-sec" href="https://www.sec.gov/edgar/browse/?CIK=0000723125">EDGAR ↗</a>
+      </div>
+    </div>
+    <div class="desk-output">
+      <div class="lib-row"><h2>Review prompt</h2>
+        <button class="button primary" data-copy="review-prompt" hidden><svg class="icon" aria-hidden="true"><use href="#i-Copy"></use></svg> Copy prompt</button></div>
+      <div id="review-prompt" class="review-text" tabindex="0">
+        <p id="review-question">Check this SiliconScope claim for Micron Technology (MU) as of December 20, 2026 at 09:53 UTC+0800. Q1 2027 operating margin was 82.9% on USD 52,763 million of operating income and 63,613 million of revenue.</p>
+        <p id="review-method">Recalculate operating income divided by revenue. Compare the inputs with the issuer’s quarterly statement and explain any rounding differences.</p>
+        <p>Classify the claim as supported, disputed or lacking evidence. Show your work, cite dated sources and explain any correction. Identify newer evidence separately.</p>
+        <p class="prompt-refs">The copied prompt includes links to the evidence.</p>
+      </div>
+      <div class="desk-links"><span id="review-copy-status" role="status"></span>
+      <a id="review-feedback" href="https://github.com/renqipan/stocks_pick_USA/issues/new?template=research-review.yml&amp;title=%5BMU%5D+Q1+2027+operating+margin&amp;page=https%3A%2F%2Finvestai-three.vercel.app%2Fstocks%2Fmu%23financials">Suggest a correction on GitHub <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></a></div>
+    </div>
+    </section>
+    <div class="lib-row subheading"><h2>Connect an agent</h2><a href="/data">Data dictionary →</a></div>
+    <div class="agent-access">
+      <section class="panel"><h3>Read-only MCP server</h3>
+      <p>Use Streamable HTTP. No API key is required.</p>
+      <div class="endpoint"><code id="mcp-url">https://investai-three.vercel.app/api/mcp</code>
+      <button type="button" data-copy="mcp-url" aria-label="Copy MCP endpoint" class="icon-button" hidden><svg class="icon" aria-hidden="true"><use href="#i-Copy"></use></svg></button></div>
+      <span role="status" id="mcp-copy-status"></span>
+      <p>Call <code>search</code> with a query such as “Micron earnings”, then pass a result ID to <code>fetch</code>. Use <code>get_stock</code> for the underlying numbers.</p>
+      <p><a href="https://github.com/renqipan/stocks_pick_USA/blob/main/tools/MCP.md">All six tools and examples ↗</a></p></section>
+      <section class="panel"><h3>Direct access</h3>
+      <p>Read the published files with a single GET request.</p>
+      <div class="agent-files">
+        <a href="/data/v1/reviews.json"><b>Review questions</b><span>87 claims · JSON</span><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></a>
+        <a href="/data/v1/search.json"><b>Research index</b><span>All pages · JSON</span><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></a>
+        <a href="/data/v1/manifest.json"><b>Coverage &amp; dates</b><span>29 companies · JSON</span><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></a>
+        <a href="/llms.txt"><b>Reading guide</b><span>Markdown links</span><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"></use></svg></a>
+      </div></section>
+    </div>
+    <div class="lib-row subheading"><h2>Company briefs</h2><a href="/stocks">Compare companies →</a></div>
+    <p>Each Markdown brief links to the underlying evidence. Prices use the 2026-12-18 U.S. close. Scores reflect editorial judgments.</p>
+    <div class="brief-list"><a href="/data/v1/briefs/stocks/acmr.md" title="ACM Research">ACMR</a><a href="/data/v1/briefs/stocks/adi.md" title="Analog Devices">ADI</a><a href="/data/v1/briefs/stocks/aehr.md" title="Aehr Test Systems">AEHR</a><a href="/data/v1/briefs/stocks/alab.md" title="Astera Labs">ALAB</a><a href="/data/v1/briefs/stocks/amat.md" title="Applied Materials">AMAT</a><a href="/data/v1/briefs/stocks/amd.md" title="Advanced Micro Devices">AMD</a><a href="/data/v1/briefs/stocks/asml.md" title="ASML Holding">ASML</a><a href="/data/v1/briefs/stocks/avgo.md" title="Broadcom">AVGO</a><a href="/data/v1/briefs/stocks/camt.md" title="Camtek">CAMT</a><a href="/data/v1/briefs/stocks/cohr.md" title="Coherent">COHR</a><a href="/data/v1/briefs/stocks/crdo.md" title="Credo Technology">CRDO</a><a href="/data/v1/briefs/stocks/form.md" title="FormFactor">FORM</a><a href="/data/v1/briefs/stocks/gfs.md" title="GlobalFoundries">GFS</a><a href="/data/v1/briefs/stocks/intc.md" title="Intel">INTC</a><a href="/data/v1/briefs/stocks/klac.md" title="KLA">KLAC</a><a href="/data/v1/briefs/stocks/lite.md" title="Lumentum">LITE</a><a href="/data/v1/briefs/stocks/lrcx.md" title="Lam Research">LRCX</a><a href="/data/v1/briefs/stocks/mrvl.md" title="Marvell Technology">MRVL</a><a href="/data/v1/briefs/stocks/mu.md" title="Micron Technology">MU</a><a href="/data/v1/briefs/stocks/nvda.md" title="NVIDIA">NVDA</a><a href="/data/v1/briefs/stocks/nxpi.md" title="NXP Semiconductors">NXPI</a><a href="/data/v1/briefs/stocks/onto.md" title="Onto Innovation">ONTO</a><a href="/data/v1/briefs/stocks/pdfs.md" title="PDF Solutions">PDFS</a><a href="/data/v1/briefs/stocks/poet.md" title="POET Technologies">POET</a><a href="/data/v1/briefs/stocks/qcom.md" title="Qualcomm">QCOM</a><a href="/data/v1/briefs/stocks/sndk.md" title="Sandisk">SNDK</a><a href="/data/v1/briefs/stocks/tsm.md" title="Taiwan Semiconductor Manufacturing">TSM</a><a href="/data/v1/briefs/stocks/txn.md" title="Texas Instruments">TXN</a><a href="/data/v1/briefs/stocks/vicr.md" title="Vicor">VICR</a></div>
+    <div class="lib-row subheading"><h2>Review a change</h2><a href="/feed.xml">RSS ↗</a></div>
+    <p>Filter the <a href="/data/v1/changes.json">change log</a> by <code>observed_at</code> with its UTC offset. Compare each claim with the relevant source and the <a href="https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json">dated market snapshot</a>. Include the period, units and source URL when <a href="https://github.com/renqipan/stocks_pick_USA/issues/new?template=research-review.yml">proposing a correction</a>. GitHub issues are public. Check the evidence before posting.</p>
+    <script defer src="/agents.js"></script>
+</main>
+  <footer class="shell footer">
+    <div class="credits">
+      <a href="/" class="brand"><img src="/assets/silicon.svg" width="24" height="24" alt="">SiliconScope</a>
+      <span>December 20, 2026 · Shanghai &nbsp; / &nbsp; U.S. close December 18</span>
+      <a href="/history">History</a><a href="/methodology">Methodology</a><a href="/data">Data &amp; API</a><a href="/agents">AI research desk</a><a href="/data/v1/briefs/agents.md">Markdown</a><a href="/feed.xml">RSS</a>
+    </div>
+    <div class="disclaimer">
+<strong>Educational information only. Not financial advice.</strong>
+        The dashboard is a research artifact based on public sources and SEC filings available during this run. Scores are ordinal research judgments, not calibrated probabilities, price targets, or backtested alpha. Point-in-time consensus history, transaction costs, walk-forward validation, and similar-event samples are required before treating the framework as a quantitative trading strategy. It does not consider personal risk tolerance, tax status, liquidity needs, or portfolio concentration. Verify all data before trading.
+      </div>
+  </footer>
+  <dialog id="search-dialog" aria-label="Search the report">
+    <div class="search-bar"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><input type="search" id="query" aria-label="Search" placeholder="Search stocks and research" autocomplete="off" autofocus>
+      <button class="icon-button close" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+    </div>
+    <div class="results"></div>
+  </dialog>
+</body>
+</html>

@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/cohr",
   "json": "https://investai-three.vercel.app/data/v1/stocks/COHR.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/cohr.md",
   "latest_period": "Q1 2027",
   "coverage": "comparison",
   "missing": [

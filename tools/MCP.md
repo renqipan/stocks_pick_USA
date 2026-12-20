@@ -4,10 +4,24 @@ Connect a Streamable HTTP client to [https://investai-three.vercel.app/api/mcp](
 
 | Tool | Arguments | Result |
 | --- | --- | --- |
+| `search` | `{"query":"Micron earnings"}` | Up to eight matching documents with IDs, titles and canonical links |
+| `fetch` | `{"id":"stocks/mu"}` | A complete Markdown brief, canonical page and dated metadata |
 | `get_coverage` | `{}` | Covered symbols, quote date, research cutoff and data links |
 | `get_stock` | `{"ticker":"NVDA"}` | One stock from the current coverage manifest |
-| `get_changes` | `{}` | Changes since the prior review |
+| `get_changes` | `{}` | Changes across reviews. Filter the returned rows by `observed_at` for a specific time interval. |
 | `get_history` | `{"series":"observations","offset":0,"limit":5}` | Reviews or observations in reverse archive order, with dates and methodology |
+
+## Find and cite a brief
+
+The retrieval tools follow [OpenAI’s search and fetch schemas for research](https://developers.openai.com/api/docs/mcp). Both tools publish output schemas and return canonical URLs for citation.
+
+1. Call `search` with a question, ticker or topic of up to 512 characters. The server matches words against the [published index](https://investai-three.vercel.app/data/v1/search.json) and gives additional weight to titles, ticker symbols and distinctive terms. A query with no matches returns `{"results":[]}`.
+2. Select a result and pass its exact `id` to `fetch`. The server accepts only published IDs and reads the corresponding local brief. It never opens a user-supplied URL.
+3. Read `text` for the evidence and `metadata` for the research cutoff, quote date and Markdown URL. Cite `url` for the human-readable page and follow primary sources to verify the claims.
+
+For example, search for `MU`, fetch `stocks/mu`, and use `get_stock` for the underlying financial rows. Review the [Micron earnings brief](https://investai-three.vercel.app/data/v1/briefs/research/mu/fy2027-q1.md) to check the period and compare actuals with prior guidance.
+
+## Review history
 
 History defaults to `reviews`, offset 0 and five entries. Use `observations` for watchlist outcomes. Follow `next_offset` until it is null. Pages accept 1–10 entries. The [full archive](https://investai-three.vercel.app/data/v1/history.json) includes the underlying price series.
 
@@ -23,7 +37,7 @@ curl -sS https://investai-three.vercel.app/api/mcp \
   -H 'Accept: application/json, text/event-stream' \
   -H 'MCP-Protocol-Version: 2026-07-28' \
   -H 'Mcp-Method: tools/call' \
-  -H 'Mcp-Name: get_stock' \
+  -H 'Mcp-Name: search' \
   --data '{
     "jsonrpc": "2.0",
     "id": 1,
@@ -34,8 +48,8 @@ curl -sS https://investai-three.vercel.app/api/mcp \
         "io.modelcontextprotocol/clientInfo": {"name": "research-client", "version": "1"},
         "io.modelcontextprotocol/clientCapabilities": {}
       },
-      "name": "get_stock",
-      "arguments": {"ticker": "NVDA"}
+      "name": "search",
+      "arguments": {"query": "MU"}
     }
   }'
 ```
@@ -44,10 +58,11 @@ Read `result.structuredContent` or the equivalent JSON in `result.content[0].tex
 
 ## Local smoke test
 
-Generate the site's `data/v1` files first. From the repository root, run the following command with Node.js 22 or later.
+Generate the site's `data/v1` files first. From the repository root, run the tests with Node.js 22 or later. The second command starts a local server for manual requests.
 
 ```sh
+node --test tools/test_mcp.js
 node -e "require('node:http').createServer(require('./api/mcp.js')).listen(4174, '127.0.0.1')"
 ```
 
-Repeat the example using `http://127.0.0.1:4174/api/mcp`. Check that the response matches `data/v1/stocks/NVDA.json`. In Vercel, keep `data/v1/**/*.json` in the function's [included files](https://vercel.com/kb/guide/how-can-i-use-files-in-serverless-functions). Refreshing the bundled research requires a new deployment.
+Repeat the example using `http://127.0.0.1:4174/api/mcp`. The first result should be `stocks/mu`. Change both the `Mcp-Name` header and the JSON `name` to `fetch`, then use `{"id":"stocks/mu"}` as the arguments. Check that the returned text matches `data/v1/briefs/stocks/mu.md`. In Vercel, include both the JSON records and Markdown briefs in the function's [included files](https://vercel.com/kb/guide/how-can-i-use-files-in-serverless-functions). Refreshing the bundled research requires a new deployment.

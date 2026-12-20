@@ -27,6 +27,7 @@
     "latest_period": { "$ref": "#/$defs/text" },
     "url": { "$ref": "#/$defs/url" },
     "json": { "$ref": "#/$defs/url" },
+    "markdown": { "$ref": "#/$defs/url", "description": "The citable Markdown brief for this company." },
     "score": {
       "description": "Editorial conviction score on a 0–100 scale. Null means the company has no current score.",
       "type": ["integer", "null"], "minimum": 0, "maximum": 100
@@ -60,6 +61,7 @@
         "properties": {
           "url": { "$ref": "#/$defs/url" },
           "json": { "$ref": "#/$defs/url" },
+    "markdown": { "$ref": "#/$defs/url", "description": "The citable Markdown brief for this company." },
           "type": { "$ref": "#/$defs/text" },
           "period": { "$ref": "#/$defs/text" },
           "period_end": { "$ref": "#/$defs/date" },

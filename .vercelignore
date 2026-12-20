@@ -4,5 +4,9 @@ research/*.json
 research/events/
 research/history/
 qa-*.png
-*.md
+/README.md
+/Skill.md
+/semiconductor-research-*.md
+assets/README.md
+.github/
 **/__pycache__/

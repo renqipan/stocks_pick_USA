@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/qcom",
   "json": "https://investai-three.vercel.app/data/v1/stocks/QCOM.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/qcom.md",
   "latest_period": "Q4 2026",
   "coverage": "comparison",
   "missing": [

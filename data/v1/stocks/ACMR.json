@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/acmr",
   "json": "https://investai-three.vercel.app/data/v1/stocks/ACMR.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/acmr.md",
   "latest_period": "Q3 2026",
   "coverage": "ten_year",
   "missing": [

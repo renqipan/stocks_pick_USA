@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/sndk",
   "json": "https://investai-three.vercel.app/data/v1/stocks/SNDK.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/sndk.md",
   "latest_period": "Q1 2027",
   "coverage": "comparison",
   "missing": [

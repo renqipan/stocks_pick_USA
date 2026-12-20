@@ -10,6 +10,7 @@
   "score": 74,
   "url": "https://investai-three.vercel.app/stocks/crdo",
   "json": "https://investai-three.vercel.app/data/v1/stocks/CRDO.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/crdo.md",
   "latest_period": "Q2 2027",
   "coverage": "scored",
   "missing": [],

@@ -10,6 +10,7 @@
   "score": 70,
   "url": "https://investai-three.vercel.app/stocks/nvda",
   "json": "https://investai-three.vercel.app/data/v1/stocks/NVDA.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/nvda.md",
   "latest_period": "Q3 2027",
   "coverage": "scored",
   "missing": [],

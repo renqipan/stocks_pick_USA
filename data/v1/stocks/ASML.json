@@ -10,6 +10,7 @@
   "score": 82,
   "url": "https://investai-three.vercel.app/stocks/asml",
   "json": "https://investai-three.vercel.app/data/v1/stocks/ASML.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/asml.md",
   "latest_period": "Q3 2026",
   "coverage": "scored",
   "missing": [],

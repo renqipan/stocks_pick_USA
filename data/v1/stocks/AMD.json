@@ -10,6 +10,7 @@
   "score": 73,
   "url": "https://investai-three.vercel.app/stocks/amd",
   "json": "https://investai-three.vercel.app/data/v1/stocks/AMD.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/amd.md",
   "latest_period": "Q3 2026",
   "coverage": "scored",
   "missing": [],

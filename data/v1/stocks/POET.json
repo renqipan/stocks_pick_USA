@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/poet",
   "json": "https://investai-three.vercel.app/data/v1/stocks/POET.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/poet.md",
   "latest_period": "Q3 2026",
   "coverage": "ten_year",
   "missing": [

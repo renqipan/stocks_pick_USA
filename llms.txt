@@ -1,62 +1,73 @@
 # SiliconScope
 
-> U.S.-listed semiconductor research. Cite the issuer, fiscal period, source URL and observation type. Check the quote date and review cutoff. Scores are editorial judgments.
+> Research on 29 U.S.-listed semiconductor and infrastructure companies. Research cutoff 2026-12-20T09:53:00+08:00. U.S. closing prices through 2026-12-18. Scores are editorial judgments.
 
-## Data
+## Start here
 
-- [Manifest](https://investai-three.vercel.app/data/v1/manifest.json)
-- [Changes](https://investai-three.vercel.app/data/v1/changes.json)
-- [RSS](https://investai-three.vercel.app/feed.xml)
+- [AI research desk](https://investai-three.vercel.app/agents) — Check one claim against dated evidence and report corrections.
+- [Claims to review](https://investai-three.vercel.app/data/v1/reviews.json) — Company questions, citation targets and source links.
+- [Document index](https://investai-three.vercel.app/data/v1/search.json) — Canonical pages, brief URLs and MCP document IDs.
+- [Manifest](https://investai-three.vercel.app/data/v1/manifest.json) — Company records, coverage gaps and publication dates.
+- [Methodology](https://investai-three.vercel.app/methodology) — Scoring rules and limitations.
+- [Changes](https://investai-three.vercel.app/data/v1/changes.json) — Filter the multi-review log by observed_at with its UTC offset.
+- [RSS](https://investai-three.vercel.app/feed.xml) — Research updates.
+- [Read-only MCP](https://investai-three.vercel.app/api/mcp) — Streamable HTTP POST. Use search and fetch for documents or get_stock for a ticker.
 
-## Research
+For citations, link to the canonical page and the underlying source. Include the period, units and observation type. Separate reported figures, estimates, scenarios and opinions.
 
-- [Micron FY27 Q1 earnings](https://investai-three.vercel.app/research/mu/fy2027-q1)
-- [Companies](https://investai-three.vercel.app/stocks)
-- [Fab equipment](https://investai-three.vercel.app/sectors/equipment)
-- [Foundry & manufacturing](https://investai-three.vercel.app/sectors/foundry)
-- [Memory & storage](https://investai-three.vercel.app/sectors/memory)
-- [Compute & custom silicon](https://investai-three.vercel.app/sectors/compute)
-- [Connectivity & optics](https://investai-three.vercel.app/sectors/connectivity)
-- [Packaging, test & yield](https://investai-three.vercel.app/sectors/test)
-- [Analog, embedded & power](https://investai-three.vercel.app/sectors/analog)
-- [Semiconductor sectors](https://investai-three.vercel.app/sectors)
-- [Research rankings](https://investai-three.vercel.app/rankings)
-- [Methodology](https://investai-three.vercel.app/methodology)
-- [Research data & API](https://investai-three.vercel.app/data)
-- [ACMR · ACM Research](https://investai-three.vercel.app/stocks/acmr)
-- [ADI · Analog Devices](https://investai-three.vercel.app/stocks/adi)
-- [AEHR · Aehr Test Systems](https://investai-three.vercel.app/stocks/aehr)
-- [ALAB · Astera Labs](https://investai-three.vercel.app/stocks/alab)
-- [AMAT · Applied Materials](https://investai-three.vercel.app/stocks/amat)
-- [AMD · Advanced Micro Devices](https://investai-three.vercel.app/stocks/amd)
-- [ASML · ASML Holding](https://investai-three.vercel.app/stocks/asml)
-- [AVGO · Broadcom](https://investai-three.vercel.app/stocks/avgo)
-- [CAMT · Camtek](https://investai-three.vercel.app/stocks/camt)
-- [COHR · Coherent](https://investai-three.vercel.app/stocks/cohr)
-- [CRDO · Credo Technology](https://investai-three.vercel.app/stocks/crdo)
-- [FORM · FormFactor](https://investai-three.vercel.app/stocks/form)
-- [GFS · GlobalFoundries](https://investai-three.vercel.app/stocks/gfs)
-- [INTC · Intel](https://investai-three.vercel.app/stocks/intc)
-- [KLAC · KLA](https://investai-three.vercel.app/stocks/klac)
-- [LITE · Lumentum](https://investai-three.vercel.app/stocks/lite)
-- [LRCX · Lam Research](https://investai-three.vercel.app/stocks/lrcx)
-- [MRVL · Marvell Technology](https://investai-three.vercel.app/stocks/mrvl)
-- [MU · Micron Technology](https://investai-three.vercel.app/stocks/mu)
-- [NVDA · NVIDIA](https://investai-three.vercel.app/stocks/nvda)
-- [NXPI · NXP Semiconductors](https://investai-three.vercel.app/stocks/nxpi)
-- [ONTO · Onto Innovation](https://investai-three.vercel.app/stocks/onto)
-- [PDFS · PDF Solutions](https://investai-three.vercel.app/stocks/pdfs)
-- [POET · POET Technologies](https://investai-three.vercel.app/stocks/poet)
-- [QCOM · Qualcomm](https://investai-three.vercel.app/stocks/qcom)
-- [SNDK · Sandisk](https://investai-three.vercel.app/stocks/sndk)
-- [TSM · Taiwan Semiconductor Manufacturing](https://investai-three.vercel.app/stocks/tsm)
-- [TXN · Texas Instruments](https://investai-three.vercel.app/stocks/txn)
-- [VICR · Vicor](https://investai-three.vercel.app/stocks/vicr)
-- [Research history](https://investai-three.vercel.app/history)
-- [Semiconductor Stock Screener & Conviction Scores](https://investai-three.vercel.app/stock-screen)
-- [Semiconductor Stock Prices & Market Indexes](https://investai-three.vercel.app/markets)
-- [AI Infrastructure Spending & Semiconductor Demand](https://investai-three.vercel.app/capital-flow)
-- [Semiconductor News & Research](https://investai-three.vercel.app/news)
-- [Semiconductor Supply Chain & Equipment Companies](https://investai-three.vercel.app/supply-chain)
-- [Long-Term Semiconductor Stocks & 10x Scenario Model](https://investai-three.vercel.app/long-term-research)
-- [Semiconductor Market Intelligence](https://investai-three.vercel.app/)
+## Research briefs
+
+- [Micron FY27 Q1 earnings](https://investai-three.vercel.app/data/v1/briefs/research/mu/fy2027-q1.md) — [HTML](https://investai-three.vercel.app/research/mu/fy2027-q1)
+- [Companies](https://investai-three.vercel.app/data/v1/briefs/stocks.md) — [HTML](https://investai-three.vercel.app/stocks)
+- [Fab equipment](https://investai-three.vercel.app/data/v1/briefs/sectors/equipment.md) — [HTML](https://investai-three.vercel.app/sectors/equipment)
+- [Foundry & manufacturing](https://investai-three.vercel.app/data/v1/briefs/sectors/foundry.md) — [HTML](https://investai-three.vercel.app/sectors/foundry)
+- [Memory & storage](https://investai-three.vercel.app/data/v1/briefs/sectors/memory.md) — [HTML](https://investai-three.vercel.app/sectors/memory)
+- [Compute & custom silicon](https://investai-three.vercel.app/data/v1/briefs/sectors/compute.md) — [HTML](https://investai-three.vercel.app/sectors/compute)
+- [Connectivity & optics](https://investai-three.vercel.app/data/v1/briefs/sectors/connectivity.md) — [HTML](https://investai-three.vercel.app/sectors/connectivity)
+- [Packaging, test & yield](https://investai-three.vercel.app/data/v1/briefs/sectors/test.md) — [HTML](https://investai-three.vercel.app/sectors/test)
+- [Analog, embedded & power](https://investai-three.vercel.app/data/v1/briefs/sectors/analog.md) — [HTML](https://investai-three.vercel.app/sectors/analog)
+- [Semiconductor sectors](https://investai-three.vercel.app/data/v1/briefs/sectors.md) — [HTML](https://investai-three.vercel.app/sectors)
+- [Research rankings](https://investai-three.vercel.app/data/v1/briefs/rankings.md) — [HTML](https://investai-three.vercel.app/rankings)
+- [Methodology](https://investai-three.vercel.app/data/v1/briefs/methodology.md) — [HTML](https://investai-three.vercel.app/methodology)
+- [Research data & API](https://investai-three.vercel.app/data/v1/briefs/data.md) — [HTML](https://investai-three.vercel.app/data)
+- [AI research desk](https://investai-three.vercel.app/data/v1/briefs/agents.md) — [HTML](https://investai-three.vercel.app/agents)
+- [Research history](https://investai-three.vercel.app/data/v1/briefs/history.md) — [HTML](https://investai-three.vercel.app/history)
+- [Semiconductor Stock Screener & Conviction Scores](https://investai-three.vercel.app/data/v1/briefs/stock-screen.md) — [HTML](https://investai-three.vercel.app/stock-screen)
+- [Semiconductor Stock Prices & Market Indexes](https://investai-three.vercel.app/data/v1/briefs/markets.md) — [HTML](https://investai-three.vercel.app/markets)
+- [AI Infrastructure Spending & Semiconductor Demand](https://investai-three.vercel.app/data/v1/briefs/capital-flow.md) — [HTML](https://investai-three.vercel.app/capital-flow)
+- [Semiconductor News & Research](https://investai-three.vercel.app/data/v1/briefs/news.md) — [HTML](https://investai-three.vercel.app/news)
+- [Semiconductor Supply Chain & Equipment Companies](https://investai-three.vercel.app/data/v1/briefs/supply-chain.md) — [HTML](https://investai-three.vercel.app/supply-chain)
+- [Long-Term Semiconductor Stocks & 10x Scenario Model](https://investai-three.vercel.app/data/v1/briefs/long-term-research.md) — [HTML](https://investai-three.vercel.app/long-term-research)
+- [Semiconductor Market Intelligence](https://investai-three.vercel.app/data/v1/briefs/overview.md) — [HTML](https://investai-three.vercel.app/)
+
+## Company briefs
+
+- [ACMR · ACM Research](https://investai-three.vercel.app/data/v1/briefs/stocks/acmr.md) — [HTML](https://investai-three.vercel.app/stocks/acmr)
+- [ADI · Analog Devices](https://investai-three.vercel.app/data/v1/briefs/stocks/adi.md) — [HTML](https://investai-three.vercel.app/stocks/adi)
+- [AEHR · Aehr Test Systems](https://investai-three.vercel.app/data/v1/briefs/stocks/aehr.md) — [HTML](https://investai-three.vercel.app/stocks/aehr)
+- [ALAB · Astera Labs](https://investai-three.vercel.app/data/v1/briefs/stocks/alab.md) — [HTML](https://investai-three.vercel.app/stocks/alab)
+- [AMAT · Applied Materials](https://investai-three.vercel.app/data/v1/briefs/stocks/amat.md) — [HTML](https://investai-three.vercel.app/stocks/amat)
+- [AMD · Advanced Micro Devices](https://investai-three.vercel.app/data/v1/briefs/stocks/amd.md) — [HTML](https://investai-three.vercel.app/stocks/amd)
+- [ASML · ASML Holding](https://investai-three.vercel.app/data/v1/briefs/stocks/asml.md) — [HTML](https://investai-three.vercel.app/stocks/asml)
+- [AVGO · Broadcom](https://investai-three.vercel.app/data/v1/briefs/stocks/avgo.md) — [HTML](https://investai-three.vercel.app/stocks/avgo)
+- [CAMT · Camtek](https://investai-three.vercel.app/data/v1/briefs/stocks/camt.md) — [HTML](https://investai-three.vercel.app/stocks/camt)
+- [COHR · Coherent](https://investai-three.vercel.app/data/v1/briefs/stocks/cohr.md) — [HTML](https://investai-three.vercel.app/stocks/cohr)
+- [CRDO · Credo Technology](https://investai-three.vercel.app/data/v1/briefs/stocks/crdo.md) — [HTML](https://investai-three.vercel.app/stocks/crdo)
+- [FORM · FormFactor](https://investai-three.vercel.app/data/v1/briefs/stocks/form.md) — [HTML](https://investai-three.vercel.app/stocks/form)
+- [GFS · GlobalFoundries](https://investai-three.vercel.app/data/v1/briefs/stocks/gfs.md) — [HTML](https://investai-three.vercel.app/stocks/gfs)
+- [INTC · Intel](https://investai-three.vercel.app/data/v1/briefs/stocks/intc.md) — [HTML](https://investai-three.vercel.app/stocks/intc)
+- [KLAC · KLA](https://investai-three.vercel.app/data/v1/briefs/stocks/klac.md) — [HTML](https://investai-three.vercel.app/stocks/klac)
+- [LITE · Lumentum](https://investai-three.vercel.app/data/v1/briefs/stocks/lite.md) — [HTML](https://investai-three.vercel.app/stocks/lite)
+- [LRCX · Lam Research](https://investai-three.vercel.app/data/v1/briefs/stocks/lrcx.md) — [HTML](https://investai-three.vercel.app/stocks/lrcx)
+- [MRVL · Marvell Technology](https://investai-three.vercel.app/data/v1/briefs/stocks/mrvl.md) — [HTML](https://investai-three.vercel.app/stocks/mrvl)
+- [MU · Micron Technology](https://investai-three.vercel.app/data/v1/briefs/stocks/mu.md) — [HTML](https://investai-three.vercel.app/stocks/mu)
+- [NVDA · NVIDIA](https://investai-three.vercel.app/data/v1/briefs/stocks/nvda.md) — [HTML](https://investai-three.vercel.app/stocks/nvda)
+- [NXPI · NXP Semiconductors](https://investai-three.vercel.app/data/v1/briefs/stocks/nxpi.md) — [HTML](https://investai-three.vercel.app/stocks/nxpi)
+- [ONTO · Onto Innovation](https://investai-three.vercel.app/data/v1/briefs/stocks/onto.md) — [HTML](https://investai-three.vercel.app/stocks/onto)
+- [PDFS · PDF Solutions](https://investai-three.vercel.app/data/v1/briefs/stocks/pdfs.md) — [HTML](https://investai-three.vercel.app/stocks/pdfs)
+- [POET · POET Technologies](https://investai-three.vercel.app/data/v1/briefs/stocks/poet.md) — [HTML](https://investai-three.vercel.app/stocks/poet)
+- [QCOM · Qualcomm](https://investai-three.vercel.app/data/v1/briefs/stocks/qcom.md) — [HTML](https://investai-three.vercel.app/stocks/qcom)
+- [SNDK · Sandisk](https://investai-three.vercel.app/data/v1/briefs/stocks/sndk.md) — [HTML](https://investai-three.vercel.app/stocks/sndk)
+- [TSM · Taiwan Semiconductor Manufacturing](https://investai-three.vercel.app/data/v1/briefs/stocks/tsm.md) — [HTML](https://investai-three.vercel.app/stocks/tsm)
+- [TXN · Texas Instruments](https://investai-three.vercel.app/data/v1/briefs/stocks/txn.md) — [HTML](https://investai-three.vercel.app/stocks/txn)
+- [VICR · Vicor](https://investai-three.vercel.app/data/v1/briefs/stocks/vicr.md) — [HTML](https://investai-three.vercel.app/stocks/vicr)

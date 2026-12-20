@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/nxpi",
   "json": "https://investai-three.vercel.app/data/v1/stocks/NXPI.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/nxpi.md",
   "latest_period": "Q3 2026",
   "coverage": "comparison",
   "missing": [

@@ -10,6 +10,7 @@
   "score": null,
   "url": "https://investai-three.vercel.app/stocks/gfs",
   "json": "https://investai-three.vercel.app/data/v1/stocks/GFS.json",
+  "markdown": "https://investai-three.vercel.app/data/v1/briefs/stocks/gfs.md",
   "latest_period": "Q3 2026",
   "coverage": "comparison",
   "missing": [
