@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Test the revenue growth, margin, share dilution and valuation required for a tenfold return over ten years. Compare ten semiconductor technology companies.">
+  <title>Long-Term Semiconductor Stocks &amp; 10x Scenario Model · SiliconScope</title>
+  <link rel="icon" href="/assets/silicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script>
+    try { if (localStorage.getItem('silicon-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+  </script>
+  <script defer src="/catalog.js"></script>
+  <script defer src="/site.js"></script>
+  <link rel="canonical" href="https://investai-three.vercel.app/long-term-research">
+  <link rel="alternate" type="application/rss+xml" title="SiliconScope research" href="/feed.xml">
+  <link rel="alternate" type="application/json" title="Research data" href="/market_feed.json">
+  <meta property="og:title" content="Long-Term Semiconductor Stocks &amp; 10x Scenario Model · SiliconScope">
+  <meta property="og:description" content="Test the revenue growth, margin, share dilution and valuation required for a tenfold return over ten years. Compare ten semiconductor technology companies.">
+  <meta property="og:url" content="https://investai-three.vercel.app/long-term-research">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://investai-three.vercel.app/long-term-research", "name": "Long-Term Semiconductor Stocks & 10x Scenario Model", "description": "Test the revenue growth, margin, share dilution and valuation required for a tenfold return over ten years. Compare ten semiconductor technology companies.", "dateModified": "2026-12-20T10:09:19+08:00"}</script>
+</head>
+<body>
+  <!-- Icons from Lucide. License in assets/lucide-license.txt -->
+  <svg aria-hidden="true" class="library" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-ArrowDownRight" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
+    <symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-Cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-Cpu" viewBox="0 0 24 24"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+    <symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-Gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+    <symbol id="i-Landmark" viewBox="0 0 24 24"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></symbol>
+    <symbol id="i-Layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+    <symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+    <symbol id="i-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-Server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+    <symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-Zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  </svg>
+  <a href="#content" class="skip">Skip to report</a>
+  <header class="header">
+    <div class="shell bar">
+      <a href="/" class="brand"><img src="/assets/silicon.svg" width="32" height="32" alt="">SiliconScope</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="/">Overview</a><a href="/stock-screen">Stock screen</a><a href="/stocks">Companies</a><a href="/sectors">Sectors</a>
+        <div class="more">
+          <button id="more-button" aria-controls="more-links" aria-expanded="false">Research <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"></use></svg></button>
+          <div id="more-links"><a href="/rankings">Rankings</a><a href="/history">History</a><a href="/markets">Markets</a><a href="/capital-flow">Capital flow</a><a href="/stock-screen#scores">Conviction scores</a><a href="/news">News &amp; research</a><a href="/supply-chain">Supply chain</a><a aria-current="page" href="/long-term-research">10x research</a><a href="/methodology">Methodology</a><a href="/data">Data &amp; API</a></div>
+        </div>
+      </nav>
+      <div class="actions">
+        <button class="search-open" aria-label="Search report" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><span>Search</span><kbd>⌘ K</kbd></button>
+        <button id="theme" aria-label="Switch theme" class="icon-button"><svg class="icon" aria-hidden="true"><use href="#i-Sun"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-Moon"></use></svg></button>
+        <button id="menu" aria-label="Toggle navigation" class="icon-button" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-Menu"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="content" tabindex="-1">
+    <section id="longterm" class="page shell report" data-label="Long-term 10x research">
+      <header class="page-head">
+        <div class="edition"><span><i></i>2026–2036</span><time datetime="2026-12-20">December 20, 2026</time></div>
+        <h1>Long-term 10x research</h1>
+        <p>A tenfold gain by December 2036 requires <strong>25.9% annual share price growth</strong>. Credo leads the shortlist with a 29.1% quarterly net margin. Onto Innovation and FormFactor need less sales growth for the same return. All three cases are speculative.</p>
+      </header>
+      <div class="jump" role="navigation" aria-label="Report sections"><a href="#candidates">Shortlist</a><a href="#evidence">10× model</a><a href="#comparison">All 10</a><a href="#trends">Trends</a></div>
+      <h3 id="candidates">Three stocks to investigate</h3>
+      <p class="thesis">We screened ten U.S.-listed suppliers at their December 18 closing prices. Each finalist reported a profit and generated cash after equipment purchases. All three grew quarterly revenue faster than the annual pace they would need to sustain for ten years.</p>
+      <p class="thesis">For comparison, we assume a 20% net margin in 2036, a valuation of 25× earnings and a share count that rises 2% each year. The 10× prices illustrate the arithmetic. We assign no probability to reaching them.</p>
+      <div class="cards-3 picks">
+        <article class="card pick" id="ten-CRDO">
+          <div class="ticker-row"><a class="ticker" href="/stocks/crdo" aria-label="CRDO company research">CRDO</a><span class="tag priority">#1 · Data center links</span></div>
+          <p class="kicker">Credo Technology · <a href="https://stockanalysis.com/stocks/crdo/history/">$102.41</a></p>
+          <dl class="pick-numbers"><div><dt>Sales growth needed</dt><dd>38.6%<small> / yr</small></dd></div><div><dt>10× share price</dt><dd>$1,024.10</dd></div></dl>
+          <p>Credo sells high-speed links between AI servers. Expanding from copper cables into optics could increase sales per rack.</p>
+          <p>Sales grew 101.5% to $540.2M in Q2 FY27. First-half operating cash less equipment purchases reached $204.8M, before $735.6M in acquisition spending.</p>
+          <p><strong>Risk.</strong> One end customer generated 51% of Q2 sales, up from 16% a year earlier. Delayed orders would hit revenue and margins.</p>
+          <p><strong>Next check.</strong> Look for Q3 sales of $645M–$655M and a lower share of revenue from the biggest buyer.</p>
+          <p class="pick-footer"><a class="model-link" data-model="CRDO" href="#evidence" aria-label="Model CRDO scenarios">Test assumptions <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"></use></svg></a></p>
+        </article>
+        <article class="card pick" id="ten-ONTO">
+          <div class="ticker-row"><a class="ticker" href="/stocks/onto" aria-label="ONTO company research">ONTO</a><span class="tag priority">#2 · Chip inspection</span></div>
+          <p class="kicker">Onto Innovation · <a href="https://stockanalysis.com/stocks/onto/history/">$188.37</a></p>
+          <dl class="pick-numbers"><div><dt>Sales growth needed</dt><dd>32.9%<small> / yr</small></dd></div><div><dt>10× share price</dt><dd>$1,883.70</dd></div></dl>
+          <p>Stacking more chips makes defects costlier. Manufacturers use Onto’s inspection and measurement systems to catch faults before assembly.</p>
+          <p>Q3 sales grew 87.8% to $409.7M. Net income was $46.8M after a $40.8M unrealized loss on the Rigaku investment.</p>
+          <p><strong>Risk.</strong> Nine-month operating cash fell from $233.3M to $166.6M. Convertible debt could dilute shareholders.</p>
+          <p><strong>Next check.</strong> Onto reported <a href="https://stockanalysis.com/stocks/onto/transcripts/730629-investor-day-2026/">a $1.5B backlog</a> on December 17. Track cash collection and Q4 sales against guidance of $430M–$450M.</p>
+          <p class="pick-footer"><a class="model-link" data-model="ONTO" href="#evidence" aria-label="Model ONTO scenarios">Test assumptions <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"></use></svg></a></p>
+        </article>
+        <article class="card pick" id="ten-FORM">
+          <div class="ticker-row"><a class="ticker" href="/stocks/form" aria-label="FORM company research">FORM</a><span class="tag priority">#3 · Wafer testing</span></div>
+          <p class="kicker">FormFactor · <a href="https://stockanalysis.com/stocks/form/history/">$84.20</a></p>
+          <dl class="pick-numbers"><div><dt>Sales growth needed</dt><dd>32.8%<small> / yr</small></dd></div><div><dt>10× share price</dt><dd>$842.00</dd></div></dl>
+          <p>FormFactor’s probe cards test chips before assembly. Server CPUs and networking drove a 44% increase in foundry and logic sales.</p>
+          <p>Q3 sales rose 38.4% to $280.5M. Nine-month operating cash less equipment purchases reached $146.6M.</p>
+          <p><strong>Risk.</strong> SK hynix and TSMC accounted for 33.5% of Q3 sales. Lower factory utilization would squeeze margins.</p>
+          <p><strong>Next check.</strong> Look for repeat photonics orders and Q4 sales within the $275M–$295M guidance range.</p>
+          <p class="pick-footer"><a class="model-link" data-model="FORM" href="#evidence" aria-label="Model FORM scenarios">Test assumptions <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"></use></svg></a></p>
+        </article>
+      </div>
+      <p class="thesis"><strong>Why this order?</strong> Credo more than doubled sales while remaining profitable. Onto grew faster than FormFactor at a similar required pace. Astera Labs grew 154%, yet its starting valuation means the company would need $107.98B in annual sales to reach a 10× price. <a href="#case-ALAB">Compare Astera</a></p>
+      <h3 id="evidence">What would it take to reach 10×?</h3>
+      <p class="thesis">At 20% annual sales growth, the starting assumptions put Credo at 2.37× its December 18 price, Onto at 3.59× and FormFactor at 3.62×. In the faster scenario, those figures rise to 7.90×, 11.99× and 12.09×. All three lose value in the slower scenario.</p>
+      <form class="ten-model panel" data-close-label="Dec 18" hidden>
+        <div class="model-controls">
+          <div class="model-top"><label for="ten-stock">Company</label><button type="reset">Reset assumptions</button></div>
+          <select id="ten-stock" name="company">
+              <option data-price="102.41" data-sales="1863.207000" data-shares="195.283000" value="CRDO">CRDO · Credo Technology</option>
+              <option data-price="188.37" data-sales="1311.692000" data-shares="49.256000" value="ONTO">ONTO · Onto Innovation</option>
+              <option data-price="84.20" data-sales="980.096000" data-shares="81.681887" value="FORM">FORM · FormFactor</option>
+              <option data-price="41.53" data-sales="1136.299000" data-shares="73.629630" value="ACMR">ACMR · ACM Research</option>
+              <option data-price="57.04" data-sales="72.039000" data-shares="33.520000" value="AEHR">AEHR · Aehr Test Systems</option>
+              <option data-price="240.62" data-sales="1556.243000" data-shares="184.077000" value="ALAB">ALAB · Astera Labs</option>
+              <option data-price="92.51" data-sales="544.320000" data-shares="51.498000" value="CAMT">CAMT · Camtek</option>
+              <option data-price="38.52" data-sales="252.396000" data-shares="42.976000" value="PDFS">PDFS · PDF Solutions</option>
+              <option data-price="4.29" data-sales="2.440603" data-shares="173.686306" value="POET">POET · POET Technologies</option>
+              <option data-price="145.01" data-sales="560.699000" data-shares="47.609000" value="VICR">VICR · Vicor</option>
+          </select>
+          <div class="ten-presets" role="group" aria-label="Scenario assumptions">
+            <button type="button" data-assumptions="10,12,18,3" aria-pressed="false">Slower</button>
+            <button type="button" data-assumptions="20,20,25,2" aria-pressed="true">Starting case</button>
+            <button type="button" data-assumptions="30,25,30,2" aria-pressed="false">Faster</button>
+          </div>
+          <div class="model-sliders">
+            <label class="model-slider"><span>Annual sales growth<span data-readout="growth">20%</span></span>
+              <input type="range" name="growth" min="-5" max="100" step="1" value="20" data-unit="%" aria-label="Annual sales growth">
+            </label>
+            <label class="model-slider"><span>2036 net margin<span data-readout="margin">20%</span></span>
+              <input type="range" name="margin" min="5" max="45" step="1" value="20" data-unit="%" aria-label="2036 net margin">
+            </label>
+            <label class="model-slider"><span>2036 price / earnings<span data-readout="pe">25×</span></span>
+              <input type="range" name="pe" min="10" max="50" step="1" value="25" data-unit="×" aria-label="2036 price / earnings">
+            </label>
+            <label class="model-slider"><span>Annual share growth<span data-readout="dilution">2%</span></span>
+              <input type="range" name="dilution" min="-2" max="8" step="0.5" value="2" data-unit="%" aria-label="Annual share growth">
+            </label>
+          </div>
+        </div>
+        <div class="model-result">
+          <div class="model-top"><strong id="ten-name"></strong><span id="ten-close"></span></div>
+          <dl class="model-outcomes" aria-live="polite" aria-atomic="true">
+            <div><dt>2036 price</dt><dd id="ten-price"></dd></div>
+            <div><dt>Price multiple</dt><dd id="ten-return"></dd></div>
+            <div><dt>Sales growth for 10×</dt><dd id="ten-needed"></dd></div>
+          </dl>
+          <div class="ten-legend"><span>Sales scenario</span><span>Sales needed for 10×</span></div>
+          <svg id="ten-chart" aria-hidden="true"></svg>
+          <p class="model-note" id="ten-note"></p>
+        </div>
+      </form>
+      <details class="model-method">
+        <summary>Calculation and limitations</summary>
+        <p>We compound the last four full quarters of sales and the starting share count separately for ten years. Projected price equals annual sales times net margin times the earnings multiple, divided by the resulting shares. To find required sales, multiply the 10× price by those shares and divide by the margin and earnings multiple.</p>
+        <p>For Credo, a 25% margin and 30× earnings lower the annual sales growth requirement from 38.6% to 33.1% at 2% annual dilution. With 10% sales growth, a 12% margin, 18× earnings and 3% dilution, Credo falls to $39.77, a 61.2% loss. The faster scenario assumes 30% annual sales growth, a 25% margin, 30× earnings and 2% annual share growth.</p>
+        <p>The model assumes positive profits by 2036 and excludes dividends, taxes and trading costs. It cannot capture business failure, a complete loss of capital or the timing of future financing. The table below always uses the starting assumptions.</p>
+      </details>
+      <h3 id="comparison">All ten companies</h3>
+      <p class="thesis">The table starts with the lowest annual sales growth required for a 10× share price. ACM Research needs the least growth, but its four-quarter net margin of 10.2% would have to nearly double to reach the assumed 20%.</p>
+      <p class="thesis"><strong>How much does dilution matter?</strong> If shares increase 2% a year, the company needs 21.9% more sales after ten years than it would with a flat share count. For Credo that raises the sales requirement from $40.00B to $48.76B.</p>
+      <p class="thesis"><strong>Could the market support those sales?</strong> If Credo captured 20% of its market in 2036, customers would have to spend $243.79B across all suppliers. We divide required sales by 20% to estimate the minimum market at that share. Actual market size and share in 2036 remain uncertain.</p>
+      <div class="table-wrap ten-table"><table aria-label="Tenfold share price scenarios by required sales growth"><thead><tr><th scope="col">Stock &amp; close</th><th scope="col">4-quarter sales &amp; shares</th><th scope="col">10× price</th><th scope="col">2036 sales needed</th><th scope="col">Market at 20% share</th><th scope="col">What matters</th></tr></thead><tbody>
+        <tr id="case-ACMR">
+          <td data-label="Company"><strong><a href="/stocks/acmr">ACMR</a></strong><small>ACM Research</small><a href="https://stockanalysis.com/stocks/acmr/history/" aria-label="ACMR December 18 close $41.53">$41.53</a></td>
+          <td data-label="4-quarter sales &amp; shares">$1.14B<small>Q3 2026 sales +36.6% YoY</small><small>73.63M starting shares</small></td>
+          <td data-label="10× price">$415.30<small><a class="model-link" data-model="ACMR" href="#evidence" aria-label="Test ACMR assumptions">Model ACMR</a></small></td>
+          <td data-label="2036 sales needed"><strong>$7.45B</strong><small>20.7% a year</small><small>$6.12B with no dilution</small></td>
+          <td data-label="Market at 20% share">$37.27B</td>
+          <td data-label="What matters">Cleaning and plating tools benefit from more complex manufacturing. This stock has the lowest required sales growth. Operations used $106.3M in nine months. Two subsidiaries face U.S. export restrictions and nearly all revenue comes from mainland China.<p class="doc-links"><a href="https://www.sec.gov/Archives/edgar/data/1680062/000162828026070600/acmr-q32026xearningsreleas.htm">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm">10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm">10-K</a></p></td>
+        </tr>
+        <tr id="case-PDFS">
+          <td data-label="Company"><strong><a href="/stocks/pdfs">PDFS</a></strong><small>PDF Solutions</small><a href="https://stockanalysis.com/stocks/pdfs/history/" aria-label="PDFS December 18 close $38.52">$38.52</a></td>
+          <td data-label="4-quarter sales &amp; shares">$252.4M<small>Q3 2026 sales +20% YoY</small><small>42.98M starting shares</small></td>
+          <td data-label="10× price">$385.20<small><a class="model-link" data-model="PDFS" href="#evidence" aria-label="Test PDFS assumptions">Model PDFS</a></small></td>
+          <td data-label="2036 sales needed"><strong>$4.04B</strong><small>31.9% a year</small><small>$3.31B with no dilution</small></td>
+          <td data-label="Market at 20% share">$20.18B</td>
+          <td data-label="What matters">Its Aurora software could help chipmakers trace defects across plants. Four-quarter net margin was just 6.3%. Equipment spending absorbed essentially all operating cash.<p class="doc-links"><a href="https://www.pdf.com/resources/pdf-solutions-reports-third-quarter-2026-financial-results/">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/1120914/000143774926035296/pdfs20260930_10q.htm">10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1120914/000143774926013942/pdfs20260429_ars.pdf#page=59">10-K</a> · <a href="https://www.pdf.com/resources/introducing-exensio-aurora-pdf-solutions-unveils-highly-scalable-architecture-for-exensio-analytics/">Aurora</a></p></td>
+        </tr>
+        <tr id="case-FORM">
+          <td data-label="Company"><strong><a href="/stocks/form">FORM</a></strong><small>FormFactor</small><a href="https://stockanalysis.com/stocks/form/history/" aria-label="FORM December 18 close $84.20">$84.20</a></td>
+          <td data-label="4-quarter sales &amp; shares">$980.1M<small>Q3 2026 sales +38.4% YoY</small><small>81.68M starting shares</small></td>
+          <td data-label="10× price">$842.00<small><a class="model-link" data-model="FORM" href="#evidence" aria-label="Test FORM assumptions">Model FORM</a></small></td>
+          <td data-label="2036 sales needed"><strong>$16.77B</strong><small>32.8% a year</small><small>$13.76B with no dilution</small></td>
+          <td data-label="Market at 20% share">$83.84B</td>
+          <td data-label="What matters">Management estimated a $4.5B served market in 2030. The 2036 sales requirement is 3.7 times that figure. FormFactor would need to enter new markets or see exceptionally rapid expansion.<p class="doc-links"><a href="https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/ex9901-earningsreleasexq326.htm">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm">10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1039399/000103939926000009/form-20251227.htm">10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1039399/000103939926000047/forms3-2026teradynepipe.htm">S-3</a> · <a href="https://investors.formfactor.com/static-files/cbc7f037-4343-418d-be7b-d44f8a161dad#page=53">Investor day</a></p></td>
+        </tr>
+        <tr id="case-ONTO">
+          <td data-label="Company"><strong><a href="/stocks/onto">ONTO</a></strong><small>Onto Innovation</small><a href="https://stockanalysis.com/stocks/onto/history/" aria-label="ONTO December 18 close $188.37">$188.37</a></td>
+          <td data-label="4-quarter sales &amp; shares">$1.31B<small>Q3 2026 sales +87.8% YoY</small><small>49.26M starting shares</small></td>
+          <td data-label="10× price">$1,883.70<small><a class="model-link" data-model="ONTO" href="#evidence" aria-label="Test ONTO assumptions">Model ONTO</a></small></td>
+          <td data-label="2036 sales needed"><strong>$22.62B</strong><small>32.9% a year</small><small>$18.56B with no dilution</small></td>
+          <td data-label="Market at 20% share">$113.10B</td>
+          <td data-label="What matters">At its December 17 investor day, Onto modeled up to $4B in annual sales without setting a date. Reaching $22.62B would take 5.7 times that amount. Convertible notes due in 2031 carried a $1.47B balance and could dilute shareholders.<p class="doc-links"><a href="https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-ex99_1.htm">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/704532/000119312526453859/onto-20260930.htm">10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm">10-K</a> · <a href="https://stockanalysis.com/stocks/onto/transcripts/730629-investor-day-2026/">Investor day</a></p></td>
+        </tr>
+        <tr id="case-CAMT">
+          <td data-label="Company"><strong><a href="/stocks/camt">CAMT</a></strong><small>Camtek</small><a href="https://stockanalysis.com/stocks/camt/history/" aria-label="CAMT December 18 close $92.51">$92.51</a></td>
+          <td data-label="4-quarter sales &amp; shares">$544.3M<small>Q3 2026 sales +28% YoY</small><small>51.50M starting shares</small></td>
+          <td data-label="10× price">$925.10<small><a class="model-link" data-model="CAMT" href="#evidence" aria-label="Test CAMT assumptions">Model CAMT</a></small></td>
+          <td data-label="2036 sales needed"><strong>$11.61B</strong><small>35.8% a year</small><small>$9.53B with no dilution</small></td>
+          <td data-label="Market at 20% share">$58.07B</td>
+          <td data-label="What matters">More inspection steps for advanced packaging helped sales rise 28% in Q3. Receivables rose to $166.2M from $90.8M at year-end. China accounted for 49% of 2025 sales.<p class="doc-links"><a href="https://cdn.camtek.com/wp-content/uploads/Q32026.pdf#page=6">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm">6-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm">20-F</a></p></td>
+        </tr>
+        <tr id="case-CRDO">
+          <td data-label="Company"><strong><a href="/stocks/crdo">CRDO</a></strong><small>Credo Technology</small><a href="https://stockanalysis.com/stocks/crdo/history/" aria-label="CRDO December 18 close $102.41">$102.41</a></td>
+          <td data-label="4-quarter sales &amp; shares">$1.86B<small>Q2 FY27 sales +101.5% YoY</small><small>195.28M starting shares</small></td>
+          <td data-label="10× price">$1,024.10<small><a class="model-link" data-model="CRDO" href="#evidence" aria-label="Test CRDO assumptions">Model CRDO</a></small></td>
+          <td data-label="2036 sales needed"><strong>$48.76B</strong><small>38.6% a year</small><small>$40.00B with no dilution</small></td>
+          <td data-label="Market at 20% share">$243.79B</td>
+          <td data-label="What matters">Diluted shares rose 4.1% year over year, faster than the model’s assumed 2% per year.<p class="doc-links"><a href="https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm">10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm">10-K</a></p></td>
+        </tr>
+        <tr id="case-VICR">
+          <td data-label="Company"><strong><a href="/stocks/vicr">VICR</a></strong><small>Vicor</small><a href="https://stockanalysis.com/stocks/vicr/history/" aria-label="VICR December 18 close $145.01">$145.01</a></td>
+          <td data-label="4-quarter sales &amp; shares">$560.7M<small>Q3 2026 sales +78.5% YoY</small><small>47.61M starting shares</small></td>
+          <td data-label="10× price">$1,450.10<small><a class="model-link" data-model="VICR" href="#evidence" aria-label="Test VICR assumptions">Model VICR</a></small></td>
+          <td data-label="2036 sales needed"><strong>$16.83B</strong><small>40.5% a year</small><small>$13.81B with no dilution</small></td>
+          <td data-label="Market at 20% share">$84.16B</td>
+          <td data-label="What matters">Vicor licensed vertical power delivery technology to a large cloud provider effective January 2027. The deal value is undisclosed. Royalties made up 33.8% of Q3 sales. A $43.6M tax benefit in late 2025 inflated four-quarter profit.<p class="doc-links"><a href="https://www.sec.gov/Archives/edgar/data/751978/000119312526425697/d153882dex991.htm">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm">10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/751978/000119312526085102/vicr-20251231.htm">10-K</a> · <a href="https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/">800V</a> · <a href="https://www.vicorpower.com/press-room/2026/vicor-announces-new-vpd-license">License</a></p></td>
+        </tr>
+        <tr id="case-AEHR">
+          <td data-label="Company"><strong><a href="/stocks/aehr">AEHR</a></strong><small>Aehr Test Systems</small><a href="https://stockanalysis.com/stocks/aehr/history/" aria-label="AEHR December 18 close $57.04">$57.04</a></td>
+          <td data-label="4-quarter sales &amp; shares">$72.0M<small>Q1 FY27 sales +200% YoY</small><small>33.52M starting shares</small></td>
+          <td data-label="10× price">$570.40<small><a class="model-link" data-model="AEHR" href="#evidence" aria-label="Test AEHR assumptions">Model AEHR</a></small></td>
+          <td data-label="2036 sales needed"><strong>$4.66B</strong><small>51.7% a year</small><small>$3.82B with no dilution</small></td>
+          <td data-label="Market at 20% share">$23.31B</td>
+          <td data-label="What matters">OpenLight placed its first production order for photonics testing. A repeat order would strengthen the case. Two customers made up 72.6% of quarterly sales. Operations used $6.1M over the four full quarters.<p class="doc-links"><a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426009385/aehr_ex991.htm">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm">10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm">10-K</a> · <a href="https://www.aehr.com/2026/12/aehr-test-systems-receives-first-fox-xp-production-wafer-level-burn-in-order-from-openlight-photonics/">OpenLight</a></p></td>
+        </tr>
+        <tr id="case-ALAB">
+          <td data-label="Company"><strong><a href="/stocks/alab">ALAB</a></strong><small>Astera Labs</small><a href="https://stockanalysis.com/stocks/alab/history/" aria-label="ALAB December 18 close $240.62">$240.62</a></td>
+          <td data-label="4-quarter sales &amp; shares">$1.56B<small>Q3 2026 sales +154% YoY</small><small>184.08M starting shares</small></td>
+          <td data-label="10× price">$2,406.20<small><a class="model-link" data-model="ALAB" href="#evidence" aria-label="Test ALAB assumptions">Model ALAB</a></small></td>
+          <td data-label="2036 sales needed"><strong>$107.98B</strong><small>52.8% a year</small><small>$88.59B with no dilution</small></td>
+          <td data-label="Market at 20% share">$539.92B</td>
+          <td data-label="What matters">Scorpio switches became the largest product line as sales grew 154% in Q3. One direct buyer accounted for 53% of Q3 sales. The valuation also requires unusually large future sales.<p class="doc-links"><a href="https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/q326exhibit991.htm">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm">10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm">10-K</a></p></td>
+        </tr>
+        <tr id="case-POET">
+          <td data-label="Company"><strong><a href="/stocks/poet">POET</a></strong><small>POET Technologies</small><a href="https://stockanalysis.com/stocks/poet/history/" aria-label="POET December 18 close $4.29">$4.29</a></td>
+          <td data-label="4-quarter sales &amp; shares">$2.44M<small>Q3 2026 sales +244% YoY</small><small>173.69M starting shares</small></td>
+          <td data-label="10× price">$42.90<small><a class="model-link" data-model="POET" href="#evidence" aria-label="Test POET assumptions">Model POET</a></small></td>
+          <td data-label="2036 sales needed"><strong>$1.82B</strong><small>93.7% a year</small><small>$1.49B with no dilution</small></td>
+          <td data-label="Market at 20% share">$9.08B</td>
+          <td data-label="What matters">Optical engines could connect more AI servers if samples move to volume production. Q3 sales reached just $1.03M against a $7.56M loss. An unusually small revenue base makes percentage growth misleading.<p class="doc-links"><a href="https://www.sec.gov/Archives/edgar/data/1437424/000117184326007469/exh_991.htm">Results</a> · <a href="https://www.sec.gov/Archives/edgar/data/1437424/000149315226051994/ex99-1.htm">6-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1437424/000149315226014253/form20-f.htm">20-F</a></p></td>
+        </tr>
+      </tbody></table></div>
+      <p class="thesis">Sales cover the last four full reported quarters. Required sales and market sizes assume 2% annual share growth unless stated otherwise. Aehr’s separate four-week fiscal transition is excluded. Starting shares use quarterly diluted averages, except for loss-making POET, which uses basic shares. FormFactor includes the additional 2,234,887 shares sold to Teradyne on November 9. Actual dilution may differ.</p>
+      <h3 id="trends">Technology trends to watch</h3>
+      <div class="ten-trends panel">
+        <div><h4>Server connections</h4><p>Copper cables compete with optical links over short distances. Credo can sell both, but customers can switch suppliers as designs change.</p><p><a href="https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/">ServeTheHome</a></p></div>
+        <div><h4>Packaging and test</h4><p>SEMI forecasts $17.7B in worldwide test equipment sales for 2026. This broad category includes tools beyond any one supplier’s reach. FormFactor estimates a $4.5B market for its own products in 2030.</p><p><a href="https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports">SEMI</a> · <a href="https://investors.formfactor.com/static-files/cbc7f037-4343-418d-be7b-d44f8a161dad#page=53">FormFactor</a></p></div>
+        <div><h4>Yield and power</h4><p>PDF Solutions needs more factories to pay for yield analytics. Vicor needs its new license to produce recurring royalties. Both outcomes are difficult to infer from one quarter.</p><p><a href="https://www.vicorpower.com/press-room/2026/vicor-announces-new-vpd-license">Vicor</a> · <a href="https://www.pdf.com/resources/introducing-exensio-aurora-pdf-solutions-unveils-highly-scalable-architecture-for-exensio-analytics/">PDF Solutions</a></p></div>
+      </div>
+    </section>
+
+</main>
+  <footer class="shell footer">
+    <div class="credits">
+      <a href="/" class="brand"><img src="/assets/silicon.svg" width="24" height="24" alt="">SiliconScope</a>
+      <span>December 20, 2026 · Shanghai &nbsp; / &nbsp; U.S. close December 18</span>
+      <a href="/history">History</a><a href="/methodology">Methodology</a><a href="/data">Data &amp; API</a><a href="/feed.xml">RSS</a>
+    </div>
+    <div class="disclaimer">
+<strong>Educational information only. Not financial advice.</strong>
+        The dashboard is a research artifact based on public sources and SEC filings available during this run. Scores are ordinal research judgments, not calibrated probabilities, price targets, or backtested alpha. Point-in-time consensus history, transaction costs, walk-forward validation, and similar-event samples are required before treating the framework as a quantitative trading strategy. It does not consider personal risk tolerance, tax status, liquidity needs, or portfolio concentration. Verify all data before trading.
+      </div>
+  </footer>
+  <dialog id="search-dialog" aria-label="Search the report">
+    <div class="search-bar"><svg class="icon" aria-hidden="true"><use href="#i-Search"></use></svg><input type="search" id="query" aria-label="Search" placeholder="Search stocks and research" autocomplete="off" autofocus>
+      <button class="icon-button close" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#i-X"></use></svg></button>
+    </div>
+    <div class="results"></div>
+  </dialog>
+</body>
+</html>

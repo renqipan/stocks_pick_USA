@@ -58,22 +58,21 @@ function markSection() {
 window.addEventListener('scroll', markSection, {passive: true});
 window.addEventListener('resize', markSection);
 
-// The links and all of the research remain usable as a single document without JS.
+// Resolve bookmarks created before each research section had its own URL.
 function navigate() {
   if (!pages.length) return;
-  let target = document.getElementById(location.hash.slice(1)) || $('#top');
+  const id = location.hash.slice(1);
+  if ($('#top') && Object.hasOwn(window.legacyReports || {}, id)) {
+    location.replace(window.legacyReports[id]);
+    return;
+  }
+  const current = pages[0];
+  let target = document.getElementById(id) || current;
   if (target.matches('.score-view')) {
     showComparison(scoreControls.find(button => button.getAttribute('aria-controls') === target.id));
     target = $('#scores');
   }
   if (target.id === 'content') return;
-  const current = target.closest('.page') || $('#top');
-  pages.forEach(page => { page.hidden = current !== page; });
-  for (const link of $$('nav a')) {
-    if (link.hash === '#' + current.id) link.setAttribute('aria-current', 'page');
-    else link.removeAttribute('aria-current');
-  }
-  document.title = (current.id === 'top' ? 'Semiconductor Market Intelligence' : current.dataset.label) + ' · SiliconScope';
   closeMenus();
   sectionLinks = Array.from(current.querySelectorAll('.jump a'), link => ({link, section: $(link.hash)}));
   if (target.matches('details')) target.open = true;
@@ -114,7 +113,10 @@ if (scoreFilter) {
 }
 
 // Report search uses the same text and tickers as the visible report.
-const catalog = [...(window.researchCatalog || [])];
+const catalog = (window.researchCatalog || []).map(item => {
+  const [path, anchor] = item.hash.split('#');
+  return path === location.pathname && anchor ? {...item, hash: '#' + anchor} : item;
+});
 const companies = new Map(catalog.filter(item => item.group === 'Company')
   .map(item => [item.title.split(' · ')[0], item]));
 function symbols(term) {
@@ -126,25 +128,10 @@ function entry(el, title, group, extra = '') {
   catalog.push({title, group, hash: '#' + el.id,
     terms: (title + ' ' + group + ' ' + extra).toLowerCase()});
 }
-for (const page of pages) entry(page, page.dataset.label, 'Section');
 for (const story of $$('.story')) {
   entry(story, story.querySelector('.headline').textContent, 'Latest updates', story.textContent);
 }
-for (const row of $$('#today tr[id]')) {
-  const symbol = row.querySelector('strong').textContent;
-  entry(row, symbol + ' · ' + row.querySelector('small').textContent, 'Stock screen', row.textContent);
-}
 for (const heading of $$('.jump ~ h3')) entry(heading, heading.textContent, heading.closest('.page').dataset.label);
-for (const card of $$('.quote-card')) entry(card, card.querySelector('a').textContent, 'Market prices', card.textContent);
-for (const card of $$('.news-card')) entry(card, card.querySelector('h3').textContent, 'News & research', card.textContent);
-for (const row of $$('#chain tbody tr, #capital tbody tr, #longterm tbody tr, .index-table tbody tr')) {
-  entry(row, row.cells[0].textContent, row.closest('.page').dataset.label, row.textContent);
-}
-for (const card of $$('#longterm .card')) entry(card, card.querySelector('.ticker').textContent, '10x research', card.textContent);
-for (const review of $$('.stock-review')) {
-  const ticker = review.querySelector('summary strong').textContent;
-  entry(review, ticker + ' · ' + review.querySelector('.review-title').textContent, 'Conviction scores', review.textContent);
-}
 
 window.addEventListener('hashchange', navigate);
 navigate();

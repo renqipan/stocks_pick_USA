@@ -235,7 +235,7 @@ summary::-webkit-details-marker { display: none; }
 /* Research pages */
 .report { padding: 48px 0 8px; }
 .page-head { margin-bottom: 30px; }
-.page-head h2 { font-size: clamp(32px,4vw,50px); letter-spacing: -.052em; margin: 12px 0; }
+.page-head h1 { line-height: 1.2; font-weight: 610; font-size: clamp(32px,4vw,50px); letter-spacing: -.052em; margin: 12px 0; }
 .page-head > p { max-width: 800px; font-size: 16px; }
 .report > h3 { margin: 36px 0 16px; font-size: 22px; }
 .jump {

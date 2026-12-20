@@ -1,15 +1,17 @@
 """Verify static navigation, discovery metadata and the published research snapshot."""
 import json
+import re
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
+from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://investai-three.vercel.app'
-links = []
-targets = {}
+HOST = urlsplit(SITE).netloc
+BLOCKED = re.compile(r'(?:^|[,\s])(?:noindex|none)(?:[,\s]|$)', re.I)
 
 
 class Document(HTMLParser):
@@ -18,49 +20,116 @@ class Document(HTMLParser):
         self.path = path
         self.headings = 0
         self.canonical = []
+        self.in_head = self.in_title = False
+        self.titles = []
+        self.descriptions = []
+        self.links = []
+        self.outbound = set()
         self.ids = []
         self.schema = False
         self.structured = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        rel = (attrs.get('rel') or '').lower().split()
+        if tag == 'head':
+            self.in_head = True
+        if tag == 'title' and self.in_head:
+            self.in_title = True
+            self.titles.append('')
+        if tag == 'meta':
+            name = (attrs.get('name') or '').strip().lower()
+            content = attrs.get('content') or ''
+            if self.in_head and name == 'description':
+                self.descriptions.append(content)
+            if name in ('robots', 'googlebot'):
+                assert not BLOCKED.search(content), (self.path, name, content)
         if 'id' in attrs:
             self.ids.append(attrs['id'])
         if tag == 'h1':
             self.headings += 1
-        if tag == 'link' and attrs.get('rel') == 'canonical':
+        if self.in_head and tag == 'link' and 'canonical' in rel:
             self.canonical.append(attrs['href'])
         if tag == 'script' and attrs.get('type') == 'application/ld+json':
             self.schema = True
         for key in ['href','src']:
-            if key in attrs:
-                links.append((self.path,urlsplit(urljoin(SITE+self.path,attrs[key]))))
+            if attrs.get(key):
+                url = urlsplit(urljoin(SITE+self.path, attrs[key]))
+                self.links.append((self.path, url))
+                if tag == 'a' and key == 'href' and 'nofollow' not in rel and url.netloc == HOST:
+                    self.outbound.add(url.path or '/')
 
     def handle_data(self, data):
+        if self.in_title:
+            self.titles[-1] += data
         if self.schema:
             self.structured.append(json.loads(data))
 
     def handle_endtag(self, tag):
+        if tag == 'head':
+            self.in_head = False
+        if tag == 'title':
+            self.in_title = False
         if tag == 'script':
             self.schema = False
 
 
 def check():
-    urls = ET.parse(ROOT/'sitemap.xml').findall('.//{*}loc')
+    robots = RobotFileParser()
+    robots.parse((ROOT/'robots.txt').read_text().splitlines())
+    sitemap = SITE + '/sitemap.xml'
+    assert sitemap in (robots.site_maps() or []), 'Missing production Sitemap in robots.txt'
+    assert robots.can_fetch('Googlebot', sitemap), 'Sitemap disallowed for Googlebot'
+    ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+    tree = ET.parse(ROOT/'sitemap.xml')
+    assert tree.getroot().tag == ns+'urlset', 'Expected an XML sitemap'
+    urls = tree.findall(ns+'url/'+ns+'loc')
+    targets, outbound, links = {}, {}, []
+    metadata = {'title': {}, 'description': {}}
     for loc in urls:
         path = urlsplit(loc.text).path
-        assert loc.text == SITE+path and path not in targets
+        assert path.startswith('/') and loc.text == SITE+path and path not in targets, loc.text
+        assert path == '/' or not path.endswith(('/', '.html')), ('Noncanonical URL', path)
+        assert robots.can_fetch('Googlebot', loc.text), ('Googlebot blocked', path)
         page = ROOT/('index.html' if path=='/' else path[1:]+'.html')
         doc = Document(path)
         doc.feed(page.read_text())
+        doc.close()
         assert doc.canonical == [loc.text] and doc.headings == 1, path
+        for key, values in [('title', doc.titles), ('description', doc.descriptions)]:
+            assert len(values) == 1 and values[0].strip(), ('Missing or repeated', key, path)
+            normalized = ' '.join(values[0].casefold().split())
+            previous = metadata[key].get(normalized)
+            assert previous is None, ('Duplicate', key, previous, path)
+            metadata[key][normalized] = path
         assert doc.structured[0]['url'] == loc.text
         assert len(doc.ids) == len(set(doc.ids)), (path,Counter(doc.ids).most_common(3))
         targets[path] = set(doc.ids)
+        outbound[path] = doc.outbound
+        links.extend(doc.links)
+    assert '/' in targets, 'Homepage missing from sitemap'
+    # Cover the site's catch-all Vercel header and any exact page overrides.
+    for rule in json.loads((ROOT/'vercel.json').read_text()).get('headers', []):
+        if rule['source'] in targets or rule['source'] in ('/(.*)', '/:path*', '/*'):
+            for header in rule['headers']:
+                if header['key'].lower() == 'x-robots-tag':
+                    assert not BLOCKED.search(header['value']), (rule['source'], header)
+    # Only follow real anchors. Catalog entries, canonical tags and feed links
+    # cannot demonstrate that a page is reachable from the homepage.
+    reached = {'/'}
+    queue = ['/']
+    while queue:
+        for neighbor in outbound[queue.pop()]:
+            if neighbor in targets and neighbor not in reached:
+                reached.add(neighbor)
+                queue.append(neighbor)
+    assert reached == set(targets), ('Orphan pages', sorted(set(targets) - reached))
     for source, url in links:
-        if url.hostname != urlsplit(SITE).hostname:
+        if url.hostname != HOST:
             continue
-        path = url.path
+        path = url.path or '/'
+        assert url.scheme == 'https' and url.netloc == HOST, (source, url)
+        assert not path.endswith('.html'), ('Use clean internal URLs', source, path)
         assert path in targets or (ROOT/path.lstrip('/')).is_file(), (source,path)
         if url.fragment and path in targets:
             assert url.fragment in targets[path], (source,path,url.fragment)

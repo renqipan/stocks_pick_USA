@@ -3,7 +3,7 @@ import json
 import re
 from datetime import date, datetime
 from email.utils import format_datetime
-from html import escape as esc
+from html import escape as esc, unescape
 from pathlib import Path
 from statistics import median
 
@@ -16,6 +16,21 @@ V = 'data/v1/'
 TOOLS = ROOT / 'tools'
 EVENT = V + 'events/MU/FY27Q1/r1.json'
 ARTICLE = '/research/mu/fy2027-q1'
+REPORTS = {
+    'today': ('/stock-screen', 'Semiconductor Stock Screener & Conviction Scores',
+              'Review valuations, earnings, cash conversion and entry criteria for 12 U.S.-listed semiconductor stocks. Inspect the six factors behind each score.'),
+    'prices': ('/markets', 'Semiconductor Stock Prices & Market Indexes',
+               'Compare closing prices and daily changes for chip companies, SOXX and SPY alongside the PHLX Semiconductor Index, Nasdaq Composite and S&P 500.'),
+    'capital': ('/capital-flow', 'AI Infrastructure Spending & Semiconductor Demand',
+                'Trace capital spending from cloud providers to data centers, chip designers, equipment makers and memory suppliers. Compare plans with reported cash flow.'),
+    'news': ('/news', 'Semiconductor News & Research',
+             'Read dated semiconductor industry updates with sources, company filings and the investment implications of chip demand, export policy and capacity changes.'),
+    'chain': ('/supply-chain', 'Semiconductor Supply Chain & Equipment Companies',
+              'Explore the U.S.-listed companies supplying fabrication equipment, memory, packaging, testing, optical links and power for AI infrastructure.'),
+    'longterm': ('/long-term-research', 'Long-Term Semiconductor Stocks & 10x Scenario Model',
+                 'Test the revenue growth, margin, share dilution and valuation required for a tenfold return over ten years. Compare ten semiconductor technology companies.')
+}
+legacy_routes = {}
 
 
 def write(path, content):
@@ -234,12 +249,13 @@ def publish_data():
 def page(path, title, desc, body, label='Research', schema=None, terms='', dataset=None):
     pages[path] = title
     url = BASE + path
-    h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)} · SiliconScope</title>', header)
+    browser_title = title + (' Stock Research' if label == 'Company' else '')
+    h = re.sub(r'<title>.*?</title>', f'<title>{esc(browser_title)} · SiliconScope</title>', header)
     h = re.sub(r'<meta name="description".*?>', f'<meta name="description" content="{esc(desc)}">', h)
     extra = f'''  <link rel="canonical" href="{url}">
   <link rel="alternate" type="application/rss+xml" title="SiliconScope research" href="/feed.xml">
   <link rel="alternate" type="application/json" title="Research data" href="/{dataset or (V+'manifest.json')}">
-  <meta property="og:title" content="{esc(title)} · SiliconScope">
+  <meta property="og:title" content="{esc(browser_title)} · SiliconScope">
   <meta property="og:description" content="{esc(desc)}">
   <meta property="og:url" content="{url}">'''
     data = {'@context':'https://schema.org','@type':'WebPage','url':url,'name':title,'description':desc,'dateModified':RELEASE}
@@ -248,13 +264,12 @@ def page(path, title, desc, body, label='Research', schema=None, terms='', datas
     extra += '\n  <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('</','<\\/') + '</script>'
     h = h.replace('</head>', extra+'\n</head>')
     foot = footer
+    active = '/' + path.split('/')[1]
+    h = h.replace(f'<a href="{active}"', f'<a aria-current="page" href="{active}"')
     if path != '/':
-        h = re.sub(r'href="#(?!i-|content)', 'href="/#', h).replace('href="/#top"', 'href="/"')
-        active = '/' + path.split('/')[1]
-        h = h.replace(f'href="{active}"', f'aria-current="page" href="{active}"')
         foot = foot.replace('href="#top"', 'href="/"').split('  <dialog id="index-dialog"')[0] + '</body>\n</html>'
         catalog.append(dict(title=title,group=label,hash=path,terms=' '.join((title,label,desc,terms)).lower()))
-    main = '<main id="content" tabindex="-1"' + (' class="shell library-page"' if path != '/' else '') + '>'
+    main = '<main id="content" tabindex="-1"' + (' class="shell library-page"' if path != '/' and label != 'Section' else '') + '>'
     write(path.lstrip('/')+'.html' if path != '/' else 'index.html', h+main+'\n'+body+'\n</main>\n'+foot)
 
 
@@ -353,7 +368,7 @@ def valuation(t):
 def assessment(t):
     r = REV[t]
     g = r['guidance_check']
-    html = titlebar('Conviction review',link('/#review-'+t,'Full scorecard →'))
+    html = titlebar('Conviction review',link('/stock-screen#review-'+t,'Full scorecard →'))
     html += f'<div class="panel assessment"><h3>{esc(r["headline"])}</h3><p>{esc(r["score_rationale"])}</p>'
     html += '<h3>Management guidance</h3>'
     html += f'<p>Next-quarter revenue midpoint <b>{money(g["next_quarter_midpoint_m"],g["currency"])}</b>. {esc(g["interpretation"])}</p>'
@@ -397,7 +412,7 @@ def profile(t):
     html += trends(t) + valuation(t)
     if t in TEN:
         a = TEN[t]
-        html += titlebar('Ten-year research',link('/#comparison','Compare all ten →'))
+        html += titlebar('Ten-year research',link('/long-term-research#comparison','Compare all ten →'))
         html += f'<p>{esc(a["technology_thesis"])} A tenfold price increase at 25× earnings, a 20% net margin and 2% annual dilution requires ${a["required_revenue_b"]:.2f}B of annual sales by 2036. {esc(a["failure"])}</p>'
         html += sourcebar(a.get('filing_links',{}))
     if s['news']:
@@ -483,7 +498,7 @@ def sectors():
 def rankings():
     desc = 'Review 12 semiconductor stocks, see which scores moved and check the evidence behind each change.'
     html = intro('Conviction scores','Research rankings',desc)
-    html += '<p>'+B['rankings']['actionable_status']+' '+link('/#scores','Open the interactive scorecard →')+'</p>'
+    html += '<p>'+B['rankings']['actionable_status']+' '+link('/stock-screen#scores','Open the interactive scorecard →')+'</p>'
     rows = []
     for t,r in REV.items():
         rows.append([stocklink(t),r['score'],f'{r["change"]:+d}',multiple(Q[t]['forward_pe']),
@@ -604,7 +619,7 @@ def overview():
           <h1>Semiconductor<br>Market Intelligence</h1>
           <p>Compare earnings, valuations and cash flow across {len(stocks)} U.S.-listed companies, from chip design to manufacturing.</p>
           <div class="hero-actions"><a class="button primary" href="/stocks">Explore companies {icon('ArrowRight')}</a>
-          <a class="hero-link" href="#today">Stock screen {icon('ArrowUpRight')}</a></div>
+          <a class="hero-link" href="/stock-screen">Stock screen {icon('ArrowUpRight')}</a></div>
         </div>
       </div>
       <div class="shell"><section class="indices" aria-label="Market closes for {CLOSE}">'''
@@ -615,7 +630,7 @@ def overview():
     html += f'''</section>
     <div class="quick"><span>{SHORT_CLOSE} close · Reviewed {CUT[11:16]} Shanghai</span><div>{link('/sectors','7 sectors')}{link('/rankings','12 scores')}{link('/history','Research history')}{link('/data','Data & API')}</div></div>
     <div class="overview-grid"><section id="updates"><div class="block-head"><h2>Latest updates</h2>
-    <a class="see-more" href="#news">All news {icon('ArrowRight')}</a></div><div class="panel stories">'''
+    <a class="see-more" href="/news">All news {icon('ArrowRight')}</a></div><div class="panel stories">'''
     events = B['review_events']['events']
     for i, tag in [(1,'Earnings'),(3,'Packaging'),(4,'Policy'),(6,'Foundry')]:
         a = events[i]
@@ -635,7 +650,7 @@ def overview():
     for target,symbol,label,value,detail in [('#capital','Cloud','Big Four capex','$720B–$740B','Combined 2026 spending plans. Lease definitions vary.'),
        ('#chain','Cpu','2026 chip equipment','$182B','SEMI forecasts 35.1% growth from last year.'),
        ('#today','Gauge','Market risk','74 <small>/ 100</small>','Six sessions above the SOX low. All three leaders exceed the 16× review level.')]:
-        html += f'<a class="stat panel" href="{target}"><div class="kicker">{icon(symbol)} {label} {icon("ArrowUpRight")}</div><strong>{value}</strong><p>{detail}</p></a>'
+        html += f'<a class="stat panel" href="{REPORTS[target[1:]][0]}"><div class="kicker">{icon(symbol)} {label} {icon("ArrowUpRight")}</div><strong>{value}</strong><p>{detail}</p></a>'
     html += '</div></section></div></div>'
     return html
 
@@ -655,8 +670,57 @@ def markets():
     return html+'</div></section>'
 
 
+
+def publish_reports(sections):
+    """Give each report a canonical document while preserving the original hash links."""
+    for key, (path, title, description) in REPORTS.items():
+        fragment = sections[key]
+        assert f'id="{key}"' in fragment
+        fragment = fragment.replace('<h2>', '<h1>', 1).replace('</h2>', '</h1>', 1)
+        fragment = fragment.replace('href="#news"', 'href="/news"')
+        group = unescape(re.search(r'data-label="([^"]+)"', fragment)[1])
+        # Keep the cross-report search useful even when other reports aren't loaded.
+        def index_entry(match):
+            entry = match[0]
+            title_html = re.search(r'<(?:td|h3|strong)\b[^>]*>(.*?)</(?:td|h3|strong)>',entry,re.S)
+            if not title_html:
+                return entry
+            def plain(html):
+                return ' '.join(unescape(re.sub(r'<[^>]*>', ' ', html)).split())
+            label = plain(title_html[1])
+            if not label:
+                return entry
+            item_id = re.search(r'^[^>]*\bid="([^"]+)"',entry)
+            if item_id:
+                anchor = item_id[1]
+            else:
+                anchor = key+'-'+re.sub('[^a-z0-9]+','-',label.lower()).strip('-')
+                entry = entry.replace('>',f' id="{anchor}">',1)
+            catalog.append(dict(title=label,group=group,hash=path+'#'+anchor,
+                                terms=(group+' '+plain(entry)).lower()))
+            return entry
+        if key == 'news':
+            fragment = re.sub(r'<article class="news-card">.*?</article>',index_entry,fragment,flags=re.S)
+        if key in ('capital','chain','longterm','prices'):
+            fragment = re.sub(r'<tr\b[^>]*>\s*<td\b.*?</tr>',index_entry,fragment,flags=re.S)
+        if key == 'today':
+            for symbol, review in REV.items():
+                catalog.append(dict(title=symbol+' · '+review['headline'],group='Conviction scores',
+                                    hash=path+'#review-'+symbol,terms=' '.join([symbol,name(symbol),review['headline'],
+                                    review['score_rationale'],review['downside_test'],review['upgrade_test'],review['cash_quality']]).lower()))
+        if key == 'prices':
+            for symbol in Q:
+                catalog.append(dict(title=symbol,group=group,hash=path+'#quote-'+symbol,terms=(symbol+' price close markets').lower()))
+        for anchor in re.findall(r'\bid="([^"]+)"',fragment):
+            assert anchor not in legacy_routes, anchor
+            legacy_routes[anchor] = path if anchor == key else path + '#' + anchor
+        page(path,title,description,fragment,'Section',terms=group,dataset='market_feed.json')
+
+
+
 def discovery():
-    write('catalog.js','window.researchCatalog = '+json.dumps(catalog,ensure_ascii=False,indent=2)+';')
+    write('catalog.js','window.researchCatalog = '+json.dumps(catalog,ensure_ascii=False,indent=2)+';\n' +
+          'window.legacyReports = '+json.dumps(legacy_routes,indent=2)+';')
     write('robots.txt','User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml')
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
           ''.join(f'<url><loc>{BASE+path}</loc><lastmod>{DATE}</lastmod></url>\n' for path in pages)+'</urlset>')
@@ -692,7 +756,12 @@ def main():
         links = ', '.join(stocklink(t) if t in stocks else esc(t) for t in tickers)
         coverage = coverage.replace(marker, links or 'No direct selection')
     assert '@@' not in coverage
-    home = overview() + screen.render(B) + markets() + coverage + (TOOLS/'longterm.html').read_text()
+    sections = dict(today=screen.render(B), prices=markets(), longterm=(TOOLS/'longterm.html').read_text())
+    for fragment in re.findall(r'<section\b.*?</section>', coverage, flags=re.S):
+        sections[re.search(r'id="([^"]+)"',fragment)[1]] = fragment
+    assert set(sections) == set(REPORTS)
+    publish_reports(sections)
+    home = overview()
     page('/','Semiconductor Market Intelligence','Explore U.S.-listed semiconductor stocks, earnings, valuation and SEC filings across the chip supply chain.',
          home, schema={'@type':'WebSite','name':'SiliconScope'},dataset='market_feed.json')
     discovery()
