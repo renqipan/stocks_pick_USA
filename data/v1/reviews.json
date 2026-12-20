@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "site": "https://investai-three.vercel.app",
   "as_of": "2026-12-20",
-  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "research_cutoff": "2026-12-20T11:30:42+08:00",
   "quote_date": "2026-12-18",
-  "revision": 2,
-  "latest_snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
+  "revision": 3,
+  "latest_snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json",
   "url": "https://investai-three.vercel.app/agents",
-  "cutoff_label": "December 20, 2026 at 09:53 UTC+0800",
+  "cutoff_label": "December 20, 2026 at 11:30 UTC+0800",
   "topics": {
     "margin": {
       "label": "Operating margin",

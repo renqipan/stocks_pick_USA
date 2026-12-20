@@ -1,8 +1,8 @@
 # Semiconductor Stock Screener & Conviction Scores
 
-[SiliconScope](https://investai-three.vercel.app/stock-screen) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stock-screen) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 TSMC leads, followed by Applied Materials and Lam Research. All three closed above the 16× review limit.
 
@@ -23,6 +23,8 @@ Market risk
 74 / 100
 
 The SOX has rebounded 15.9% from its December 10 closing low. Micron fell 6.22% on December 18 despite stronger results. All three leaders closed above 16× forward earnings.
+
+The [weekly market review](https://investai-three.vercel.app/research/weekly/2026-12-18) covers price moves, share volume and recent filings. The thresholds below use the Dec 18 close.
 
 ### Highest-ranked stocks
 

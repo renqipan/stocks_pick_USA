@@ -1,14 +1,18 @@
 # NVDA · NVIDIA
 
-[SiliconScope](https://investai-three.vercel.app/stocks/nvda) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/nvda) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001045810 · Compute · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/NVDA.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001045810) · [Sector peers](https://investai-three.vercel.app/sectors/compute)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/nvda/history/) on 2026-12-18 was USD 141.22 (+2.5% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-NVDA) · 2026-12-11 to 2026-12-18 +10.73% (-0.47 pp vs SOXX). 20-session price return -3.26%. Share volume 1.15× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:43.189Z · [10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) filed 2026-12-09 · 0001045810-26-000101.
 
 [P/E](https://stockanalysis.com/stocks/nvda/) · trailing 15.17× · forward 9.8×. Forward multiples use estimated earnings.
 
@@ -59,6 +63,10 @@ The FY27 estimate of $423.22B implies $129.54B of Q4 sales. That compares with m
 - [CFO commentary](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm)
 
 ## Industry evidence
+
+[Office of Sen. Cory Booker · 2026-12-18](https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation) · Senate letter and Reuters reporting. Sen. Cory Booker asked NVIDIA to answer 17 questions by January 3, 2027 about contacts with government officials before Jensen Huang returned as CEO. The request adds a governance checkpoint. It establishes no finding of wrongdoing.
+
+[Reuters · 2026-12-18](https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266) · Reuters via Investing.com, citing people familiar with the plans. Reuters reports a target of over two million AI chips in 2027, roughly double the prior year’s volume. Limited access to high-bandwidth memory and advanced fabrication could constrain deliveries. Treat this as a planning target.
 
 [ServeTheHome · 2026-12-18](https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/) · Workstation hardware review. ASUS added Intel’s Arc Pro B70 to its workstation range alongside AMD and NVIDIA. Local inference gives buyers another hardware choice below server prices.
 

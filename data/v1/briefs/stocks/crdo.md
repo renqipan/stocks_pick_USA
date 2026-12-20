@@ -1,14 +1,18 @@
 # CRDO · Credo Technology
 
-[SiliconScope](https://investai-three.vercel.app/stocks/crdo) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/crdo) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001807794 · Connectivity · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/CRDO.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001807794) · [Sector peers](https://investai-three.vercel.app/sectors/connectivity)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/crdo/history/) on 2026-12-18 was USD 102.41 (-4.41% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-CRDO) · 2026-12-11 to 2026-12-18 +15.86% (+4.65 pp vs SOXX). 20-session price return -13.04%. Share volume 0.89× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:40.070Z · [10-Q](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm) filed 2026-12-02 · 0001628280-26-076748.
 
 [P/E](https://stockanalysis.com/stocks/crdo/) · trailing 32.27× · forward 12.3×. Forward multiples use estimated earnings.
 

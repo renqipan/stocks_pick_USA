@@ -1,8 +1,8 @@
 # AI Infrastructure Spending & Semiconductor Demand
 
-[SiliconScope](https://investai-three.vercel.app/capital-flow) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/capital-flow) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 Four cloud companies plan to spend roughly $720B–$740B in 2026. Follow the money from those budgets to chip orders, then check how much cash suppliers keep after building capacity.
 
@@ -48,6 +48,7 @@ In Q1 FY27 Micron generated $48.25B of operating cash and spent $13.21B on equip
 | Samsung · Texas | Up to $133B | Samsung earmarked about $75B for three additional Taylor factories. The total includes prior commitments. | [Project details](https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/) |
 | Micron · FY27 first half | About $24B | Micron expects to invest more in the second half. This estimate deducts government incentives. The cash calculation above uses gross spending. | [December 18 10-Q](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) · [Quarterly analysis](https://investai-three.vercel.app/research/mu/fy2027-q1) |
 | Micron · New York | $25B | The Marcy packaging project includes a pilot line planned for 2028. High-bandwidth memory production at the new site is scheduled for 2031. | [Project timeline](https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx) |
+| GlobalFoundries · Fab 8.2 | $304M funded | ProjectCo funded the initial capital call through Q1 2027. GlobalFoundries earns service fees. The $21B ceiling for the wider two-fab program is separate from supplier revenue. | [December 14 6-K](https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm) |
 
 The four-company total excludes Oracle’s fiscal-year budget, multiyear chip factory projects and financing vehicles. Adding these amounts would mix periods and could count the same equipment twice.
 

@@ -1,14 +1,18 @@
 # TSM · Taiwan Semiconductor Manufacturing
 
-[SiliconScope](https://investai-three.vercel.app/stocks/tsm) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/tsm) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001046179 · Compute · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/TSM.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001046179) · [Sector peers](https://investai-three.vercel.app/sectors/foundry)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/tsm/history/) on 2026-12-18 was USD 355.06 (-0.56% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-TSM) · 2026-12-11 to 2026-12-18 +7.28% (-3.93 pp vs SOXX). 20-session price return +0.84%. Share volume 0.78× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:45.688Z · [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm) filed 2026-12-17 · 0001046179-26-000878.
 
 [P/E](https://stockanalysis.com/stocks/tsm/) · trailing 24.13× · forward 17.14×. Forward multiples use estimated earnings.
 
@@ -65,6 +69,8 @@ The NT$5.59T analyst estimate for 2026 implies roughly NT$542B of December sales
 - [Texas 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm)
 
 ## Industry evidence
+
+[Axios Phoenix · 2026-12-19](https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-) · Local reporting and TSMC’s December 4 announcement. The Greater Phoenix Economic Council expects the local chip supplier count to double in five years. TSMC broke ground on its fifth Arizona fab. Watch tool deliveries and customer acceptance before raising supplier sales estimates.
 
 [SEMI · 2026-12-17](https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing) · Industry association statement. TSMC plans a $22.6B fab in Texas. Samsung’s additional $96B brings its US commitment to $133B. Follow delivery schedules to judge when equipment suppliers will recognize revenue.
 

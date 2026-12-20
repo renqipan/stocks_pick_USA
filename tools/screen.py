@@ -106,7 +106,7 @@ def scorecard(feed, reviews):
     threshold = model["fresh_buy_threshold"]
     changes = model["score_changes_since_prior_review"]
     previous = changes["prior_date"]
-    cutoff = datetime.fromisoformat(feed["research_cutoff"])
+    cutoff = datetime.fromisoformat(model["review_cutoff"])
     close = month_day(feed["quote_source"]["as_of"])
     passed = sum(r["score"] >= threshold for r in reviews)
     moved = sorted((r for r in reviews if r["change"]), key=lambda r: -r["change"])
@@ -238,10 +238,13 @@ def render(feed: dict) -> str:
     metrics = "".join(f'<article class="card"><p class="kicker">{name}</p><div class="metric-big">{escape(result)}</div>'
                       f'<p class="metric-caption">{escape(text)}</p></article>' for name, result, text in cards)
     day = feed["as_of"]
+    week = feed['weekly_review']
+    weekly_link = escape(week['url'])
     return f"""<section id="today" class="page shell report" data-label="Stock screen">
 <header class="page-head"><div class="edition"><span><i></i>Short-term research</span><time datetime="{day}">Reviewed {day}</time></div>
 <h2>Stock screen</h2><p>{escape(ranking["actionable_status"])}</p></header>
 <div class="cards-3">{metrics}</div>
+<p class="thesis">The <a href="{weekly_link}">weekly market review</a> covers price moves, share volume and recent filings. The thresholds below use the {month_day(week["price_date"])} close.</p>
 <div class="jump" role="navigation" aria-label="Report sections"><a href="#leaders">Leaders</a><a href="#caution">Caution</a><a href="#scores">Scorecard</a><a href="#reviews">Reviews</a></div>
 <h3 id="leaders">Highest-ranked stocks</h3>
 {candidates(feed, reviews, True)}

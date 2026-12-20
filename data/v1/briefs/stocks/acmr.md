@@ -1,14 +1,18 @@
 # ACMR · ACM Research
 
-[SiliconScope](https://investai-three.vercel.app/stocks/acmr) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/acmr) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001680062 · Equipment · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/ACMR.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001680062) · [Sector peers](https://investai-three.vercel.app/sectors/equipment)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/acmr/history/) on 2026-12-18 was USD 41.53 (+0.34% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-ACMR) · 2026-12-11 to 2026-12-18 +8.72% (-2.49 pp vs SOXX). 20-session price return -8.73%. Share volume 1.02× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:36.553Z · [8-K](https://www.sec.gov/Archives/edgar/data/1680062/000162828026075712/acmr-20261118.htm) filed 2026-11-24 · 0001628280-26-075712.
 
 [P/E](https://stockanalysis.com/stocks/acmr/) · trailing 25.64× · forward 15.98×. Forward multiples use estimated earnings.
 

@@ -1,12 +1,12 @@
 # Research data & API
 
-[SiliconScope](https://investai-three.vercel.app/data) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/data) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 Machine-readable financials, issuer guidance, sales estimates and editorial scores for 29 U.S.-listed semiconductor and infrastructure companies.
 
-Revision 2 · Expanded the supply-chain map to include equipment, memory, packaging and test. Linked all covered issuers to their research profiles. Scores, estimates and market observations are unchanged. [Previous version](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json)
+Revision 3 · Added the December 18 weekly market review, 20-session comparisons, SEC filing checks and news through December 19 in the U.S. The December 18 closes, earlier estimate observations and conviction scores are unchanged. [Previous version](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
 
 ## Public files
 
@@ -17,6 +17,7 @@ Revision 2 · Expanded the supply-chain map to include equipment, memory, packag
 | [/data/v1/manifest.json](https://investai-three.vercel.app/data/v1/manifest.json) | Coverage, CIKs, dates, missing fields and links |
 | [/data/v1/search.json](https://investai-three.vercel.app/data/v1/search.json) | Research index with canonical URLs and Markdown briefs |
 | [/data/v1/reviews.json](https://investai-three.vercel.app/data/v1/reviews.json) | Claims, evidence and review questions for every company |
+| [/data/v1/events/weekly/2026-12-18/r1.json](https://investai-three.vercel.app/data/v1/events/weekly/2026-12-18/r1.json) | Weekly returns, relative volume, latest SEC forms and news sources |
 | [/data/v1/stock.schema.json](https://investai-three.vercel.app/data/v1/stock.schema.json) | JSON Schema for a company record |
 | [/data/v1/stocks/MU.json](https://investai-three.vercel.app/data/v1/stocks/MU.json) | Micron financials and review |
 | [/data/v1/events/MU/FY27Q1/r1.json](https://investai-three.vercel.app/data/v1/events/MU/FY27Q1/r1.json) | Fixed Micron earnings record, SEC accessions and formulas |
@@ -24,7 +25,7 @@ Revision 2 · Expanded the supply-chain map to include equipment, memory, packag
 | [/data/v1/rankings.json](https://investai-three.vercel.app/data/v1/rankings.json) | Current score breakdowns |
 | [/data/v1/history.json](https://investai-three.vercel.app/data/v1/history.json) | Historical watchlists and comparisons |
 | [/data/v1/snapshots/2026-12-17.json](https://investai-three.vercel.app/data/v1/snapshots/2026-12-17.json) | Previous research snapshot |
-| [/data/v1/snapshots/2026-12-20-r2.json](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json) | Current dated snapshot |
+| [/data/v1/snapshots/2026-12-20-r3.json](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json) | Current dated snapshot |
 
 Use uppercase tickers in JSON paths and lowercase in company page URLs. Start with the manifest, then request a single stock. The complete [market report](https://investai-three.vercel.app/market_feed.json) remains available.
 
@@ -45,6 +46,8 @@ The filings endpoint retrieves recent SEC submissions on demand with a 15-minute
 | Fields | Meaning |
 | --- | --- |
 | research_cutoff · as_of | Editorial cutoff with UTC offset and local review date. Updates are event-driven. The latest close is 2026-12-18. |
+| weekly_review · latest_filing | Price returns exclude dividends. Relative volume compares the last session with the prior 20. The SEC check covers selected forms and amendments. See the [weekly review](https://investai-three.vercel.app/research/weekly/2026-12-18). |
+| score_cutoff | When we reviewed the six factors. News can be newer than the scores and analyst estimates. |
 | sector · exposure | One primary comparison group per company and one or more supply-chain layers. The manifest links to the latest dated revision. |
 | quote · price_history | Regular closes in USD per listed share or ADR. Forward P/E uses estimated EPS. Trailing P/E uses prior earnings. |
 | financials.quarters | Reported fiscal periods in reverse order. Amounts ending in _m are millions in financials.currency. EPS is per share. Percentages use percentage units. |

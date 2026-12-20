@@ -3,6 +3,18 @@
   "as_of": "2026-12-20",
   "changes": [
     {
+      "type": "weekly_review",
+      "ticker": null,
+      "observed_at": "2026-12-20T11:30:42+08:00",
+      "record": "https://investai-three.vercel.app/data/v1/events/weekly/2026-12-18/r1.json",
+      "url": "https://investai-three.vercel.app/research/weekly/2026-12-18",
+      "snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json",
+      "number": 3,
+      "issued_at": "2026-12-20T11:30:42+08:00",
+      "previous": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
+      "reason": "Added the December 18 weekly market review, 20-session comparisons, SEC filing checks and news through December 19 in the U.S. The December 18 closes, earlier estimate observations and conviction scores are unchanged."
+    },
+    {
       "type": "coverage_revision",
       "ticker": null,
       "observed_at": "2026-12-20T10:09:19+08:00",

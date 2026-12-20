@@ -18,7 +18,7 @@
     "reviewed_guidance"
   ],
   "as_of": "2026-12-20",
-  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "research_cutoff": "2026-12-20T11:30:42+08:00",
   "quote_currency": "USD",
   "quote": {
     "date": "2026-12-18",
@@ -39,6 +39,16 @@
   },
   "price_history": {
     "dates": [
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
@@ -52,6 +62,16 @@
       "2026-12-18"
     ],
     "close": [
+      285.75,
+      263.75,
+      291.19,
+      258.44,
+      270.19,
+      281.85,
+      284.44,
+      295.0,
+      284.85,
+      294.63,
       282.19,
       274.31,
       276.17,
@@ -65,6 +85,16 @@
       299.9
     ],
     "adjusted_close": [
+      285.75,
+      263.75,
+      291.19,
+      258.44,
+      270.19,
+      281.85,
+      284.44,
+      295.0,
+      284.85,
+      294.63,
       282.19,
       274.31,
       276.17,
@@ -78,6 +108,16 @@
       299.9
     ],
     "volume": [
+      6069176,
+      16835717,
+      12318664,
+      13684112,
+      10474335,
+      7081163,
+      9654325,
+      7781011,
+      6257047,
+      5571099,
       7014759,
       6691283,
       5422657,
@@ -171,5 +211,30 @@
   "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=TXN",
   "score_history": [],
   "events": [],
-  "news": []
+  "news": [],
+  "weekly_review": {
+    "url": "https://investai-three.vercel.app/research/weekly/2026-12-18",
+    "price_date": "2026-12-18",
+    "week_start": "2026-12-11",
+    "close_usd": 299.9,
+    "previous_close_usd": 290.88,
+    "week_start_usd": 275.85,
+    "start_20_sessions_usd": 285.75,
+    "session_pct": 3.1009,
+    "week_pct": 8.7185,
+    "sessions_20_pct": 4.9519,
+    "vs_soxx_pp": -2.489,
+    "shares": 28977541,
+    "mean_prior_20_shares": 8177237.05,
+    "relative_volume": 3.5437,
+    "source_url": "https://stockanalysis.com/stocks/txn/history/"
+  },
+  "latest_filing": {
+    "checked_at": "2026-12-20T03:25:45.991Z",
+    "form": "8-K",
+    "date": "2026-11-09",
+    "accepted_at": "2026-11-09T21:10:38.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000119312526453606/d180182d8k.htm",
+    "accession": "0001193125-26-453606"
+  }
 }

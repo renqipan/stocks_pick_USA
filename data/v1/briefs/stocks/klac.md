@@ -1,14 +1,18 @@
 # KLAC · KLA
 
-[SiliconScope](https://investai-three.vercel.app/stocks/klac) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/klac) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0000319201 · Equipment · Packaging & Test · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/KLAC.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0000319201) · [Sector peers](https://investai-three.vercel.app/sectors/equipment)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/klac/history/) on 2026-12-18 was USD 152.82 (+1% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-KLAC) · 2026-12-11 to 2026-12-18 +7.54% (-3.66 pp vs SOXX). 20-session price return +8.02%. Share volume 1.89× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:41.538Z · [8-K](https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm) filed 2026-12-18 · 0001193125-26-501779.
 
 [P/E](https://stockanalysis.com/stocks/klac/) · trailing 38.31× · forward 24.6×. Forward multiples use estimated earnings.
 
@@ -59,6 +63,10 @@ To reach the FY27 sales estimate of $18.88B, Q3 and Q4 would need to average $5.
 - [Samsung Texas](https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/)
 
 ## Industry evidence
+
+[Axios Phoenix · 2026-12-19](https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-) · Local reporting and TSMC’s December 4 announcement. The Greater Phoenix Economic Council expects the local chip supplier count to double in five years. TSMC broke ground on its fifth Arizona fab. Watch tool deliveries and customer acceptance before raising supplier sales estimates.
+
+[KLA · 2026-12-18](https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm) · Form 8-K, Item 5.02. KLA appointed Kirsten Spears to its board and audit committee on December 17. The December 18 filing concerns board oversight and contains no change to demand or guidance.
 
 [SEMI · 2026-12-17](https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing) · Industry association statement. TSMC plans a $22.6B fab in Texas. Samsung’s additional $96B brings its US commitment to $133B. Follow delivery schedules to judge when equipment suppliers will recognize revenue.
 

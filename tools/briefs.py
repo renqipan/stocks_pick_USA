@@ -34,6 +34,14 @@ def company(s, site):
         f"{link('U.S. close', q['source_url'])} on {q['date']} was {s['quote_currency']} {q['last']:,} "
         f"({q['change_percent']:+}% for the session)."
     ]
+    if 'weekly_review' in s:
+        w, filing = s['weekly_review'], s['latest_filing']
+        lines.append(f"{link('Weekly comparison', w['url']+'#week-'+ticker)} · {w['week_start']} to {w['price_date']} "
+                     f"{w['week_pct']:+.2f}% ({w['vs_soxx_pp']:+.2f} pp vs SOXX). "
+                     f"20-session price return {w['sessions_20_pct']:+.2f}%. "
+                     f"Share volume {w['relative_volume']:.2f}× the prior 20-session average.")
+        lines.append(f"Latest tracked SEC form as of {filing['checked_at']} · "
+                     f"{link(filing['form'],filing['url'])} filed {filing['date']} · {filing['accession']}.")
     if q.get('data_stale'):
         lines.append('The published quote was marked stale at the research cutoff.')
     ratios = [f'{kind} {q[kind + "_pe"]}×' for kind in ('trailing', 'forward') if q[kind + '_pe'] is not None]

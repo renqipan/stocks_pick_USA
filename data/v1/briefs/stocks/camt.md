@@ -1,14 +1,18 @@
 # CAMT · Camtek
 
-[SiliconScope](https://investai-three.vercel.app/stocks/camt) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/camt) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001109138 · Packaging & Test · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/CAMT.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001109138) · [Sector peers](https://investai-three.vercel.app/sectors/test)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/camt/history/) on 2026-12-18 was USD 92.51 (-0.6% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-CAMT) · 2026-12-11 to 2026-12-18 +8.98% (-2.23 pp vs SOXX). 20-session price return -5.39%. Share volume 0.59× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:39.417Z · [6-K](https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm) filed 2026-11-04 · 0001178913-26-005000.
 
 [P/E](https://stockanalysis.com/stocks/camt/) · trailing 34.94× · forward 18.68×. Forward multiples use estimated earnings.
 

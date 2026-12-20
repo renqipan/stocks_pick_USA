@@ -1,12 +1,48 @@
 # Semiconductor News & Research
 
-[SiliconScope](https://investai-three.vercel.app/news) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/news) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
-Micron closed at $806.37 on December 18 after reporting [$41.19 in quarterly GAAP earnings per share](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm). Credo also fell, while the SOXX semiconductor ETF was nearly flat. [MU −6.22%](https://stockanalysis.com/stocks/mu/history/) · [CRDO −4.41%](https://stockanalysis.com/stocks/crdo/history/) · [SOXX −0.03%](https://stockanalysis.com/etf/soxx/history/)
+TSMC’s Arizona expansion is attracting suppliers. NVIDIA faces a new governance inquiry, and Micron’s NAND results show why shipment volumes matter even when revenue grows.
 
-Read the [Micron earnings analysis](https://investai-three.vercel.app/research/mu/fy2027-q1) or compare the [MU valuation and cash flow](https://investai-three.vercel.app/stocks/mu) with peers. The reports below draw from eleven publishers and two company disclosures.
+Updated through December 19 in the U.S. · [Weekly review and filing checks](https://investai-three.vercel.app/research/weekly/2026-12-18) · [Micron’s DRAM and NAND results](https://investai-three.vercel.app/research/mu/fy2027-q1)
+
+### [TSMC’s Arizona expansion draws in local suppliers](https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-)
+
+2026-12-19 · Axios Phoenix · Foundry
+
+The Greater Phoenix Economic Council expects the local chip supplier count to double in five years. TSMC broke ground on its fifth Arizona fab. Watch tool deliveries and customer acceptance before raising supplier sales estimates.
+
+### [NVIDIA board faces a January 3 response request](https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation)
+
+2026-12-18 · Office of Sen. Cory Booker · Governance
+
+Sen. Cory Booker asked NVIDIA to answer 17 questions by January 3, 2027 about contacts with government officials before Jensen Huang returned as CEO. The request adds a governance checkpoint. It establishes no finding of wrongdoing.
+
+### [Micron’s NAND sales rise 18% as bit shipments fall](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm)
+
+2026-12-18 · Micron · Memory
+
+NAND revenue reached $16.60B as prices rose just over 20%. Fewer bits shipped than in the prior quarter. DRAM sales rose 17% with both price and volume contributing. Compare unit demand separately from price.
+
+### [Daqing Yitai starts shipping optical substrates](https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/)
+
+2026-12-18 · TrendForce · Optics
+
+The company targets annual capacity of 240,000 three- and four-inch indium phosphide wafers by Q1 2027. A second phase could lift that to 750,000. Customer qualification and yield determine how much reaches optical component makers.
+
+### [Huawei reportedly targets over 2 million AI chips in 2027](https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266)
+
+2026-12-18 · Reuters · Competition
+
+Reuters reports a target of over two million AI chips in 2027, roughly double the prior year’s volume. Limited access to high-bandwidth memory and advanced fabrication could constrain deliveries. Treat this as a planning target.
+
+### [Former Broadcom CFO joins KLA’s audit committee](https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm)
+
+2026-12-18 · KLA · Governance
+
+KLA appointed Kirsten Spears to its board and audit committee on December 17. The December 18 filing concerns board oversight and contains no change to demand or guidance.
 
 ### [MU · Cash after investment](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm)
 
@@ -92,11 +128,23 @@ Pathway reports 20–37% faster matrix multiplication on existing NVIDIA and AMD
 
 SemiAnalysis attributes 2,102 crystal pullers to solar manufacturing based in part on missing wafer polishers. Counting all such shipments as chip equipment would overstate fab demand.
 
+### [Intel works on a substrate bottleneck for EMIB-T](https://www.trendforce.com/news/2026/12/16/news-intel-reportedly-taps-japans-toray-for-custom-bonding-equipment-to-scale-emib-amid-substrate-bottlenecks/)
+
+2026-12-16 · TrendForce · Packaging
+
+Intel is reportedly working with Toray on bonding equipment for substrate manufacturers. Watch yield and qualification ahead of the planned second-half 2027 production ramp. No supplier contract value was disclosed.
+
 ### [ONTO · Panel inspection](https://www.techinsights.com/blog/panel-level-packaging-carbon-footprint-ai)
 
 2026-12-15 · TechInsights · Public packaging analysis
 
 A 600 mm panel holds 81 large AI packages versus 12 on a 300 mm wafer in this example. Warping can damage many packages at once, increasing the value of early inspection.
+
+### [Fab 8.2 secures $304M for its first capital call](https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm)
+
+2026-12-14 · GlobalFoundries · Foundry
+
+ProjectCo funded $304M through Q1 2027. GlobalFoundries will earn service fees under an initial 20-year agreement. The broader $21B funding ceiling covers two potential facilities and cannot be counted as chip sales.
 
 ## Review notes
 

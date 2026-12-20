@@ -1,14 +1,18 @@
 # AMD · Advanced Micro Devices
 
-[SiliconScope](https://investai-three.vercel.app/stocks/amd) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/amd) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0000002488 · Compute · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/AMD.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0000002488) · [Sector peers](https://investai-three.vercel.app/sectors/compute)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/amd/history/) on 2026-12-18 was USD 512.84 (+1.12% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-AMD) · 2026-12-11 to 2026-12-18 +22.02% (+10.82 pp vs SOXX). 20-session price return +4.83%. Share volume 1.02× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:38.207Z · [8-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm) filed 2026-12-08 · 0000002488-26-000223.
 
 [P/E](https://stockanalysis.com/stocks/amd/) · trailing 111.16× · forward 34.04×. Forward multiples use estimated earnings.
 
@@ -58,6 +62,8 @@ The FY26 estimate of $52.25B implies $17.08B of Q4 sales. That compares with man
 - [HPE systems](https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers)
 
 ## Industry evidence
+
+[Reuters · 2026-12-18](https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266) · Reuters via Investing.com, citing people familiar with the plans. Reuters reports a target of over two million AI chips in 2027, roughly double the prior year’s volume. Limited access to high-bandwidth memory and advanced fabrication could constrain deliveries. Treat this as a planning target.
 
 [ServeTheHome · 2026-12-18](https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/) · Workstation hardware review. ASUS added Intel’s Arc Pro B70 to its workstation range alongside AMD and NVIDIA. Local inference gives buyers another hardware choice below server prices.
 

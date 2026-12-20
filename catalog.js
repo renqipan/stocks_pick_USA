@@ -6,6 +6,12 @@ window.researchCatalog = [
     "terms": "micron fy27 q1 earnings earnings micron reported $63.613b of revenue and $41.19 in gaap diluted eps for the quarter ended december 3, 2026. both exceeded the prior guidance range. mu micron fy2027 q1 10-q guidance actual results eps forecast"
   },
   {
+    "title": "Chip stocks rally, but only 10 of 29 beat SOXX",
+    "group": "Weekly review",
+    "hash": "/research/weekly/2026-12-18",
+    "terms": "chip stocks rally, but only 10 of 29 beat soxx weekly review all 29 stocks rose from december 11 to 18. compare each return with soxx, check volume and review the latest news on tsmc, micron and nvidia. weekly breadth closing prices relative volume semiconductor shares soxx spy returns"
+  },
+  {
     "title": "Companies",
     "group": "Directory",
     "hash": "/stocks",
@@ -618,10 +624,52 @@ window.researchCatalog = [
     "terms": "capital flow micron · new york $25b the marcy packaging project includes a pilot line planned for 2028. high-bandwidth memory production at the new site is scheduled for 2031. project timeline"
   },
   {
+    "title": "GlobalFoundries · Fab 8.2",
+    "group": "Capital flow",
+    "hash": "/capital-flow#capital-globalfoundries-fab-8-2",
+    "terms": "capital flow globalfoundries · fab 8.2 $304m funded projectco funded the initial capital call through q1 2027. globalfoundries earns service fees. the $21b ceiling for the wider two-fab program is separate from supplier revenue. december 14 6-k"
+  },
+  {
     "title": "AI Infrastructure Spending & Semiconductor Demand",
     "group": "Section",
     "hash": "/capital-flow",
     "terms": "ai infrastructure spending & semiconductor demand section trace capital spending from cloud providers to data centers, chip designers, equipment makers and memory suppliers. compare plans with reported cash flow. capital flow"
+  },
+  {
+    "title": "TSMC’s Arizona expansion draws in local suppliers",
+    "group": "News & research",
+    "hash": "/news#news-tsmc-s-arizona-expansion-draws-in-local-suppliers",
+    "terms": "news & research tsmc’s arizona expansion draws in local suppliers 2026-12-19 · axios phoenix · foundry the greater phoenix economic council expects the local chip supplier count to double in five years. tsmc broke ground on its fifth arizona fab. watch tool deliveries and customer acceptance before raising supplier sales estimates."
+  },
+  {
+    "title": "NVIDIA board faces a January 3 response request",
+    "group": "News & research",
+    "hash": "/news#news-nvidia-board-faces-a-january-3-response-request",
+    "terms": "news & research nvidia board faces a january 3 response request 2026-12-18 · office of sen. cory booker · governance sen. cory booker asked nvidia to answer 17 questions by january 3, 2027 about contacts with government officials before jensen huang returned as ceo. the request adds a governance checkpoint. it establishes no finding of wrongdoing."
+  },
+  {
+    "title": "Micron’s NAND sales rise 18% as bit shipments fall",
+    "group": "News & research",
+    "hash": "/news#news-micron-s-nand-sales-rise-18-as-bit-shipments-fall",
+    "terms": "news & research micron’s nand sales rise 18% as bit shipments fall 2026-12-18 · micron · memory nand revenue reached $16.60b as prices rose just over 20%. fewer bits shipped than in the prior quarter. dram sales rose 17% with both price and volume contributing. compare unit demand separately from price."
+  },
+  {
+    "title": "Daqing Yitai starts shipping optical substrates",
+    "group": "News & research",
+    "hash": "/news#news-daqing-yitai-starts-shipping-optical-substrates",
+    "terms": "news & research daqing yitai starts shipping optical substrates 2026-12-18 · trendforce · optics the company targets annual capacity of 240,000 three- and four-inch indium phosphide wafers by q1 2027. a second phase could lift that to 750,000. customer qualification and yield determine how much reaches optical component makers."
+  },
+  {
+    "title": "Huawei reportedly targets over 2 million AI chips in 2027",
+    "group": "News & research",
+    "hash": "/news#news-huawei-reportedly-targets-over-2-million-ai-chips-in-2027",
+    "terms": "news & research huawei reportedly targets over 2 million ai chips in 2027 2026-12-18 · reuters · competition reuters reports a target of over two million ai chips in 2027, roughly double the prior year’s volume. limited access to high-bandwidth memory and advanced fabrication could constrain deliveries. treat this as a planning target."
+  },
+  {
+    "title": "Former Broadcom CFO joins KLA’s audit committee",
+    "group": "News & research",
+    "hash": "/news#news-former-broadcom-cfo-joins-kla-s-audit-committee",
+    "terms": "news & research former broadcom cfo joins kla’s audit committee 2026-12-18 · kla · governance kla appointed kirsten spears to its board and audit committee on december 17. the december 18 filing concerns board oversight and contains no change to demand or guidance."
   },
   {
     "title": "MU · Cash after investment",
@@ -708,10 +756,22 @@ window.researchCatalog = [
     "terms": "news & research solar or chip equipment? 2026-12-17 · semianalysis · public trade data analysis semianalysis attributes 2,102 crystal pullers to solar manufacturing based in part on missing wafer polishers. counting all such shipments as chip equipment would overstate fab demand."
   },
   {
+    "title": "Intel works on a substrate bottleneck for EMIB-T",
+    "group": "News & research",
+    "hash": "/news#news-intel-works-on-a-substrate-bottleneck-for-emib-t",
+    "terms": "news & research intel works on a substrate bottleneck for emib-t 2026-12-16 · trendforce · packaging intel is reportedly working with toray on bonding equipment for substrate manufacturers. watch yield and qualification ahead of the planned second-half 2027 production ramp. no supplier contract value was disclosed."
+  },
+  {
     "title": "ONTO · Panel inspection",
     "group": "News & research",
     "hash": "/news#news-onto-panel-inspection",
     "terms": "news & research onto · panel inspection 2026-12-15 · techinsights · public packaging analysis a 600 mm panel holds 81 large ai packages versus 12 on a 300 mm wafer in this example. warping can damage many packages at once, increasing the value of early inspection."
+  },
+  {
+    "title": "Fab 8.2 secures $304M for its first capital call",
+    "group": "News & research",
+    "hash": "/news#news-fab-8-2-secures-304m-for-its-first-capital-call",
+    "terms": "news & research fab 8.2 secures $304m for its first capital call 2026-12-14 · globalfoundries · foundry projectco funded $304m through q1 2027. globalfoundries will earn service fees under an initial 20-year agreement. the broader $21b funding ceiling covers two potential facilities and cannot be counted as chip sales."
   },
   {
     "title": "Semiconductor News & Research",
@@ -922,7 +982,14 @@ window.legacyReports = {
   "capital-samsung-texas": "/capital-flow#capital-samsung-texas",
   "capital-micron-fy27-first-half": "/capital-flow#capital-micron-fy27-first-half",
   "capital-micron-new-york": "/capital-flow#capital-micron-new-york",
+  "capital-globalfoundries-fab-8-2": "/capital-flow#capital-globalfoundries-fab-8-2",
   "news": "/news",
+  "news-tsmc-s-arizona-expansion-draws-in-local-suppliers": "/news#news-tsmc-s-arizona-expansion-draws-in-local-suppliers",
+  "news-nvidia-board-faces-a-january-3-response-request": "/news#news-nvidia-board-faces-a-january-3-response-request",
+  "news-micron-s-nand-sales-rise-18-as-bit-shipments-fall": "/news#news-micron-s-nand-sales-rise-18-as-bit-shipments-fall",
+  "news-daqing-yitai-starts-shipping-optical-substrates": "/news#news-daqing-yitai-starts-shipping-optical-substrates",
+  "news-huawei-reportedly-targets-over-2-million-ai-chips-in-2027": "/news#news-huawei-reportedly-targets-over-2-million-ai-chips-in-2027",
+  "news-former-broadcom-cfo-joins-kla-s-audit-committee": "/news#news-former-broadcom-cfo-joins-kla-s-audit-committee",
   "news-mu-cash-after-investment": "/news#news-mu-cash-after-investment",
   "news-mu-demand-in-china": "/news#news-mu-demand-in-china",
   "news-crdo-shared-exposure": "/news#news-crdo-shared-exposure",
@@ -937,7 +1004,9 @@ window.legacyReports = {
   "news-mu-apple-modem-memory": "/news#news-mu-apple-modem-memory",
   "news-amd-and-nvda-gpu-efficiency": "/news#news-amd-and-nvda-gpu-efficiency",
   "news-solar-or-chip-equipment": "/news#news-solar-or-chip-equipment",
+  "news-intel-works-on-a-substrate-bottleneck-for-emib-t": "/news#news-intel-works-on-a-substrate-bottleneck-for-emib-t",
   "news-onto-panel-inspection": "/news#news-onto-panel-inspection",
+  "news-fab-8-2-secures-304m-for-its-first-capital-call": "/news#news-fab-8-2-secures-304m-for-its-first-capital-call",
   "chain": "/supply-chain",
   "chain-compute-and-foundry": "/supply-chain#chain-compute-and-foundry",
   "chain-wafer-fabrication-equipment": "/supply-chain#chain-wafer-fabrication-equipment",

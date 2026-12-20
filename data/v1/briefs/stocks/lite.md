@@ -1,14 +1,18 @@
 # LITE · Lumentum
 
-[SiliconScope](https://investai-three.vercel.app/stocks/lite) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/lite) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001633978 · Optics · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/LITE.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001633978) · [Sector peers](https://investai-three.vercel.app/sectors/connectivity)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/lite/history/) on 2026-12-18 was USD 691.19 (-1.18% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-LITE) · 2026-12-11 to 2026-12-18 +20.25% (+9.05 pp vs SOXX). 20-session price return +29.16%. Share volume 1.16× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:41.777Z · [8-K](https://www.sec.gov/Archives/edgar/data/1633978/000162828026075535/lite-20261118.htm) filed 2026-11-23 · 0001628280-26-075535.
 
 [P/E](https://stockanalysis.com/stocks/lite/) · forward 23.61×. Forward multiples use estimated earnings.
 
@@ -32,6 +36,10 @@ Unavailable in this review — conviction score, reviewed guidance.
 ## [Analyst estimate](https://investai-three.vercel.app/stocks/lite#valuation)
 
 FY2027 [sales estimate](https://stockanalysis.com/stocks/lite/forecast/) of USD 6,660 million observed 2026-12-20T09:53:00+08:00.
+
+## Industry evidence
+
+[TrendForce · 2026-12-18](https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/) · Industry report on company plans. The company targets annual capacity of 240,000 three- and four-inch indium phosphide wafers by Q1 2027. A second phase could lift that to 750,000. Customer qualification and yield determine how much reaches optical component makers.
 
 ## Review notes
 

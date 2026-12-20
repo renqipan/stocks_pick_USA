@@ -1,14 +1,18 @@
 # NXPI · NXP Semiconductors
 
-[SiliconScope](https://investai-three.vercel.app/stocks/nxpi) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/nxpi) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001413447 · Power & Energy · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/NXPI.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001413447) · [Sector peers](https://investai-three.vercel.app/sectors/analog)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/nxpi/history/) on 2026-12-18 was USD 273.59 (+0.3% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-NXPI) · 2026-12-11 to 2026-12-18 +8.57% (-2.64 pp vs SOXX). 20-session price return +8.67%. Share volume 1.48× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:43.615Z · [8-K](https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm) filed 2026-12-11 · 0001413447-26-000066.
 
 [P/E](https://stockanalysis.com/stocks/nxpi/) · trailing 21.53× · forward 15.63×. Forward multiples use estimated earnings.
 

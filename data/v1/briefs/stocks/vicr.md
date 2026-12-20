@@ -1,14 +1,18 @@
 # VICR · Vicor
 
-[SiliconScope](https://investai-three.vercel.app/stocks/vicr) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/vicr) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0000751978 · Power & Energy · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/VICR.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0000751978) · [Sector peers](https://investai-three.vercel.app/sectors/analog)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/vicr/history/) on 2026-12-18 was USD 145.01 (-1.12% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-VICR) · 2026-12-11 to 2026-12-18 +13.89% (+2.68 pp vs SOXX). 20-session price return +2.47%. Share volume 0.85× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:46.375Z · [10-Q](https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm) filed 2026-10-26 · 0001193125-26-431231.
 
 [P/E](https://stockanalysis.com/stocks/vicr/) · trailing 37.97× · forward 28.18×. Forward multiples use estimated earnings.
 

@@ -18,7 +18,7 @@
     "reviewed_guidance"
   ],
   "as_of": "2026-12-20",
-  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "research_cutoff": "2026-12-20T11:30:42+08:00",
   "quote_currency": "USD",
   "quote": {
     "date": "2026-12-18",
@@ -39,6 +39,16 @@
   },
   "price_history": {
     "dates": [
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
@@ -52,10 +62,20 @@
       "2026-12-18"
     ],
     "close": [
+      81.89,
+      73.02,
+      81.57,
+      73.3,
+      72.33,
+      74.39,
+      80.57,
+      81.93,
+      81.24,
+      86.63,
       79.83,
       76.47,
       76.56,
-      78,
+      78.0,
       72.8,
       76.67,
       72.98,
@@ -65,10 +85,20 @@
       84.2
     ],
     "adjusted_close": [
+      81.89,
+      73.02,
+      81.57,
+      73.3,
+      72.33,
+      74.39,
+      80.57,
+      81.93,
+      81.24,
+      86.63,
       79.83,
       76.47,
       76.56,
-      78,
+      78.0,
       72.8,
       76.67,
       72.98,
@@ -78,6 +108,16 @@
       84.2
     ],
     "volume": [
+      1110971,
+      1690966,
+      2222000,
+      2126926,
+      1772343,
+      508479,
+      1545126,
+      1640629,
+      1110926,
+      1292007,
       662154,
       845335,
       647932,
@@ -275,5 +315,30 @@
   "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=FORM",
   "score_history": [],
   "events": [],
-  "news": []
+  "news": [],
+  "weekly_review": {
+    "url": "https://investai-three.vercel.app/research/weekly/2026-12-18",
+    "price_date": "2026-12-18",
+    "week_start": "2026-12-11",
+    "close_usd": 84.2,
+    "previous_close_usd": 84.26,
+    "week_start_usd": 76.67,
+    "start_20_sessions_usd": 81.89,
+    "session_pct": -0.0712,
+    "week_pct": 9.8213,
+    "sessions_20_pct": 2.8209,
+    "vs_soxx_pp": -1.3862,
+    "shares": 2018296,
+    "mean_prior_20_shares": 1197247.5,
+    "relative_volume": 1.6858,
+    "source_url": "https://stockanalysis.com/stocks/form/history/"
+  },
+  "latest_filing": {
+    "checked_at": "2026-12-20T03:25:40.350Z",
+    "form": "10-Q",
+    "date": "2026-11-03",
+    "accepted_at": "2026-11-03T21:13:46.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm",
+    "accession": "0001039399-26-000043"
+  }
 }

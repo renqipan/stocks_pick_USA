@@ -1,8 +1,8 @@
 # Semiconductor Market Intelligence
 
-[SiliconScope](https://investai-three.vercel.app/) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 Compare earnings, valuations and cash flow across 29 U.S.-listed companies, from chip design to manufacturing.
 
@@ -11,37 +11,37 @@ Compare earnings, valuations and cash flow across 29 U.S.-listed companies, from
 
 [S&P 500 7,301.33 +1.46%](https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac) [Nasdaq Composite 24,888.18 +1.92%](https://fred.stlouisfed.org/data/NASDAQCOM) [PHLX Semiconductor 10,194.41 +0.14%](https://fred.stlouisfed.org/data/NASDAQSOX) [CSI 300 3,990.70 -0.05%](https://www.investing.com/indices/csi300-historical-data)
 
-December 18 close · Reviewed 09:53 Shanghai
+December 18 close · Reviewed 11:30 Shanghai
 
-[7 sectors](https://investai-three.vercel.app/sectors) [12 scores](https://investai-three.vercel.app/rankings) [Research history](https://investai-three.vercel.app/history) [Data & API](https://investai-three.vercel.app/data) [AI research desk](https://investai-three.vercel.app/agents)
+[Weekly review](https://investai-three.vercel.app/research/weekly/2026-12-18) [7 sectors](https://investai-three.vercel.app/sectors) [12 scores](https://investai-three.vercel.app/rankings) [Research history](https://investai-three.vercel.app/history) [Data & API](https://investai-three.vercel.app/data) [AI research desk](https://investai-three.vercel.app/agents)
 
 ## Latest updates
 
 [All news](https://investai-three.vercel.app/news)
 
-**MU Earnings Dec 17 Micron beats guidance and projects $68B in Q2 sales**
+**TSM Foundry Dec 19 TSMC’s Arizona expansion draws in local suppliers**
 
-Q1 sales reached $63.61B and GAAP EPS was $41.19. Management guides to $68B in Q2 sales and roughly 87% gross margin. Record earnings included $1.54B in net investment gains.
+The Greater Phoenix Economic Council expects the local chip supplier count to double in five years. TSMC broke ground on its fifth Arizona fab. Watch tool deliveries and customer acceptance before raising supplier sales estimates.
 
-[Source](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm) · [Earnings analysis](https://investai-three.vercel.app/research/mu/fy2027-q1)
+[Source](https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-) · [Company research](https://investai-three.vercel.app/stocks/tsm)
 
-**ONTO Packaging Dec 17 Backlog grows by $200M since November**
+**NVDA Governance Dec 18 NVIDIA board faces a January 3 response request**
 
-Onto reported $1.5B in backlog. Management modeled annual sales of $3B and $4B without setting dates. Watch how quickly orders turn into cash.
+Sen. Cory Booker asked NVIDIA to answer 17 questions by January 3, 2027 about contacts with government officials before Jensen Huang returned as CEO. The request adds a governance checkpoint. It establishes no finding of wrongdoing.
 
-[Source](https://stockanalysis.com/stocks/onto/transcripts/730629-investor-day-2026/) · [Company research](https://investai-three.vercel.app/stocks/onto)
+[Source](https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation) · [Company research](https://investai-three.vercel.app/stocks/nvda)
 
-**NVDA Policy Dec 17 Commerce considers chip location checks**
+**MU Memory Dec 18 Micron’s NAND sales rise 18% as bit shipments fall**
 
-The commerce secretary told the Senate that a rule was in development. Compliance costs and any impact on overseas server sales remain uncertain.
+NAND revenue reached $16.60B as prices rose just over 20%. Fewer bits shipped than in the prior quarter. DRAM sales rose 17% with both price and volume contributing. Compare unit demand separately from price.
 
-[Source](https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632) · [Company research](https://investai-three.vercel.app/stocks/nvda)
+[Source](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) · [Earnings analysis](https://investai-three.vercel.app/research/mu/fy2027-q1)
 
-**TSM Foundry Dec 17 TSMC orders equipment for a $22.6B Texas fab**
+**COHR Optics Dec 18 Daqing Yitai starts shipping optical substrates**
 
-TSMC plans a 2 nm fab in Brazos County and has ordered custom tools and long-lead parts. Supplier names, order amounts and delivery dates remain undisclosed.
+The company targets annual capacity of 240,000 three- and four-inch indium phosphide wafers by Q1 2027. A second phase could lift that to 750,000. Customer qualification and yield determine how much reaches optical component makers.
 
-[Source](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm) · [Company research](https://investai-three.vercel.app/stocks/tsm)
+[Source](https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/) · [Company research](https://investai-three.vercel.app/stocks/cohr)
 
 ## Top-ranked stocks
 

@@ -1,14 +1,18 @@
 # MU · Micron Technology
 
-[SiliconScope](https://investai-three.vercel.app/stocks/mu) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/mu) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0000723125 · Memory · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/MU.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0000723125) · [Sector peers](https://investai-three.vercel.app/sectors/memory)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/mu/history/) on 2026-12-18 was USD 806.37 (-6.22% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-MU) · 2026-12-11 to 2026-12-18 +6.56% (-4.65 pp vs SOXX). 20-session price return +16.79%. Share volume 1.71× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:28.857Z · [10-Q](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) filed 2026-12-18 · 0000723125-26-000044.
 
 [P/E](https://stockanalysis.com/stocks/mu/) · trailing 7.27× · forward 4.2×. Forward multiples use estimated earnings.
 
@@ -69,6 +73,8 @@ At the $68B Q2 guidance midpoint, Q3 and Q4 need to average $73.01B to meet the 
 - [Earnings slides](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf)
 
 ## Industry evidence
+
+[Micron · 2026-12-18](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) · Form 10-Q and quarterly earnings slides. NAND revenue reached $16.60B as prices rose just over 20%. Fewer bits shipped than in the prior quarter. DRAM sales rose 17% with both price and volume contributing. Compare unit demand separately from price.
 
 [Reuters · 2026-12-18](https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765) · Reuters via Investing.com, premarket coverage. Micron flagged tighter export controls, weaker Chinese consumer demand and stricter data center rules. Check NAND shipments separately from high-bandwidth memory orders.
 

@@ -1,12 +1,14 @@
 # Long-Term Semiconductor Stocks & 10x Scenario Model
 
-[SiliconScope](https://investai-three.vercel.app/long-term-research) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/long-term-research) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 A tenfold gain by December 2036 requires 25.9% annual share price growth. Credo leads the shortlist with a 29.1% quarterly net margin. Onto Innovation and FormFactor need less sales growth for the same return. All three cases are speculative.
 
 ### Three stocks to investigate
+
+For the week ending December 18, Credo gained 15.86%, Onto Innovation 9.31% and FormFactor 9.82%. Only Credo beat SOXX, and it was still down 13.03% over 20 sessions. These short-term swings leave the ten-year growth assumptions unchanged. [Compare returns and volume](https://investai-three.vercel.app/research/weekly/2026-12-18#returns)
 
 We screened ten U.S.-listed suppliers at their December 18 closing prices. Each finalist reported a profit and generated cash after equipment purchases. All three grew quarterly revenue faster than the annual pace they would need to sustain for ten years.
 

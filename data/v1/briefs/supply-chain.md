@@ -1,8 +1,8 @@
 # Semiconductor Supply Chain & Equipment Companies
 
-[SiliconScope](https://investai-three.vercel.app/supply-chain) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/supply-chain) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 The timing of an order matters. TSMC has already ordered tools for Texas, while Micron targets 2031 for its new packaging plant. Track the next measurable step for each supplier.
 
@@ -16,6 +16,8 @@ The timing of an order matters. TSMC has already ordered tools for Texas, while 
 | Optics | Laser output and reliability | AWS signed a multiyear supply agreement with STMicroelectronics. TrendForce expects demand for two optical laser chip types to reach 4.95B units by 2031. Watch production yields and prices. [STMicroelectronics](https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html) · [TrendForce](https://www.trendforce.com/presscenter/news/20261216-13355.html) | STM, [MRVL](https://investai-three.vercel.app/stocks/mrvl), [AVGO](https://investai-three.vercel.app/stocks/avgo), [COHR](https://investai-three.vercel.app/stocks/cohr), [LITE](https://investai-three.vercel.app/stocks/lite), [POET](https://investai-three.vercel.app/stocks/poet) |
 | Cooling | Rack heat and site readiness | Liquid cooling requires facility upgrades and qualified cold plates. A late cooling system can delay acceptance even after processors arrive. | No direct selection |
 | Power and energy | Grid connections and local labor | Electricians must be available where data centers are built. Compare first power delivery with the promised date for customer use. [SemiAnalysis](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) | [VICR](https://investai-three.vercel.app/stocks/vicr), [ADI](https://investai-three.vercel.app/stocks/adi), [TXN](https://investai-three.vercel.app/stocks/txn), [NXPI](https://investai-three.vercel.app/stocks/nxpi) |
+
+Two milestones to watch in 2027. [Daqing Yitai](https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/) targets 240,000 optical substrate wafers of annual capacity by Q1. [Intel](https://www.trendforce.com/news/2026/12/16/news-intel-reportedly-taps-japans-toray-for-custom-bonding-equipment-to-scale-emib-amid-substrate-bottlenecks/) is working to improve substrate yields ahead of its planned second-half EMIB-T ramp. Customer qualification, usable output and delivery schedules will determine how these plans affect suppliers.
 
 The companies in each row illustrate exposure. Supplier contracts can differ from industry forecasts. TrendForce cut expected 2027 AI server shipment growth from 36% to nearly 30%. [Server outlook](https://www.trendforce.com/presscenter/news/20261204-13338.html) · [Industry news](https://investai-three.vercel.app/news)
 

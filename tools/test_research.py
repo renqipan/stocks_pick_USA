@@ -1,4 +1,4 @@
-"""Twenty fixed retrieval questions for the December 20, 2026 release.
+"""Fixed retrieval questions for the December 20, 2026 release.
 
 Run `python3 -m unittest -v tools.test_research` after building data/v1.
 Tests read only public JSON. No browser, network access or private inputs required.
@@ -8,6 +8,8 @@ reference answers against filings and the new editorial release before changing 
 
 import json
 import unittest
+from datetime import datetime
+from statistics import median
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -24,6 +26,8 @@ class ResearchRetrieval(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read("manifest")
         cls.release = read("snapshots/2026-12-20")
+        cls.current = read("snapshots/2026-12-20-r3")
+        cls.weekly = read("events/weekly/2026-12-18/r1")
         cls.prior = read("snapshots/2026-12-17")
         cls.rankings = read("rankings")
         cls.rows = cls.rankings["rankings"]
@@ -35,7 +39,13 @@ class ResearchRetrieval(unittest.TestCase):
         """What dates distinguish the review cutoff and the last US close?"""
         self.assertEqual(self.manifest["as_of"], "2026-12-20")
         self.assertEqual(self.manifest["quote_date"], "2026-12-18")
-        self.assertEqual(self.manifest["research_cutoff"], self.release["research_cutoff"])
+        self.assertEqual(self.manifest["research_cutoff"], self.current["research_cutoff"])
+        self.assertEqual(self.manifest["score_cutoff"], self.release["research_cutoff"])
+        self.assertGreater(self.manifest["research_cutoff"], self.manifest["score_cutoff"])
+        self.assertEqual(self.current["strict_scoring"], self.release["strict_scoring"])
+        self.assertEqual(self.current["quotes"], self.release["quotes"])
+        for s in self.stocks.values():
+            self.assertEqual(s["annual_estimate"]["observed_at"], self.manifest["score_cutoff"])
         self.assertEqual(self.history["price_cutoff"], self.manifest["quote_date"])
 
     def test_02_leaders(self):
@@ -216,6 +226,50 @@ class ResearchRetrieval(unittest.TestCase):
                     self.assertTrue(any(urlparse(url).hostname == "www.sec.gov" and
                                         f'/data/{int(record["cik"])}/' in url for url in urls))
                     self.assertTrue(all(url.startswith("https://") for url in urls))
+
+
+    def test_weekly_comparisons(self):
+        """Can each return and volume multiple be reconstructed independently?"""
+        rows = self.weekly["market"]
+        self.assertEqual(set(rows), set(self.stocks) | {"SPY", "SOXX"})
+        for t, row in rows.items():
+            for key, start in [("session_pct","previous_close_usd"), ("week_pct","week_start_usd"),
+                               ("sessions_20_pct","start_20_sessions_usd")]:
+                self.assertAlmostEqual(row[key], 100*(row["close_usd"]/row[start]-1), places=4)
+            if t in self.stocks:
+                stock = self.stocks[t]
+                p = stock["price_history"]
+                self.assertEqual(p["dates"][-6], "2026-12-11")
+                self.assertEqual(p["dates"][-21], "2026-11-19")
+                self.assertEqual(p["close"][-6], row["week_start_usd"])
+                self.assertEqual(p["close"][-21], row["start_20_sessions_usd"])
+                self.assertEqual(row["source_url"], p["source_url"])
+                self.assertAlmostEqual(row["relative_volume"], p["volume"][-1]*20/sum(p["volume"][-21:-1]), places=4)
+                self.assertEqual(stock["weekly_review"]["week_pct"],row["week_pct"])
+        returns = [rows[t]["week_pct"] for t in self.stocks]
+        self.assertEqual(sum(v > 0 for v in returns), 29)
+        self.assertEqual(sum(v > rows["SOXX"]["week_pct"] for v in returns), 10)
+        self.assertAlmostEqual(median(returns), self.weekly["breadth"]["week"]["median_pct"], places=4)
+        self.assertEqual(round(rows["SOXX"]["week_pct"],2), 11.21)
+        self.assertEqual(round(rows["SPY"]["week_pct"],2), 3.13)
+
+    def test_weekly_evidence(self):
+        self.assertEqual(self.weekly["research_cutoff"],self.manifest["research_cutoff"])
+        self.assertEqual(self.weekly["price_date"],self.manifest["quote_date"])
+        self.assertEqual(self.current["revision"]["previous"],self.current["score_snapshot"])
+        self.assertEqual(self.changes[0]["record"],self.manifest["endpoints"]["weekly_review"])
+        for t, s in self.stocks.items():
+            f = self.weekly["latest_filings"][t]
+            self.assertEqual(s["latest_filing"], f)
+            self.assertIn(f'/data/{int(s["cik"])}/', f["url"])
+            self.assertIn(f["accession"].replace("-", ""), f["url"])
+            self.assertLessEqual(datetime.fromisoformat(f["accepted_at"]), datetime.fromisoformat(f["checked_at"]))
+            self.assertLessEqual(datetime.fromisoformat(f["checked_at"]), datetime.fromisoformat(self.manifest["research_cutoff"]))
+        for story in self.weekly["news"]:
+            for ticker in story["tickers"]:
+                self.assertIn(story,self.stocks[ticker]["news"])
+        mix = self.current["market_updates"]["MU"]["product_mix"]
+        self.assertEqual(sum(mix[k] for k in ["dram_m_usd","nand_m_usd","other_m_usd"]), 63613)
 
 
 if __name__ == "__main__":

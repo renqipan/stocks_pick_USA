@@ -1,14 +1,18 @@
 # AMAT · Applied Materials
 
-[SiliconScope](https://investai-three.vercel.app/stocks/amat) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/amat) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0000006951 · Equipment · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/AMAT.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0000006951) · [Sector peers](https://investai-three.vercel.app/sectors/equipment)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/amat/history/) on 2026-12-18 was USD 328.26 (+0.52% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-AMAT) · 2026-12-11 to 2026-12-18 +5.93% (-5.27 pp vs SOXX). 20-session price return -3.15%. Share volume 1.97× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:37.940Z · [10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm) filed 2026-12-11 · 0001628280-26-078645.
 
 [P/E](https://stockanalysis.com/stocks/amat/) · trailing 26.01× · forward 16.94×. Forward multiples use estimated earnings.
 
@@ -59,6 +63,8 @@ At the $11.10B Q1 midpoint, the revised $48.17B annual estimate requires an aver
 - [Samsung Texas](https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/)
 
 ## Industry evidence
+
+[Axios Phoenix · 2026-12-19](https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-) · Local reporting and TSMC’s December 4 announcement. The Greater Phoenix Economic Council expects the local chip supplier count to double in five years. TSMC broke ground on its fifth Arizona fab. Watch tool deliveries and customer acceptance before raising supplier sales estimates.
 
 [SEMI · 2026-12-17](https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing) · Industry association statement. TSMC plans a $22.6B fab in Texas. Samsung’s additional $96B brings its US commitment to $133B. Follow delivery schedules to judge when equipment suppliers will recognize revenue.
 

@@ -1,14 +1,18 @@
 # MRVL · Marvell Technology
 
-[SiliconScope](https://investai-three.vercel.app/stocks/mrvl) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/mrvl) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001835632 · Connectivity · Optics · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/MRVL.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001835632) · [Sector peers](https://investai-three.vercel.app/sectors/compute)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/mrvl/history/) on 2026-12-18 was USD 175.2 (-0.84% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-MRVL) · 2026-12-11 to 2026-12-18 +17.69% (+6.49 pp vs SOXX). 20-session price return +26.53%. Share volume 1.23× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:42.522Z · [8-K](https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm) filed 2026-12-10 · 0001628280-26-078397.
 
 [P/E](https://stockanalysis.com/stocks/mrvl/) · trailing 109.72× · forward 23.29×. Forward multiples use estimated earnings.
 

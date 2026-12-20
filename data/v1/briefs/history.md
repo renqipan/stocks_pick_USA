@@ -1,8 +1,8 @@
 # Research history
 
-[SiliconScope](https://investai-three.vercel.app/history) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/history) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 Compare archived watchlist observations with SOXX and SPY. Historical entries are research references and do not establish trades.
 
@@ -87,7 +87,7 @@ Across 27 review dates, 13 ended with no fresh buys. Each row shows the day’s 
 
 | Review date | Buy watchlist | Conviction | Risk / 100 | Versions |
 | --- | --- | --- | --- | --- |
-| 2026-12-20 | No fresh buys | **TSM 87** TSM 87 · AMAT 86 · LRCX 84 · KLAC 84 · ASML 82 · AVGO 81 · MU 80 · ADI 79 · CRDO 74 · MRVL 73 · AMD 73 · NVDA 70 | 74 | [Feed](https://investai-three.vercel.app/market_feed.json) |
+| 2026-12-20 | No fresh buys | **TSM 87** TSM 87 · AMAT 86 · LRCX 84 · KLAC 84 · ASML 82 · AVGO 81 · MU 80 · ADI 79 · CRDO 74 · MRVL 73 · AMD 73 · NVDA 70 | 74 | [v1](https://github.com/renqipan/stocks_pick_USA/blob/ab454824bf076aa281667490762d768216942c04/market_feed.json) · [v2](https://github.com/renqipan/stocks_pick_USA/blob/9179a040d336c52f7626507df1aad8a44b64c5f5/market_feed.json) · [v3](https://investai-three.vercel.app/market_feed.json) |
 | 2026-12-17 | No fresh buys | **AMAT · TSM 87** AMAT 87 · TSM 87 · LRCX 85 · KLAC 84 · ASML 82 · AVGO 81 · ADI 79 · MU 78 · CRDO 74 · MRVL 73 · AMD 73 · NVDA 70 | 74 | [Feed](https://github.com/renqipan/stocks_pick_USA/blob/158fa2a7c86a08cba59b2b5f64fc4ba1415c363d/market_feed.json) |
 | 2026-12-15 | No fresh buys | **TSM 88** TSM 88 · AMAT 87 · LRCX 86 · KLAC 84 · ASML 82 · AVGO 81 · ADI 79 · MU 77 · CRDO 75 · AMD 74 · MRVL 73 · NVDA 70 | 86 | [v1](https://github.com/renqipan/stocks_pick_USA/blob/abfe55024ddfba34788aa2a23cd0e3288ff4d211/market_feed.json) · [v2](https://github.com/renqipan/stocks_pick_USA/blob/1ad8d881fc7f91eebc028b2f01a4e136d5440454/market_feed.json) · [v3](https://github.com/renqipan/stocks_pick_USA/blob/9a9f3801561f993386a19cd7dece9cd42904a0df/market_feed.json) |
 | 2026-12-10 | No fresh buys | **TSM 87** TSM 87 · LRCX 86 · KLAC 83 · ASML 82 · AVGO 82 · ADI 80 · AMAT 79 · MU 77 · MRVL 73 · CRDO 72 · NVDA 70 | 84 | [Feed](https://github.com/renqipan/stocks_pick_USA/blob/0d65c5d768c8ffa8b17dec4b247d461465cfcd0c/market_feed.json) |

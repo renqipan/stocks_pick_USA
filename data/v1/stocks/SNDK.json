@@ -18,7 +18,7 @@
     "reviewed_guidance"
   ],
   "as_of": "2026-12-20",
-  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "research_cutoff": "2026-12-20T11:30:42+08:00",
   "quote_currency": "USD",
   "quote": {
     "date": "2026-12-18",
@@ -39,6 +39,16 @@
   },
   "price_history": {
     "dates": [
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
@@ -52,6 +62,16 @@
       "2026-12-18"
     ],
     "close": [
+      94.4,
+      79.24,
+      87.71,
+      77.95,
+      73.61,
+      85.36,
+      89.83,
+      93.87,
+      90.07,
+      101.12,
       102.46,
       90.83,
       89.6,
@@ -65,6 +85,16 @@
       92.32
     ],
     "adjusted_close": [
+      94.4,
+      79.24,
+      87.71,
+      77.95,
+      73.61,
+      85.36,
+      89.83,
+      93.87,
+      90.07,
+      101.12,
       102.46,
       90.83,
       89.6,
@@ -78,6 +108,16 @@
       92.32
     ],
     "volume": [
+      123196728,
+      127860864,
+      114032554,
+      97538187,
+      124401166,
+      97928204,
+      144638496,
+      137634247,
+      119081694,
+      152484686,
       155570832,
       118543910,
       90969644,
@@ -167,5 +207,49 @@
   "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=SNDK",
   "score_history": [],
   "events": [],
-  "news": []
+  "news": [
+    {
+      "id": "mu",
+      "publisher": "Micron",
+      "date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "category": "Memory",
+      "title": "Micron’s NAND sales rise 18% as bit shipments fall",
+      "access": "Form 10-Q and quarterly earnings slides",
+      "signal": "NAND revenue reached $16.60B as prices rose just over 20%. Fewer bits shipped than in the prior quarter. DRAM sales rose 17% with both price and volume contributing. Compare unit demand separately from price.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "MU",
+        "SNDK"
+      ],
+      "related_sources": {
+        "Micron earnings slides": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf"
+      }
+    }
+  ],
+  "weekly_review": {
+    "url": "https://investai-three.vercel.app/research/weekly/2026-12-18",
+    "price_date": "2026-12-18",
+    "week_start": "2026-12-11",
+    "close_usd": 92.32,
+    "previous_close_usd": 96.55,
+    "week_start_usd": 85.59,
+    "start_20_sessions_usd": 94.4,
+    "session_pct": -4.3811,
+    "week_pct": 7.8631,
+    "sessions_20_pct": -2.2034,
+    "vs_soxx_pp": -3.3444,
+    "shares": 136393783,
+    "mean_prior_20_shares": 116569048.65,
+    "relative_volume": 1.1701,
+    "source_url": "https://stockanalysis.com/stocks/sndk/history/"
+  },
+  "latest_filing": {
+    "checked_at": "2026-12-20T03:25:45.274Z",
+    "form": "8-K",
+    "date": "2026-11-19",
+    "accepted_at": "2026-11-19T22:10:51.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026075127/sndk-20261119.htm",
+    "accession": "0001628280-26-075127"
+  }
 }

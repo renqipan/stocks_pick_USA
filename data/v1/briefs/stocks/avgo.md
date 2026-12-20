@@ -1,14 +1,18 @@
 # AVGO · Broadcom
 
-[SiliconScope](https://investai-three.vercel.app/stocks/avgo) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/avgo) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001730168 · Compute · Connectivity · Optics · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/AVGO.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001730168) · [Sector peers](https://investai-three.vercel.app/sectors/compute)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/avgo/history/) on 2026-12-18 was USD 391.05 (+0.51% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-AVGO) · 2026-12-11 to 2026-12-18 +11.47% (+0.27 pp vs SOXX). 20-session price return +12.81%. Share volume 2.93× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:38.985Z · [10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm) filed 2026-12-16 · 0001730168-26-000094.
 
 [P/E](https://stockanalysis.com/stocks/avgo/) · trailing 42× · forward 19.8×. Forward multiples use estimated earnings.
 

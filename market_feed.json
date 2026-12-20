@@ -2025,6 +2025,13 @@
       "value": "Up to $133B",
       "source_url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/",
       "focus": "Includes about $75B for three additional Taylor fabs."
+    },
+    {
+      "name": "GlobalFoundries Fab 8.2",
+      "metric": "ProjectCo initial funding through Q1 2027",
+      "value": "$304M",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm",
+      "focus": "ProjectCo funded $304M through Q1 2027. GlobalFoundries will earn service fees under an initial 20-year agreement. The broader $21B funding ceiling covers two potential facilities and cannot be counted as chip sales."
     }
   ],
   "supply_chain_view": {
@@ -2611,6 +2618,108 @@
   },
   "source_intelligence": [
     {
+      "id": "az",
+      "publisher": "Axios Phoenix",
+      "date": "2026-12-19",
+      "url": "https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-",
+      "category": "Foundry",
+      "title": "TSMC’s Arizona expansion draws in local suppliers",
+      "access": "Local reporting and TSMC’s December 4 announcement",
+      "signal": "The Greater Phoenix Economic Council expects the local chip supplier count to double in five years. TSMC broke ground on its fifth Arizona fab. Watch tool deliveries and customer acceptance before raising supplier sales estimates.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "TSM",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "related_sources": {
+        "TSMC Arizona": "https://pr.tsmc.com/system/files/newspdf/attachment/dcb05e17d9aab0396a17d566d18180daa22cf0cf/TSMC%20Celebrates%20Continued%20U.S.%20Expansion%20%28E%29_final_wmn.pdf"
+      }
+    },
+    {
+      "id": "booker",
+      "publisher": "Office of Sen. Cory Booker",
+      "date": "2026-12-18",
+      "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+      "category": "Governance",
+      "title": "NVIDIA board faces a January 3 response request",
+      "access": "Senate letter and Reuters reporting",
+      "signal": "Sen. Cory Booker asked NVIDIA to answer 17 questions by January 3, 2027 about contacts with government officials before Jensen Huang returned as CEO. The request adds a governance checkpoint. It establishes no finding of wrongdoing.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "NVDA"
+      ],
+      "related_sources": {
+        "Reuters": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899"
+      }
+    },
+    {
+      "id": "mu",
+      "publisher": "Micron",
+      "date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "category": "Memory",
+      "title": "Micron’s NAND sales rise 18% as bit shipments fall",
+      "access": "Form 10-Q and quarterly earnings slides",
+      "signal": "NAND revenue reached $16.60B as prices rose just over 20%. Fewer bits shipped than in the prior quarter. DRAM sales rose 17% with both price and volume contributing. Compare unit demand separately from price.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "MU",
+        "SNDK"
+      ],
+      "related_sources": {
+        "Micron earnings slides": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf"
+      }
+    },
+    {
+      "id": "inp",
+      "publisher": "TrendForce",
+      "date": "2026-12-18",
+      "url": "https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/",
+      "category": "Optics",
+      "title": "Daqing Yitai starts shipping optical substrates",
+      "access": "Industry report on company plans",
+      "signal": "The company targets annual capacity of 240,000 three- and four-inch indium phosphide wafers by Q1 2027. A second phase could lift that to 750,000. Customer qualification and yield determine how much reaches optical component makers.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "COHR",
+        "LITE"
+      ],
+      "related_sources": {}
+    },
+    {
+      "id": "huawei",
+      "publisher": "Reuters",
+      "date": "2026-12-18",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
+      "category": "Competition",
+      "title": "Huawei reportedly targets over 2 million AI chips in 2027",
+      "access": "Reuters via Investing.com, citing people familiar with the plans",
+      "signal": "Reuters reports a target of over two million AI chips in 2027, roughly double the prior year’s volume. Limited access to high-bandwidth memory and advanced fabrication could constrain deliveries. Treat this as a planning target.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "related_sources": {}
+    },
+    {
+      "id": "kla",
+      "publisher": "KLA",
+      "date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm",
+      "category": "Governance",
+      "title": "Former Broadcom CFO joins KLA’s audit committee",
+      "access": "Form 8-K, Item 5.02",
+      "signal": "KLA appointed Kirsten Spears to its board and audit committee on December 17. The December 18 filing concerns board oversight and contains no change to demand or guidance.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "KLAC"
+      ],
+      "related_sources": {}
+    },
+    {
       "publisher": "Reuters",
       "date": "2026-12-18",
       "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
@@ -2751,6 +2860,21 @@
       ]
     },
     {
+      "id": "intel",
+      "publisher": "TrendForce",
+      "date": "2026-12-16",
+      "url": "https://www.trendforce.com/news/2026/12/16/news-intel-reportedly-taps-japans-toray-for-custom-bonding-equipment-to-scale-emib-amid-substrate-bottlenecks/",
+      "category": "Packaging",
+      "title": "Intel works on a substrate bottleneck for EMIB-T",
+      "access": "Report citing Nikkei and management remarks",
+      "signal": "Intel is reportedly working with Toray on bonding equipment for substrate manufacturers. Watch yield and qualification ahead of the planned second-half 2027 production ramp. No supplier contract value was disclosed.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "INTC"
+      ],
+      "related_sources": {}
+    },
+    {
       "publisher": "TechInsights",
       "date": "2026-12-15",
       "url": "https://www.techinsights.com/blog/panel-level-packaging-carbon-footprint-ai",
@@ -2761,9 +2885,62 @@
         "ONTO",
         "KLAC"
       ]
+    },
+    {
+      "id": "gfs",
+      "publisher": "GlobalFoundries",
+      "date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm",
+      "category": "Foundry",
+      "title": "Fab 8.2 secures $304M for its first capital call",
+      "access": "Form 6-K on the Malta, New York project",
+      "signal": "ProjectCo funded $304M through Q1 2027. GlobalFoundries will earn service fees under an initial 20-year agreement. The broader $21B funding ceiling covers two potential facilities and cannot be counted as chip sales.",
+      "checked_on": "2026-12-20",
+      "tickers": [
+        "GFS"
+      ],
+      "related_sources": {}
     }
   ],
   "sources": [
+    "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+    "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
+    "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+    "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm",
+    "https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/",
+    "https://www.trendforce.com/news/2026/12/16/news-intel-reportedly-taps-japans-toray-for-custom-bonding-equipment-to-scale-emib-amid-substrate-bottlenecks/",
+    "https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-interpretations/2026/Q4_2026_Quarterly_Expiration_RM.pdf",
+    "https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-",
+    "https://pr.tsmc.com/system/files/newspdf/attachment/dcb05e17d9aab0396a17d566d18180daa22cf0cf/TSMC%20Celebrates%20Continued%20U.S.%20Expansion%20%28E%29_final_wmn.pdf",
+    "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf",
+    "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+    "https://www.sec.gov/Archives/edgar/data/1680062/000162828026075712/acmr-20261118.htm",
+    "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+    "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/1736297/000162828026070258/alab-20261102.htm",
+    "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+    "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+    "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm",
+    "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+    "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm",
+    "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+    "https://www.sec.gov/Archives/edgar/data/1633978/000162828026075535/lite-20261118.htm",
+    "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm",
+    "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm",
+    "https://www.sec.gov/Archives/edgar/data/704532/000119312526501484/onto-20261217.htm",
+    "https://www.sec.gov/Archives/edgar/data/1120914/000143774926035296/pdfs20260930_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/1437424/000117184326007469/f6k_111626.htm",
+    "https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/qcom-20261120.htm",
+    "https://www.sec.gov/Archives/edgar/data/2023554/000162828026075127/sndk-20261119.htm",
+    "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+    "https://www.sec.gov/Archives/edgar/data/97476/000119312526453606/d180182d8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm",
     "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
     "https://seekingalpha.com/article/4979085-micron-hbm-is-sold-out-but-conventional-dram-holds-the-key-to-its-4-4x-pe",
     "https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/",
@@ -2777,11 +2954,9 @@
     "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
     "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
     "https://www.techinsights.com/blog/panel-level-packaging-carbon-footprint-ai",
-    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
     "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
     "https://stockanalysis.com/stocks/onto/transcripts/730629-investor-day-2026/",
-    "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
     "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
     "https://www.trendforce.com/presscenter/news/20261201-13333.html",
@@ -2791,7 +2966,6 @@
     "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
     "https://www.benzinga.com/markets/equities/26/12/64233275/chip-stocks-530-billion-micron-apple-deal-trump-hoover",
     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-    "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf",
     "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial",
     "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
     "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
@@ -2809,7 +2983,6 @@
     "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
     "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000032/exhibit991earningsrelease0.htm",
     "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/ex9901-earningsreleasexq326.htm",
-    "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm",
     "https://www.pdf.com/resources/pdf-solutions-reports-third-quarter-2026-financial-results/",
     "https://ir.pdf.com/static-files/25982eb6-14d1-43ad-989f-742c80e090b0",
     "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
@@ -2856,8 +3029,6 @@
     "https://www.sec.gov/Archives/edgar/data/1100663/000119312526430480/d156277d497.htm",
     "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
     "https://uk.investing.com/news/stock-market-news/us-chip-and-neocloud-stocks-rally-premarket-after-last-weeks-selloff-4998656",
-    "https://www.sec.gov/Archives/edgar/data/1120914/000143774926035296/pdfs20260930_10q.htm",
-    "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
     "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
     "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-to-present-live-audio-webcast-of-fiscal-2026-fourth-quarter-earnings-conference-call.html",
     "https://www.marketscreener.com/news/wall-street-futures-rebound-as-battered-ai-stocks-gain-ground-ce7851dad88ff021",
@@ -2896,14 +3067,12 @@
     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
     "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
-    "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
     "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
     "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm",
     "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
     "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
     "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
-    "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
     "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
     "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
     "https://www.investing.com/news/stock-market-news/dutch-trade-minister-travels-to-us-to-lobby-against-match-bill-targeting-asml-5070807",
@@ -2918,7 +3087,6 @@
     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
     "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026",
-    "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
     "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
     "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm",
@@ -2926,7 +3094,6 @@
     "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
     "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
     "https://uk.marketscreener.com/news/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand-ce7850dbdd89ff21",
-    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
@@ -2955,7 +3122,6 @@
     "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
     "https://public-inspection.federalregister.gov/2026-25447.pdf",
     "https://pr.tsmc.com/english/news/3361",
-    "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
     "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
     "https://investor.tsmc.com/english/quarterly-results/2026/q3",
     "https://stockanalysis.com/stocks/tsm/",
@@ -2984,7 +3150,6 @@
     "https://www.sec.gov/Archives/edgar/data/1120914/000143774926013942/pdfs20260429_ars.pdf#page=59",
     "https://www.sec.gov/Archives/edgar/data/751978/000119312526425697/d153882dex991.htm",
     "https://www.sec.gov/Archives/edgar/data/751978/000119312526085102/vicr-20251231.htm",
-    "https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm",
     "https://stockanalysis.com/etf/soxx/",
     "https://finance.yahoo.com/quote/LRCX/history/",
     "https://finance.yahoo.com/quote/TSM/",
@@ -3016,7 +3181,6 @@
     "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm",
     "https://stockanalysis.com/stocks/camt/history/",
     "https://cdn.camtek.com/wp-content/uploads/Q32026.pdf#page=6",
-    "https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm",
     "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
     "https://www.vicorpower.com/press-room/2026/vicor-announces-new-vpd-license",
     "https://stockanalysis.com/stocks/alab/history/",
@@ -3045,7 +3209,6 @@
     "https://stockanalysis.com/stocks/mrvl/forecast/",
     "https://stockanalysis.com/stocks/nvda/forecast/",
     "https://www.investing.com/indices/csi300-historical-data",
-    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
     "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
     "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
     "https://pr.tsmc.com/english/news/3364",
@@ -4415,7 +4578,7 @@
       "multiple": 87.82
     }
   },
-  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "research_cutoff": "2026-12-20T11:30:42+08:00",
   "market_updates": {
     "us_event_date": "2026-12-18",
     "AVGO": {
@@ -4485,6 +4648,12 @@
         "status": "held",
         "summary": "The commerce secretary told the Senate that a rule was in development. Compliance costs and any impact on overseas server sales remain uncertain.",
         "report_url": "https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632"
+      },
+      "board_inquiry": {
+        "date": "2026-12-18",
+        "requested_by": "2027-01-03",
+        "source_url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+        "questions": 17
       }
     },
     "federal_reserve": {
@@ -4551,7 +4720,16 @@
       "filing_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
       "guidance_midpoint_revenue_usd_b": 68,
       "guidance_midpoint_gaap_eps": 43.15,
-      "summary": "Sales beat the midpoint by 3.4% and GAAP diluted EPS by 8.9%. The stronger trajectory adds two fundamental points. At 4.20× forward earnings, the chief risk is how long memory pricing can support margins this high."
+      "summary": "Sales beat the midpoint by 3.4% and GAAP diluted EPS by 8.9%. The stronger trajectory adds two fundamental points. At 4.20× forward earnings, the chief risk is how long memory pricing can support margins this high.",
+      "product_mix": {
+        "period": "FY2027 Q1",
+        "dram_m_usd": 46497,
+        "nand_m_usd": 16595,
+        "other_m_usd": 521,
+        "dram_qoq_pct": 17,
+        "nand_qoq_pct": 18,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+      }
     },
     "Samsung": {
       "announced": "2026-12-16",
@@ -4563,11 +4741,64 @@
       "date": "2026-12-16",
       "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
       "signal": "AWS and STMicroelectronics signed a second multiyear, multibillion-dollar supply agreement for indium phosphide lasers in optical data links. The exact amount is undisclosed. AWS warrants cover up to 13.6M shares with vesting largely tied to purchases. This is supplier evidence and should not be added to AWS guidance."
+    },
+    "KLAC": {
+      "event": "Director and audit committee appointment",
+      "effective": "2026-12-17",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm"
     }
   },
-  "source_access": "The December 17 review covered eleven publishers. The December 20 update adds issuer filings, reported events and December 18 market data. Each item retains its original date and access limitations.",
+  "source_access": "The December 20 revision includes weekend reporting through December 19 U.S. time and a check of SEC submission metadata for all 29 issuers. Earlier sources retain their access dates. The quoted analyst estimates and scores retain their original December 20 cutoff.",
   "review_events": {
     "events": [
+      {
+        "ticker": "TSM",
+        "title": "TSMC’s Arizona expansion draws in local suppliers",
+        "date": "2026-12-19",
+        "summary": "The Greater Phoenix Economic Council expects the local chip supplier count to double in five years. TSMC broke ground on its fifth Arizona fab. Watch tool deliveries and customer acceptance before raising supplier sales estimates.",
+        "url": "https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-",
+        "category": "Foundry"
+      },
+      {
+        "ticker": "NVDA",
+        "title": "NVIDIA board faces a January 3 response request",
+        "date": "2026-12-18",
+        "summary": "Sen. Cory Booker asked NVIDIA to answer 17 questions by January 3, 2027 about contacts with government officials before Jensen Huang returned as CEO. The request adds a governance checkpoint. It establishes no finding of wrongdoing.",
+        "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+        "category": "Governance"
+      },
+      {
+        "ticker": "MU",
+        "title": "Micron’s NAND sales rise 18% as bit shipments fall",
+        "date": "2026-12-18",
+        "summary": "NAND revenue reached $16.60B as prices rose just over 20%. Fewer bits shipped than in the prior quarter. DRAM sales rose 17% with both price and volume contributing. Compare unit demand separately from price.",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "category": "Memory"
+      },
+      {
+        "ticker": "COHR",
+        "title": "Daqing Yitai starts shipping optical substrates",
+        "date": "2026-12-18",
+        "summary": "The company targets annual capacity of 240,000 three- and four-inch indium phosphide wafers by Q1 2027. A second phase could lift that to 750,000. Customer qualification and yield determine how much reaches optical component makers.",
+        "url": "https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/",
+        "category": "Optics"
+      },
+      {
+        "ticker": "NVDA",
+        "title": "Huawei reportedly targets over 2 million AI chips in 2027",
+        "date": "2026-12-18",
+        "summary": "Reuters reports a target of over two million AI chips in 2027, roughly double the prior year’s volume. Limited access to high-bandwidth memory and advanced fabrication could constrain deliveries. Treat this as a planning target.",
+        "url": "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
+        "category": "Competition"
+      },
+      {
+        "ticker": "KLAC",
+        "title": "Former Broadcom CFO joins KLA’s audit committee",
+        "date": "2026-12-18",
+        "summary": "KLA appointed Kirsten Spears to its board and audit committee on December 17. The December 18 filing concerns board oversight and contains no change to demand or guidance.",
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm",
+        "category": "Governance"
+      },
       {
         "ticker": "MU",
         "title": "Receivables absorb $7.45B",
@@ -4616,13 +4847,63 @@
         "date": "2026-12-17",
         "summary": "TSMC plans a 2 nm fab in Brazos County and has ordered custom tools and long-lead parts. Supplier names, order amounts and delivery dates remain undisclosed.",
         "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+      },
+      {
+        "ticker": "INTC",
+        "title": "Intel works on a substrate bottleneck for EMIB-T",
+        "date": "2026-12-16",
+        "summary": "Intel is reportedly working with Toray on bonding equipment for substrate manufacturers. Watch yield and qualification ahead of the planned second-half 2027 production ramp. No supplier contract value was disclosed.",
+        "url": "https://www.trendforce.com/news/2026/12/16/news-intel-reportedly-taps-japans-toray-for-custom-bonding-equipment-to-scale-emib-amid-substrate-bottlenecks/",
+        "category": "Packaging"
+      },
+      {
+        "ticker": "GFS",
+        "title": "Fab 8.2 secures $304M for its first capital call",
+        "date": "2026-12-14",
+        "summary": "ProjectCo funded $304M through Q1 2027. GlobalFoundries will earn service fees under an initial 20-year agreement. The broader $21B funding ceiling covers two potential facilities and cannot be counted as chip sales.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm",
+        "category": "Foundry"
       }
     ]
   },
   "revision": {
-    "number": 2,
-    "issued_at": "2026-12-20T10:09:19+08:00",
-    "previous": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json",
-    "reason": "Expanded the supply-chain map to include equipment, memory, packaging and test. Linked all covered issuers to their research profiles. Scores, estimates and market observations are unchanged."
-  }
+    "number": 3,
+    "issued_at": "2026-12-20T11:30:42+08:00",
+    "previous": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
+    "reason": "Added the December 18 weekly market review, 20-session comparisons, SEC filing checks and news through December 19 in the U.S. The December 18 closes, earlier estimate observations and conviction scores are unchanged."
+  },
+  "weekly_review": {
+    "url": "https://investai-three.vercel.app/research/weekly/2026-12-18",
+    "json": "https://investai-three.vercel.app/data/v1/events/weekly/2026-12-18/r1.json",
+    "price_date": "2026-12-18",
+    "week_start": "2026-12-11",
+    "breadth": {
+      "session": {
+        "advancers": 16,
+        "decliners": 13,
+        "median_pct": 0.3382,
+        "mean_pct": -0.0701,
+        "beat_soxx": 16,
+        "beat_spy": 8
+      },
+      "week": {
+        "advancers": 29,
+        "decliners": 0,
+        "median_pct": 9.2391,
+        "mean_pct": 11.8915,
+        "beat_soxx": 10,
+        "beat_spy": 29
+      },
+      "sessions_20": {
+        "advancers": 20,
+        "decliners": 9,
+        "median_pct": 4.8345,
+        "mean_pct": 6.0528,
+        "beat_soxx": 10,
+        "beat_spy": 19
+      },
+      "volume_ge_1_5x": 10
+    }
+  },
+  "score_snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json"
 }

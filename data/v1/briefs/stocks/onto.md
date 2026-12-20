@@ -1,14 +1,18 @@
 # ONTO · Onto Innovation
 
-[SiliconScope](https://investai-three.vercel.app/stocks/onto) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/onto) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0000704532 · Packaging & Test · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/ONTO.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0000704532) · [Sector peers](https://investai-three.vercel.app/sectors/test)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/onto/history/) on 2026-12-18 was USD 188.37 (-3.03% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-ONTO) · 2026-12-11 to 2026-12-18 +9.31% (-1.90 pp vs SOXX). 20-session price return -3.86%. Share volume 1.55× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:43.939Z · [8-K](https://www.sec.gov/Archives/edgar/data/704532/000119312526501484/onto-20261217.htm) filed 2026-12-17 · 0001193125-26-501484.
 
 [P/E](https://stockanalysis.com/stocks/onto/) · trailing 61.87× · forward 15.68×. Forward multiples use estimated earnings.
 

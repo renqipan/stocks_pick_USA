@@ -18,7 +18,7 @@
     "reviewed_guidance"
   ],
   "as_of": "2026-12-20",
-  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "research_cutoff": "2026-12-20T11:30:42+08:00",
   "quote_currency": "USD",
   "quote": {
     "date": "2026-12-18",
@@ -39,6 +39,16 @@
   },
   "price_history": {
     "dates": [
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
@@ -52,9 +62,19 @@
       "2026-12-18"
     ],
     "close": [
+      141.52,
+      125.09,
+      142.04,
+      125.55,
+      125.45,
+      131.17,
+      138.35,
+      146.55,
+      151.78,
+      156.99,
       140.75,
       131.81,
-      134,
+      134.0,
       132.81,
       122.94,
       127.33,
@@ -65,9 +85,19 @@
       145.01
     ],
     "adjusted_close": [
+      141.52,
+      125.09,
+      142.04,
+      125.55,
+      125.45,
+      131.17,
+      138.35,
+      146.55,
+      151.78,
+      156.99,
       140.75,
       131.81,
-      134,
+      134.0,
       132.81,
       122.94,
       127.33,
@@ -78,6 +108,16 @@
       145.01
     ],
     "volume": [
+      650347,
+      825038,
+      847621,
+      718045,
+      982219,
+      361402,
+      694730,
+      1688011,
+      1335671,
+      835789,
       782677,
       589325,
       472871,
@@ -276,5 +316,30 @@
   "filing_monitor": "https://investai-three.vercel.app/api/filings?ticker=VICR",
   "score_history": [],
   "events": [],
-  "news": []
+  "news": [],
+  "weekly_review": {
+    "url": "https://investai-three.vercel.app/research/weekly/2026-12-18",
+    "price_date": "2026-12-18",
+    "week_start": "2026-12-11",
+    "close_usd": 145.01,
+    "previous_close_usd": 146.65,
+    "week_start_usd": 127.33,
+    "start_20_sessions_usd": 141.52,
+    "session_pct": -1.1183,
+    "week_pct": 13.8852,
+    "sessions_20_pct": 2.4661,
+    "vs_soxx_pp": 2.6777,
+    "shares": 634564,
+    "mean_prior_20_shares": 746436.85,
+    "relative_volume": 0.8501,
+    "source_url": "https://stockanalysis.com/stocks/vicr/history/"
+  },
+  "latest_filing": {
+    "checked_at": "2026-12-20T03:25:46.375Z",
+    "form": "10-Q",
+    "date": "2026-10-26",
+    "accepted_at": "2026-10-26T13:28:53.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/751978/000119312526431231/vicr-20260930.htm",
+    "accession": "0001193125-26-431231"
+  }
 }

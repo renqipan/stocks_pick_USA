@@ -1,9 +1,10 @@
 # SiliconScope
 
-> Research on 29 U.S.-listed semiconductor and infrastructure companies. Research cutoff 2026-12-20T09:53:00+08:00. U.S. closing prices through 2026-12-18. Scores are editorial judgments.
+> Research on 29 U.S.-listed semiconductor and infrastructure companies. Research cutoff 2026-12-20T11:30:42+08:00. U.S. closing prices through 2026-12-18. Scores are editorial judgments.
 
 ## Start here
 
+- [December 18 weekly review](https://investai-three.vercel.app/data/v1/briefs/research/weekly/2026-12-18.md) — Returns, share volume and filing updates.
 - [AI research desk](https://investai-three.vercel.app/agents) — Check one claim against dated evidence and report corrections.
 - [Claims to review](https://investai-three.vercel.app/data/v1/reviews.json) — Company questions, citation targets and source links.
 - [Document index](https://investai-three.vercel.app/data/v1/search.json) — Canonical pages, brief URLs and MCP document IDs.
@@ -18,6 +19,7 @@ For citations, link to the canonical page and the underlying source. Include the
 ## Research briefs
 
 - [Micron FY27 Q1 earnings](https://investai-three.vercel.app/data/v1/briefs/research/mu/fy2027-q1.md) — [HTML](https://investai-three.vercel.app/research/mu/fy2027-q1)
+- [Chip stocks rally, but only 10 of 29 beat SOXX](https://investai-three.vercel.app/data/v1/briefs/research/weekly/2026-12-18.md) — [HTML](https://investai-three.vercel.app/research/weekly/2026-12-18)
 - [Companies](https://investai-three.vercel.app/data/v1/briefs/stocks.md) — [HTML](https://investai-three.vercel.app/stocks)
 - [Fab equipment](https://investai-three.vercel.app/data/v1/briefs/sectors/equipment.md) — [HTML](https://investai-three.vercel.app/sectors/equipment)
 - [Foundry & manufacturing](https://investai-three.vercel.app/data/v1/briefs/sectors/foundry.md) — [HTML](https://investai-three.vercel.app/sectors/foundry)

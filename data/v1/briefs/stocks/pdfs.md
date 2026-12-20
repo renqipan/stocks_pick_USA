@@ -1,14 +1,18 @@
 # PDFS · PDF Solutions
 
-[SiliconScope](https://investai-three.vercel.app/stocks/pdfs) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/pdfs) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0001120914 · Packaging & Test · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/PDFS.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001120914) · [Sector peers](https://investai-three.vercel.app/sectors/test)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/pdfs/history/) on 2026-12-18 was USD 38.52 (-0.62% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-PDFS) · 2026-12-11 to 2026-12-18 +12.57% (+1.36 pp vs SOXX). 20-session price return +10.06%. Share volume 1.28× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:44.273Z · [10-Q](https://www.sec.gov/Archives/edgar/data/1120914/000143774926035296/pdfs20260930_10q.htm) filed 2026-11-05 · 0001437749-26-035296.
 
 [P/E](https://stockanalysis.com/stocks/pdfs/) · trailing 100.05× · forward 24.87×. Forward multiples use estimated earnings.
 

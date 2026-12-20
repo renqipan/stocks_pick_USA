@@ -1,8 +1,8 @@
 # Compute & custom silicon
 
-[SiliconScope](https://investai-three.vercel.app/sectors/compute) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/sectors/compute) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 Compare accelerator sales with the cash collected from customers. Check whether commitments to finance server purchases or issue warrants change per-share returns.
 

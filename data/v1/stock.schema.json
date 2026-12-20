@@ -14,6 +14,35 @@
     "schema_version": { "const": "1.0" },
     "as_of": { "$ref": "#/$defs/date", "description": "Research edition date. Use quote.date for the trading session." },
     "research_cutoff": { "type": "string", "format": "date-time" },
+    "score_cutoff": { "type": "string", "format": "date-time", "description": "When the conviction factors were last assessed." },
+    "weekly_review": {
+      "type": "object",
+      "description": "USD closing prices and price returns excluding dividends. The weekly comparison covers five trading sessions.",
+      "required": ["url", "source_url", "price_date", "week_start", "week_pct", "sessions_20_pct", "vs_soxx_pp", "relative_volume"],
+      "properties": {
+        "url": { "$ref": "#/$defs/url" },
+        "source_url": { "$ref": "#/$defs/url" },
+        "price_date": { "$ref": "#/$defs/date" },
+        "week_start": { "$ref": "#/$defs/date" },
+        "week_pct": { "type": "number" },
+        "sessions_20_pct": { "type": "number" },
+        "vs_soxx_pp": { "type": "number", "description": "Weekly return minus SOXX, in percentage points." },
+        "relative_volume": { "type": "number", "minimum": 0, "description": "Last session volume divided by mean volume over the preceding 20 sessions." }
+      }
+    },
+    "latest_filing": {
+      "type": "object",
+      "description": "Latest 8-K, 10-Q, 10-K, 6-K, 20-F or amendment at the SEC metadata check.",
+      "required": ["form", "date", "accepted_at", "checked_at", "accession", "url"],
+      "properties": {
+        "url": { "$ref": "#/$defs/url" },
+        "form": { "$ref": "#/$defs/text" },
+        "date": { "$ref": "#/$defs/date" },
+        "checked_at": { "type": "string", "format": "date-time" },
+        "accepted_at": { "type": "string", "format": "date-time" },
+        "accession": { "$ref": "#/$defs/text" }
+      }
+    },
     "ticker": { "$ref": "#/$defs/ticker" },
     "company": { "$ref": "#/$defs/text" },
     "cik": { "type": "string", "pattern": "^[0-9]{10}$", "description": "SEC issuer identifier with leading zeros." },
@@ -61,7 +90,6 @@
         "properties": {
           "url": { "$ref": "#/$defs/url" },
           "json": { "$ref": "#/$defs/url" },
-    "markdown": { "$ref": "#/$defs/url", "description": "The citable Markdown brief for this company." },
           "type": { "$ref": "#/$defs/text" },
           "period": { "$ref": "#/$defs/text" },
           "period_end": { "$ref": "#/$defs/date" },

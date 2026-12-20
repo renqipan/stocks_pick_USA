@@ -282,6 +282,9 @@ tr:target, .report :target:not(tr) { background: var(--tint); }
 .tag { font-size: 11px; font-weight: 500; color: var(--body); border-radius: 6px; background: var(--lifted); padding: 2px 7px; }
 .tag.priority { color: var(--accent); background: var(--tint); }
 .quote-price { margin: 20px 0 2px; font-size: 23px; font-weight: 570; letter-spacing: -.032em; }
+.quote-period { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; color: var(--mute); font-size: 12px; }
+.quote-period b { color: var(--body); font-weight: 540; font-variant-numeric: tabular-nums; }
+.change + .quote-period { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
 .news-card { position: relative; }
 .news-card h3 a { display: flex; align-items: center; }
 .news-card .icon { color: var(--mute); }

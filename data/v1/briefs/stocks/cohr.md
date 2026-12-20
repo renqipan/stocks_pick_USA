@@ -1,14 +1,18 @@
 # COHR · Coherent
 
-[SiliconScope](https://investai-three.vercel.app/stocks/cohr) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/stocks/cohr) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 CIK 0000820318 · Optics · [Company JSON](https://investai-three.vercel.app/data/v1/stocks/COHR.json) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0000820318) · [Sector peers](https://investai-three.vercel.app/sectors/connectivity)
 
 ## Market observations
 
 [U.S. close](https://stockanalysis.com/stocks/cohr/history/) on 2026-12-18 was USD 293.34 (+2.08% for the session).
+
+[Weekly comparison](https://investai-three.vercel.app/research/weekly/2026-12-18#week-COHR) · 2026-12-11 to 2026-12-18 +14.66% (+3.45 pp vs SOXX). 20-session price return +36.48%. Share volume 0.98× the prior 20-session average.
+
+Latest tracked SEC form as of 2026-12-20T03:25:39.641Z · [8-K](https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm) filed 2026-12-07 · 0001193125-26-489658.
 
 [P/E](https://stockanalysis.com/stocks/cohr/) · trailing 60.41× · forward 25.1×. Forward multiples use estimated earnings.
 
@@ -32,6 +36,10 @@ Unavailable in this review — conviction score, reviewed guidance.
 ## [Analyst estimate](https://investai-three.vercel.app/stocks/cohr#valuation)
 
 FY2027 [sales estimate](https://stockanalysis.com/stocks/cohr/forecast/) of USD 11,170 million observed 2026-12-20T09:53:00+08:00.
+
+## Industry evidence
+
+[TrendForce · 2026-12-18](https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/) · Industry report on company plans. The company targets annual capacity of 240,000 three- and four-inch indium phosphide wafers by Q1 2027. A second phase could lift that to 750,000. Customer qualification and yield determine how much reaches optical component makers.
 
 ## Review notes
 

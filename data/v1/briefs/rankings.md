@@ -1,8 +1,8 @@
 # Research rankings
 
-[SiliconScope](https://investai-three.vercel.app/rankings) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/rankings) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 Review 12 semiconductor stocks, see which scores moved and check the evidence behind each change.
 

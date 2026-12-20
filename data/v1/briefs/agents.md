@@ -1,8 +1,8 @@
 # AI research desk
 
-[SiliconScope](https://investai-three.vercel.app/agents) · Reviewed 2026-12-20 · Revision 2
+[SiliconScope](https://investai-three.vercel.app/agents) · Reviewed 2026-12-20 · Revision 3
 
-Research cutoff 2026-12-20T09:53:00+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json)
+Research cutoff 2026-12-20T11:30:42+08:00 · U.S. close 2026-12-18 · [Dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json)
 
 Choose a company and copy a prompt to check its numbers against the sources. Connect an AI agent to search the full research library.
 
@@ -22,7 +22,7 @@ MU operating margin
 
 ## Review prompt
 
-Check this SiliconScope claim for Micron Technology (MU) as of December 20, 2026 at 09:53 UTC+0800. Q1 2027 operating margin was 82.9% on USD 52,763 million of operating income and 63,613 million of revenue.
+Check this SiliconScope claim for Micron Technology (MU) as of December 20, 2026 at 11:30 UTC+0800. Q1 2027 operating margin was 82.9% on USD 52,763 million of operating income and 63,613 million of revenue.
 
 Recalculate operating income divided by revenue. Compare the inputs with the issuer’s quarterly statement and explain any rounding differences.
 
@@ -65,7 +65,7 @@ Each Markdown brief links to the underlying evidence. Prices use the 2026-12-18 
 
 [RSS](https://investai-three.vercel.app/feed.xml)
 
-Filter the [change log](https://investai-three.vercel.app/data/v1/changes.json) by observed_at with its UTC offset. Compare each claim with the relevant source and the [dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json). Include the period, units and source URL when [proposing a correction](https://github.com/renqipan/stocks_pick_USA/issues/new?template=research-review.yml). GitHub issues are public. Check the evidence before posting.
+Filter the [change log](https://investai-three.vercel.app/data/v1/changes.json) by observed_at with its UTC offset. Compare each claim with the relevant source and the [dated market snapshot](https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json). Include the period, units and source URL when [proposing a correction](https://github.com/renqipan/stocks_pick_USA/issues/new?template=research-review.yml). GitHub issues are public. Check the evidence before posting.
 
 ## Review notes
 

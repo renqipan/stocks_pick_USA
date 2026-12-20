@@ -1,11 +1,12 @@
 {
   "schema_version": "1.0",
   "as_of": "2026-12-20",
-  "research_cutoff": "2026-12-20T09:53:00+08:00",
+  "research_cutoff": "2026-12-20T11:30:42+08:00",
   "quote_date": "2026-12-18",
-  "revision": 2,
-  "published_at": "2026-12-20T10:09:19+08:00",
-  "latest_snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
+  "revision": 3,
+  "published_at": "2026-12-20T11:30:42+08:00",
+  "score_cutoff": "2026-12-20T09:53:00+08:00",
+  "latest_snapshot": "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json",
   "formats": [
     "text/html",
     "text/markdown",
@@ -546,12 +547,14 @@
     "schema": "https://investai-three.vercel.app/data/v1/stock.schema.json",
     "micron_event": "https://investai-three.vercel.app/data/v1/events/MU/FY27Q1/r1.json",
     "search": "https://investai-three.vercel.app/data/v1/search.json",
-    "reviews": "https://investai-three.vercel.app/data/v1/reviews.json"
+    "reviews": "https://investai-three.vercel.app/data/v1/reviews.json",
+    "weekly_review": "https://investai-three.vercel.app/data/v1/events/weekly/2026-12-18/r1.json"
   },
   "snapshots": [
     "https://investai-three.vercel.app/data/v1/snapshots/2026-12-17.json",
     "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20.json",
-    "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json"
+    "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r2.json",
+    "https://investai-three.vercel.app/data/v1/snapshots/2026-12-20-r3.json"
   ],
   "limitations": "US listings and ADRs. Peer coverage is selective. Estimate observations are intermittent. No real-time prices."
 }
