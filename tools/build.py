@@ -263,6 +263,10 @@ def page(path, title, desc, body, label='Research', schema=None, terms='', datas
         data.update(schema)
     extra += '\n  <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('</','<\\/') + '</script>'
     h = h.replace('</head>', extra+'\n</head>')
+    if path == '/':
+        # Public Search Console verification for the production URL-prefix property.
+        verification = '<meta name="google-site-verification" content="mEpdAtM1Af6DNoCR33KKxrjpJ63O0W55m-b4jpxAmAo" />'
+        h = h.replace('</head>', '  '+verification+'\n</head>')
     foot = footer
     active = '/' + path.split('/')[1]
     h = h.replace(f'<a href="{active}"', f'<a aria-current="page" href="{active}"')
